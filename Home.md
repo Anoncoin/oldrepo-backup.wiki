@@ -7,3 +7,15 @@ http://www.litecoin.org/
 
 ### Intro
 [[Comparison between Bitcoin and Litecoin]].
+
+### Mining
+[[Mining hardware comparison]]
+
+[[Comparison of mining pools]]
+
+### Technical Issues
+[[Litecoin API Calls List]]
+
+[[node-litecoin]]
+
+[[Scrypt Proof of Work]]
