@@ -46,6 +46,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i7 2600K || 49 || ? || 4.60 || 4 (8 HT) || pooler's cpuminer v? || -- || Windows 7 x64 || normal priority 
 |-
+| Intel Core i7 3930K || 98 || 200 || 4.5 || 6 (12 HT) || pooler's cpuminer v2.2.2 || -t 11 || Windows 7 x64 || Last thread used for GPU Mining
+|-
 | Intel Core i7 2630QM || 16 || 50 || 2.00 || 4 (8 HT) || pooler's cpuminer v? || -t 6 || Windows 7 x64 || --
 |-
 | Intel Core i7 2760QM || 38 || ? || 2.40 || 4 (8 HT) || pooler's cpuminer v? || -- || Ubuntu 11.10, 64-bit || CFLAGS="-m64 -O3"
