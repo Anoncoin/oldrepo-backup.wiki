@@ -10,7 +10,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | SimpleCoin.us || (down) || Proportional || 0% || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || http://www.simplecoin.us/ || US
 |-
-| Litecoincash.com || 5000 || Proportional || 1% || 2012-07-10 || [https://bitcointalk.org/ Link] || http://litecoincash.com/ || NL
+| Litecoincash.com || 32000 || Proportional || 1% || 2012-07-10 || [https://bitcointalk.org/ Link] || http://litecoincash.com/ || NL
 |-
 | Pool-X.eu || 12000 || PPLNS || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || http://pool-x.eu/ || FR
 |-
