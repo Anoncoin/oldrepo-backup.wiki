@@ -20,11 +20,15 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Duo T7250 || 5 || ? || 2.00 || 2 || pooler's cpuminer v? || -- || Ubuntu 8 || running under wine
 |-
+| Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 || --
+|-
 | Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
 |-
 | Intel Core 2 Duo T7500 || 6.5 || ? || 2.20 || 2 || pooler's cpuminer 2.2 || -- || Windows Vista 32-bit || --
 |-
 | Intel Core 2 Quad Q8400 || 21.6 || ? || 2.66 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || --
+|-
+| Intel Core 2 Quad Q9550 || 23 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
 |-
 | Intel Xeon X5450 || 22 || 120 (TDP) || 3.00 || 4 || pooler's cpuminer v? || -- || Ubuntu Server 10.04.3 LTS x86_64 || nice 19
 |-
@@ -41,6 +45,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 | Intel Core i7 860 || 25 || 153 || 2.80 || 4 (8 HT) || pooler's cpuminer v? || -- || Gentoo Linux, 64-bit || CFLAGS="-O3 -msse2"
 |-
 | Intel Core i7 920 || 37 || ? || 2.67 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Windows 7 x64 || --
+|-
+| Intel Core i7 920 || 41 || ? || 4.00 || 4 (8 HT) || pooler's cpuminer 2.2.1 || -- || Windows 7 x64 || --
 |-
 | Intel Core i7 2600 || 47.15 || ? || 3.40 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Ubuntu 11.10 || --
 |-
