@@ -28,7 +28,7 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Quad Q8400 || 21.6 || ? || 2.66 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || --
 |-
-| Intel Core 2 Quad Q9550 || 23 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
+| Intel Core 2 Quad Q9550 || 27.5 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
 |-
 | Intel Xeon X5450 || 22 || 120 (TDP) || 3.00 || 4 || pooler's cpuminer v? || -- || Ubuntu Server 10.04.3 LTS x86_64 || nice 19
 |-
