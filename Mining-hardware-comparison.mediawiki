@@ -19,6 +19,9 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 | Intel Pentium Dual T3400 || 8.5 || 35 (TDP) || 2.16 || 2 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.04, 64-bit
 || --
 |-
+| Intel Celeron 440 || 4 || 35 (TDP) || 2.0 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.04, 64-bit
+|| --
+|-
 | Intel Core 2 Duo T5500 || 7.28 || ? || 1.66 || 2 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux, 64-bit || --
 |-
 | Intel Core 2 Duo T7250 || 5 || ? || 2.00 || 2 || pooler's cpuminer v? || -- || Ubuntu 8 || running under wine
