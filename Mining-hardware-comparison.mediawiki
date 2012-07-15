@@ -26,6 +26,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Duo T7250 || 5 || ? || 2.00 || 2 || pooler's cpuminer v? || -- || Ubuntu 8 || running under wine
 |-
+| Intel Core 2 Duo E2200 || 9.20 || ? || 2.20 || 2 || pooler's cpuminer v2.2.2 || -t 2 || Windows XP Pro. 32-bit || Overclocked to 2.9 ghz
+|-
 | Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 x64 || --
 |-
 | Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
