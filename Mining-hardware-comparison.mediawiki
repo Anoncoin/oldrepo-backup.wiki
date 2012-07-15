@@ -116,6 +116,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
 |-
+| GTX560 || 75 || ? || 900 || 1025 || Reaper v13 Beta || aggression 14, worksize 128, threads_per_gpu 6, sharethreads 16, gpu_thread_concurrency 4096
+|-
 | GTX560Ti || 71 || ? || ? || ? || Reaper v13 Beta || aggression 12
 |-
 | GTX560Ti || 84 || ? || 1950 || 2150 || Reaper v13 Beta || aggression 17--stable for a few hours
