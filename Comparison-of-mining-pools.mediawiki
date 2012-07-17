@@ -6,27 +6,27 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | OzCoin || 6000 || Proportional || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || https://lc.ozco.in/ || AU
 |-
+| Coinotron || 9000 || Proportional || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || http://coinotron.com/ || PL
+|-
+| SimpleCoin.us || (down) || Proportional || 0% || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || http://www.simplecoin.us/ || US
+|-
+| Litecoincash.com || 32000 || Proportional || 1% || 2012-07-10 || [https://bitcointalk.org/ Link] || http://litecoincash.com/ || NL
+|-
+| burnside's Pool || 4000 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || http://ltc.kattare.com/ || US
+|-
 | Pool-X.eu || 12000 || PPLNS || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || http://pool-x.eu/ || FR
 |-
 | P2Pool || 7000 || PPLNS || 0% || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub page] || Global
 |-
-| Litecoincash.com || 32000 || Proportional || 1% || 2012-07-10 || [https://bitcointalk.org/ Link] || http://litecoincash.com/ || NL
-|-
-| Coinotron || 9000 || Proportional || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || http://coinotron.com/ || PL
-|-
 | Ecki Co LTD || 2000 || PPLNS || 1% || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || https://miner.ecki.net:444/ || TH, DE
-|-
-| Itzod.ru || 38000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || http://litecoin.itzod.ru/ || RU
-|-
-| Litecoin PPS Pool || 80000 || PPS || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || http://www.litecoinpool.org/ || UK
-|-
-| burnside's Pool || 4000 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || http://ltc.kattare.com/ || US
 |-
 | eWallet Pool || (down) || PPLNS || 0% || 2012-07-06 || [https://bitcointalk.org/index.php?topic=91980.0 Link] || http://mine.liteco.in || US
 |-
-| notroll.in PPS Pool || 3500 || PPS || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?board=67.0 Link] || http://notroll.in || US
+| Litecoin PPS Pool || 80000 || PPS || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || http://www.litecoinpool.org/ || UK
 |-
-| SimpleCoin.us || (down) || Proportional || 0% || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || http://www.simplecoin.us/ || US
+| Itzod.ru || 38000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || http://litecoin.itzod.ru/ || RU
+|-
+| notroll.in PPS Pool || 3500 || PPS || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?board=67.0 Link] || http://notroll.in || US
 |-
 |}
 
