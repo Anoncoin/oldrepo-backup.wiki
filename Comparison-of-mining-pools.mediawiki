@@ -12,6 +12,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Litecoincash.com || 32000 || Proportional || 1% || 2012-07-10 || [https://bitcointalk.org/ Link] || http://litecoincash.com/ || NL
 |-
+| burnside's Pool || 4000 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || http://ltc.kattare.com/ || US
+|-
 | Pool-X.eu || 12000 || PPLNS || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || http://pool-x.eu/ || FR
 |-
 | P2Pool || 7000 || PPLNS || 0% || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub page] || Global
