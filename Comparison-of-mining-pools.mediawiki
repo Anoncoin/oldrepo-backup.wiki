@@ -24,7 +24,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Litecoin PPS Pool || 80000 || PPS || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || http://www.litecoinpool.org/ || UK
 |-
-| Itzod.ru || 20000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || http://litecoin.itzod.ru/ || RU
+| Itzod.ru || 38000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || http://litecoin.itzod.ru/ || RU
 |-
 | notroll.in PPS Pool || 3500 || PPS || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?board=67.0 Link] || http://notroll.in || US
 |-
