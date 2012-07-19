@@ -20,7 +20,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | eWallet Pool || (down) || PPLNS || 0% || 2012-07-06 || [https://bitcointalk.org/index.php?topic=91980.0 Link] || http://mine.liteco.in || US
 |-
-| NuKingsMiningCo || >100 || PPLNS || 0% || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  http://ltc.NuKingsMiningCo.tk || US
+| NuKingsMiningCo || <100 || PPLNS || 0% || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  http://ltc.NuKingsMiningCo.tk || US
 |-
 | burnside's Pool || 4500 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || http://ltc.kattare.com/ || US
 |-
