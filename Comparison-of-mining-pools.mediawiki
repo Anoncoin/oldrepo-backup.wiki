@@ -18,8 +18,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Ecki Co LTD || 2000 || PPLNS || 1% || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE
 |-
-| eWallet Pool || (down) || PPLNS || 0% || 2012-07-06 || [https://bitcointalk.org/index.php?topic=91980.0 Link] || [http://mine.liteco.in Link] || US
-|-
 | NuKingsMiningCo || 1300 || PPLNS || 0% || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  [http://ltc.NuKingsMiningCo.tk Link] || US
 |-
 | burnside's Pool || 6800 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US
