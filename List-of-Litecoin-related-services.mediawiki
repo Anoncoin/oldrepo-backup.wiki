@@ -21,6 +21,7 @@ See [[Comparison of mining pools]].
 
 = Gambling =
 * [http://greenishblue.info/litedice/index.html Litedice] 
+* [http://litecoinlottery.com/ LTC Lottery]
 
 = Hosting =
 * [http://crowncloud.net/ Crowncloud]
