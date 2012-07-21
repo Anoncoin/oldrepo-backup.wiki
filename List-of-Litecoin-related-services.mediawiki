@@ -11,3 +11,6 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Pools =
 See [[Comparison of mining pools]].
+
+= Gambling =
+* [http://greenishblue.info/litedice/index.html Litedice] 
