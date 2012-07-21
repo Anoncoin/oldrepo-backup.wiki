@@ -1,0 +1,13 @@
+This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
+
+= Exchanges =
+* [http://www.btc-e.com/ BTC-E]
+* [http://www.vircurex.com/ Vircurex]
+
+= Wallet services =
+* [http://address.liteco.in/ address.liteco.in] - Client-side Litecoin wallet generator 
+
+= Charts =
+
+= Pools =
+See [[Comparison of mining pools]].
