@@ -12,6 +12,9 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Charts =
 
+= investment =
+[https://bitcointalk.org/index.php?board=67.40 LTCPPT - Litecoin Pirate Pass Through]
+
 = Pools =
 See [[Comparison of mining pools]].
 
