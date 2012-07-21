@@ -42,6 +42,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | 2x Intel Xeon E5504 || 42 || &nbsp; || 2.00 || 2x4 || pooler's cpuminer 2.2.2 || -t16 || Gentoo x64 || &nbsp; 
 |-
+| Intel Core i3 2100 || 19 || ? || 3.10 || 2 (2 HT) || Pooler cpuminer v2.2.2 win64 || -- || Windows 7 x64 || --threads 3 
+|-
 | Intel Core i5 2400 || 17 || ? || 3.10 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || normal priority 
 |-
 | Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
