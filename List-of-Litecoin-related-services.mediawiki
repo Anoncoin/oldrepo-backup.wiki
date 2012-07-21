@@ -1,5 +1,8 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
+= Litecoin tools =
+* [https://bitcointalk.org/index.php?topic=62414.0 ScryptMiner GUI]
+
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
