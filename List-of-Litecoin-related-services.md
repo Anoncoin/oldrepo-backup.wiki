@@ -5,7 +5,7 @@ This page is intended for listing any Litecoin related services, such as exchang
 - [Vircurex](http://www.vircurex.com)
 
 ### Wallet services
-- [Litecoin eWallet](http://wallet.liteco.in) **DEAD**
+-
 
 ### Pools
 - [Pool-X](http://pool-x.eu)
