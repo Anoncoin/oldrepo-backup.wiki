@@ -137,9 +137,9 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
 |-
-| 5850 || 421 || 750 || 1000 MHz || 1200 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 5600, Win7 x64, 12.6ccc, SDK 2.6, pekv2
+| 5850 || 421 || 750 || 1000 MHz || 1200 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 50, gpu_thread_concurrency 5600, Win7 x64, 12.6ccc, SDK 2.6, pekv2
 |-
-| 5850 || 385 || 750 || 915 MHz || 1200 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 5600, Win7 x64, 12.6ccc, SDK 2.6, pekv2
+| 5850 || 385 || 750 || 915 MHz || 1200 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 50, gpu_thread_concurrency 5600, Win7 x64, 12.6ccc, SDK 2.6, pekv2
 |-
 | 5870 || 226 || 300W || 850 MHz || 1200 MHz || Reaper v13 Beta || --
 |-
