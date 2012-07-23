@@ -23,5 +23,9 @@ See [[Comparison of mining pools]].
 * [http://greenishblue.info/litedice/index.html Litedice] 
 * [http://litecoinlottery.com/ LTC Lottery]
 
+= Merchant tools =
+* [https://litepay-app.com/ Litepay]
+
 = Hosting =
 * [http://crowncloud.net/ Crowncloud]
+* [http://Bytesized-hosting.com/ Bytesized]
