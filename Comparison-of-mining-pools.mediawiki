@@ -26,7 +26,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Xurious's PPS Pool || 3200 || PPS || 3% || 2012-??-?? || None || [http://ltc.xurious.com/ Link] || US
 |-
-| LTCMine || 32000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU
+| LTCMine || 47000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU
 |-
 |}
 
