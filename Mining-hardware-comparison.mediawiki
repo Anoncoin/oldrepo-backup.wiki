@@ -185,6 +185,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | ARM Cortex-A9 || 1.64 || ? || 1200 || 2 || pooler's cpuminer 2.2.2 || -- || Debian 7 armhf || Samsung Galaxy S II
 |-
+| Sun UltraSPARC-II || 0.17 || ? || 450 || 1 || pooler's cpuminer 2.2.2 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
+|-
 | Fujitsu SPARC64-VII || 8.96 || ? || 2400 || 4 (8 SMT) || pooler's cpuminer 2.1.4 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
 |-
 | Oracle UltraSPARC T2 || 2.48 || 123 || 1415 || 8 (64 SMT)  || pooler's cpuminer 2.1.4 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
