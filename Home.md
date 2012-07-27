@@ -15,7 +15,7 @@ http://www.litecoin.org/
 
 [[Comparison of mining pools]]
 
-### Merchants
+### Services/Merchants/Tools
 [[List of Litecoin related services]]
 
 ### Technical Issues
