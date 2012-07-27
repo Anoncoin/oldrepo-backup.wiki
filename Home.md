@@ -15,6 +15,9 @@ http://www.litecoin.org/
 
 [[Comparison of mining pools]]
 
+### Merchants
+[[List of Litecoin related services]]
+
 ### Technical Issues
 [[Litecoin API Calls List]]
 
