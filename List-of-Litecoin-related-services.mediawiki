@@ -1,6 +1,9 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
-= Litecoin tools =
+= Litecoin Miners/tools =
+* [https://bitcointalk.org/index.php?topic=55038.0 Pooler's CPU Miner]
+* [https://bitcointalk.org/index.php?topic=92887.0 Scrypt cgminer GPU Miner]
+* [http://wiki.solidcoin.info/wiki/Reaper Reaper GPU Miner]
 * [https://bitcointalk.org/index.php?topic=62414.0 ScryptMiner GUI]
 * [https://bitcointalk.org/index.php?topic=50464.0 LTC Windows Stealth Miner] - Remotely Manage your miners!
 
