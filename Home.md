@@ -8,6 +8,8 @@ http://www.litecoin.org/
 ### Intro
 [[Comparison between Bitcoin and Litecoin]].
 
+[[List of Litecoin related services]]
+
 ### Mining
 [[Mining hardware comparison]]
 
