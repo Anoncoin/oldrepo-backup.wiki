@@ -162,9 +162,9 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 6850 || 271 || ? || 945 MHz || 1005 MHz || Reaper v13 Beta || 2 GPU Threads @ 128 Worksize @ Aggression 17
 |-
-| 6870 || 392 || ? || 900 MHz || 800 MHz || cgminer || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18. Gentoo, 12.6, SDK 2.7
+| 6870 || 392 || ? || 900 MHz || 800 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18 ; Gentoo, driver 12.6, SDK 2.7
 |-
-| 6930 || 320 || ? || 1000 MHz || 900 MHz || cgminer || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19. Gentoo, 12.6, SDK 2.7
+| 6930 || 320 || ? || 1000 MHz || 900 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19 ; Gentoo, driver 12.6, SDK 2.7
 |-
 | 6950 || 398 || ? || 800 MHz || 1350 MHz || Reaper v13 Beta || Stock Shaders @ Aggression 18, gpu_thread_concurrency 5632
 |-
