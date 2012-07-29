@@ -62,6 +62,12 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i7 2600K || 49 || ? || 4.60 || 4 (8 HT) || pooler's cpuminer v? || -- || Windows 7 x64 || normal priority 
 |-
+| Intel Core i7 2600K || 132 || ? || 3.40 || 3 (6 HT) || Reaper beta 1 || -- || Windows 7 x64 || aggression 12
+cpu_mining_threads 6
+sharethreads 10
+lookup_gap 2
+gpu_thread_concurrency 6144 /zhezhe
+|-
 | Intel Core i7 3770 || 60 || ? || 4.38 || 4 (8 HT) || pooler's cpuminer v2.2.2 || -t 8 || Windows 7 x64 || bclck 107 mhz, Multiplier 41
 |-
 | Intel Core i7 3930K || 98 || 200 || 4.50 || 6 (12 HT) || pooler's cpuminer v2.2.2 || -t 11 || Windows 7 x64 || Last thread used for GPU Mining
@@ -171,6 +177,12 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 | 6950 || 522 || 650W || 955 MHz || 1270 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios) @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
 |-
 | 6950 || 445 || 650W || 890 MHz || 1300 MHz || Reaper v13 Beta 4 || Stock Shaders @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
+|-
+| 6950 || 450 || ? || 840 MHz || 1250 MHz || Reaper v13 Beta 1 || aggression 16
+threads_per_gpu 2
+sharethreads 10
+lookup_gap 2
+gpu_thread_concurrency 6144 /zhezhe
 |-
 | 7770 || 140 || &nbsp; || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |}
