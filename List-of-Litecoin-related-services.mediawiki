@@ -1,21 +1,14 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
-= Exchanges =
-* [http://www.btc-e.com/ BTC-E]
-* [http://www.vircurex.com/ Vircurex]
-
 = Forums =
+* [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
 * [http://litecoinforums.org/ Litecoin Forums]
 
 = Block Explorers =
-* [http://abe.liteco.in/ Abe.Liteco.in]
-
-= Profit Calculators =
-* [http://allchains.info/ Allchains]
-* [http://calc.litecoin.net/calc.php Calc.Litecoin.net]
+* [http://explorer.litecoin.net/ explorer.Liteco.in]
 
 = Wallet services =
-* [http://address.liteco.in/ Address.Liteco.in] - Client-side Litecoin wallet generator 
+* [http://address.litecoin.net/ address.litecoin.net] - Client-side Litecoin wallet generator 
 
 = Charts =
 * [http://www.cryptotron.com/ CryptoTron]
@@ -41,6 +34,14 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Services =
 * [https://bitcointalk.org/index.php?topic=96088.0 Software development services]
+
+= Exchanges =
+* [http://www.btc-e.com/ BTC-E]
+* [http://www.vircurex.com/ Vircurex]
+
+= Mining Calculators =
+* [http://allchains.info/ Allchains]
+* [http://calc.litecoin.net/calc.php calc.litecoin.net]
 
 = Litecoin Miners/Tools =
 * [https://bitcointalk.org/index.php?topic=55038.0 Pooler's CPU Miner]
