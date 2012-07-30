@@ -26,6 +26,7 @@ See [[Comparison of mining pools]].
 = Gambling =
 * [http://greenishblue.info/litedice/index.html Litedice] 
 * [http://litecoinlottery.com/ LTC Lottery]
+* [http://spendlitecoin.com/poker/ Poker]
 
 = Merchant tools =
 * [https://litepay-app.com/ Litepay]
