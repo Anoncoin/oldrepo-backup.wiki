@@ -4,8 +4,14 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
 
+= Forums =
+* [http://litecoinforums.org/ Litecoin Forums]
+
+= Block Explorers =
+* [http://abe.liteco.in/ Abe.Liteco.in]
+
 = Wallet services =
-* [http://address.liteco.in/ address.liteco.in] - Client-side Litecoin wallet generator 
+* [http://address.liteco.in/ Address.Liteco.in] - Client-side Litecoin wallet generator 
 
 = Charts =
 * [http://www.cryptotron.com/ CryptoTron]
