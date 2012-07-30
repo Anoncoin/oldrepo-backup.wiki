@@ -10,6 +10,10 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Block Explorers =
 * [http://abe.liteco.in/ Abe.Liteco.in]
 
+= Profit Calculators =
+* [http://allchains.info/ Allchains]
+* [http://calc.litecoin.net/calc.php Calc.Litecoin.net]
+
 = Wallet services =
 * [http://address.liteco.in/ Address.Liteco.in] - Client-side Litecoin wallet generator 
 
