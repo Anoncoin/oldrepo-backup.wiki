@@ -1,8 +1,9 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
 = Forums =
+* [http://litecoinforums.org/ Litecoinforums.org]
+* [http://litecointalk.eu/ Litecointalk.eu]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
-* [http://litecoinforums.org/ Litecoin Forums]
 
 = Block Explorers =
 * [http://explorer.litecoin.net/ explorer.litecoin.net]
