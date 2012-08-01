@@ -3,6 +3,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Forums =
 * [http://litecoinforums.org/ Litecoinforums.org]
 * [http://litecointalk.eu/ Litecointalk.eu]
+* [http://ghub.name/ltc/ Litecoin Image Board]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
 
 = Block Explorers =
