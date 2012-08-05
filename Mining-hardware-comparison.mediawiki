@@ -44,7 +44,7 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || --
 |-
-| Intel Core i5 2400S || 32.8 || ? || 2.50 || 4 || pooler's cpuminer 2.2.2 || -- || Linux Mint 13 || -- 
+| Intel Core i5 2400S || 32.8 || ? || 2.50 || 4 || pooler's cpuminer 2.2.3 || -- || Linux Mint 13 || -- 
 |-
 | Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
 |-
@@ -197,11 +197,11 @@ gpu_thread_concurrency 6144 /zhezhe
 |-
 | PlayStation3 FAT 80GB (FW 3.15) || 34 || 129 || 3200 || 1 (2 Hyper) + 6 SPU || ssvb's cpuminer || -- || Gentoo Linux, 32-bit || SPU code compiled with spu-elf-gcc 4.6.2
 |-
-| ARM 1176JZ(F)-S || 0.18 || ? || 412 || 1 || pooler's cpuminer 2.2.2 || -- || Darwin 10 || iPhone 3G
+| ARM 1176JZ(F)-S || 0.19 || ? || 412 || 1 || pooler's cpuminer 2.2.3 || -- || Darwin 10 || iPhone 3G
 |-
-| ARM Cortex-A8 || 0.56 || ? || 800 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu 10.10 ||
+| ARM Cortex-A8 || 0.62 || ? || 800 || 1 || pooler's cpuminer 2.2.3 || -- || Ubuntu 10.10 || CFLAGS="-O3 -mfpu=neon"
 |-
-| ARM Cortex-A9 || 1.64 || ? || 1200 || 2 || pooler's cpuminer 2.2.2 || -- || Debian 7 armhf || Samsung Galaxy S II
+| ARM Cortex-A9 || 2.39 || ? || 1200 || 2 || pooler's cpuminer 2.2.3 || -- || Debian 7 armhf || Samsung Galaxy S II - CFLAGS="-O3 -mfpu=neon"
 |-
 | Sun UltraSPARC-II || 0.17 || ? || 450 || 1 || pooler's cpuminer 2.2.2 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
 |-
