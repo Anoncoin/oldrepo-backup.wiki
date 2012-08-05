@@ -4,9 +4,9 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! Launched !! Forum !! Website !! Location
 |-
-| OzCoin || 32000 || Proportional || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozco.in/ Link] || AU
+| OzCoin || 20000 || Proportional || 0% || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozco.in/ Link] || AU
 |-
-| Coinotron || 45000 || Proportional/PPS || 3% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL
+| Coinotron || 40000 || Proportional/PPS || 3% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL
 |-
 | SimpleCoin.us || (down) || Proportional || 0% || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || [http://www.simplecoin.us/ Link] || US
 |-
@@ -16,19 +16,19 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | P2Pool || 16000 || PPLNS || 0% || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub] || Global
 |-
-| Ecki Co LTD || 2000 || PPLNS || 1% || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE
+| Ecki Co LTD || 3000 || PPLNS || 1% || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE
 |-
 | NuKingsMiningCo || 1000 || PPLNS || 0% || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  [http://ltc.nushor.net Link] || US
 |-
-| burnside's Pool || 12000 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US
+| burnside's Pool || 14000 || PPLNS || 0% || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US
 |-
-| litecoinpool.org || 50000 || PPS || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK
+| litecoinpool.org || 40000 || PPS || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK
 |-
-| notroll.in || 2000 || PPS || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?board=67.0 Link] || [http://notroll.in/ Link] || US
+| notroll.in || 5000 || PPS || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?board=67.0 Link] || [http://notroll.in/ Link] || US
 |-
-| Xurious's Pool || 6000 || PPS || 3% || 2012-07-25 || None || [http://ltc.xurious.com/ Link] || US
+| Xurious's Pool || 6000 || PPS || 3% || 2012-07-25 || [http://forum.litecoin.net/index.php/topic,45.0.html Link] || [http://ltc.xurious.com/ Link] || US
 |-
-| LTCMine.ru || 50000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU
+| LTCMine.ru || 40000 || RSMPPS || 0% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU
 |-
 |}
 
