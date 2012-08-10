@@ -16,6 +16,7 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Atom N450 || 2.61 || 5.5 (TDP) || 1.66 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu Linux, 64-bit || --
 |-
+| Intel Atom N2800 || 5.81 || 6.5 (TDP) || 1.87 || 2 (4 threads) || pooler's cpuminer 2.2.2 || -- || Xubuntu 12.04, 64bit || with no desktop just command line |-
 | Intel Pentium Dual T3400 || 8.5 || 35 (TDP) || 2.16 || 2 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.04, 64-bit
 || --
 |-
