@@ -37,6 +37,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Services =
 * [https://bitcointalk.org/index.php?topic=96088.0 Software development services]
+* [http://forum.litecoin.net/index.php/topic,506.msg786.html Rent a coder]
 
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
