@@ -1,8 +1,7 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
 = Forums =
-* [http://litecoinforums.org/ Litecoinforums.org]
-* [http://litecointalk.eu/ Litecointalk.eu]
+* [http://litecointalk.eu/ Litecointalk.eu] - official Litecoin forum
 * [http://ghub.name/ltc/ Litecoin Image Board]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
 
@@ -53,3 +52,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://wiki.solidcoin.info/wiki/Reaper Reaper GPU Miner]
 * [https://bitcointalk.org/index.php?topic=62414.0 ScryptMiner GUI]
 * [https://bitcointalk.org/index.php?topic=50464.0 LTC Windows Stealth Miner] - Remotely Manage your miners!
+
+
+= More =
+* Take a look at the official Litecoin forum to see more about Litecoin stuff
