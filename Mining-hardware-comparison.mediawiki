@@ -139,7 +139,7 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 ! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
 |-
-| 4870 || 123 || ? || 775 MHz || 490 MHz || cgminer 2.6.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=100 voltage=1.25 memclock=490 engine=775 engineshaders=800 thread-concurrency=6144 lookup-gap=2 threads=1 intensity=15 temp=60C Xubuntu 12.04 x64 repo ATI drivers and SDK 2.6 http://goo.gl/vP3G9
+| 4870 || 125 || ? || 775 MHz || 475 MHz || cgminer 2.6.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=100 voltage=1.25 memclock=475 engine=775 engineshaders=800 thread-concurrency=6144 lookup-gap=2 threads=1 intensity=17 temp=60C Xubuntu 12.04 x64 repo ATI drivers and SDK 2.6 http://goo.gl/vP3G9
 |-
 | 5770 || 210 || ? || 910 MHz || 1250 MHz || Reaper V13 Beta 4 x644 || 256Work, Agg 17, 4 GPU Threads, Win7 x64
 |-
