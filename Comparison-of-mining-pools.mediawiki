@@ -16,7 +16,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | P2Pool || 16000 || PPLNS || 0% || ? || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub] || P2P || Adaptive
 |-
-| Ecki Co LTD || 3000 || PPLNS || 1% || ? || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE || 14
+| Ecki Co LTD || 3000 || PPLNS || 1% || ? || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH || 14
 |-
 | NuKingsMiningCo || 1000 || PPLNS || 0% || ? || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  [http://ltc.nushor.net Link] || US || 14
 |-
