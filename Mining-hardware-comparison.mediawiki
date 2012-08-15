@@ -28,21 +28,29 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Duo T7250 || 5 || ? || 2.00 || 2 || pooler's cpuminer v? || -- || Ubuntu 8 || running under wine
 |-
+| Intel Core 2 Duo T7500 || 6.5 || ? || 2.20 || 2 || pooler's cpuminer 2.2 || -- || Windows Vista 32-bit || --
+|-
 | Intel Core 2 Duo E2200 || 9.20 || ? || 2.20 || 2 || pooler's cpuminer v2.2.2 || -t 2 || Windows XP Pro. 32-bit || Overclocked to 2.9 ghz
 |-
 | Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 x64 || --
 |-
 | Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
 |-
-| Intel Core 2 Duo T7500 || 6.5 || ? || 2.20 || 2 || pooler's cpuminer 2.2 || -- || Windows Vista 32-bit || --
+| Intel Core 2 Duo E7500 || 13.1 || ? || 2.93 || 2 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
 |-
 | Intel Core 2 Quad Q8400 || 21.6 || ? || 2.66 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || --
 |-
 | Intel Core 2 Quad Q9550 || 27.5 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
 |-
+| Intel Core 2 Quad Q9550 || 32.2 || ? || 3.40(OC) || 4 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
+|-
+| Intel Xeon E5405 || 18.8 || -- || 2.00 || 4 || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
+|-
 | Intel Xeon X5450 || 22 || 120 (TDP) || 3.00 || 4 || pooler's cpuminer v? || -- || Ubuntu Server 10.04.3 LTS x86_64 || nice 19
 |-
 | 2x Intel Xeon E5504 || 42 || &nbsp; || 2.00 || 2x4 || pooler's cpuminer 2.2.2 || -t16 || Gentoo x64 || &nbsp; 
+|-
+| Intel Xeon E5620 || 26.4 || -- || 2.40 || 4 (8 HT) || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
 |-
 | Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || --
 |-
@@ -142,6 +150,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 | 4870 || 127 || ? || 830 MHz || 490 MHz || cgminer 2.6.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=100 voltage=1.25 memclock=490 engine=830 engineshaders=800 thread-concurrency=6144 lookup-gap=2 threads=1 intensity=15 temp=62C Xubuntu 12.04 x64 repo ATI drivers and SDK 2.6 http://goo.gl/vP3G9
 |-
 | 5770 || 210 || ? || 910 MHz || 1250 MHz || Reaper V13 Beta 4 x644 || 256Work, Agg 17, 4 GPU Threads, Win7 x64
+|-
+| 5830 || 282 || ? || 850 MHz || 1250 MHz || cgminer 2.6.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=950 lookup-gap=2 threads=1 intensity=20
 |-
 | 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
 |-
