@@ -55,6 +55,9 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [https://bitcointalk.org/index.php?topic=62414.0 ScryptMiner GUI]
 * [https://bitcointalk.org/index.php?topic=50464.0 LTC Windows Stealth Miner] - Remotely Manage your miners!
 
+= Open Source =
+* [http://forum.litecoin.net/index.php/topic,533.0.html Litecoin Faucet]
+* [https://github.com/g2x3k/litecoin-instawallet-simple Litecoin eWallet  Services]
 
 = More =
 * Take a look at the official Litecoin forum to see more about Litecoin stuff
