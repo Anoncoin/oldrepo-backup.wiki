@@ -16,6 +16,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Charts =
 * [http://www.cryptotron.com/ CryptoTron]
 * [http://marketscry.info/?s=ltcbtc&t=0 MarketSCry]
+* [http://www.ltc-charts.com/ LTC-Charts]
 
 = Investment =
 * [https://bitcointalk.org/index.php?board=67.40 LTCPPT] - Litecoin Pirate Pass Through
