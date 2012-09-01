@@ -36,6 +36,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://crowncloud.net/ Crowncloud]
 * [http://Bytesized-hosting.com/ Bytesized]
 * [http://fennec.name/ FIS] - Fennec Internet Services
+* [http://forum.litecoin.net/index.php/topic,599.0.html / Torrent Seed]
 
 = Services =
 * [https://bitcointalk.org/index.php?topic=96088.0 Software development services]
