@@ -14,20 +14,22 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://address.litecoin.net/ address.litecoin.net] - Client-side Litecoin wallet generator 
 
 = Charts =
+* [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptotron.com/ CryptoTron]
 * [http://marketscry.info/?s=ltcbtc&t=0 MarketSCry]
-* [http://www.ltc-charts.com/ LTC-Charts]
 
 = Investment =
 * [https://bitcointalk.org/index.php?board=67.40 LTCPPT] - Litecoin Pirate Pass Through
 
 = Securities =
 * [https://bitcointalk.org/index.php?topic=93539.0 LTC-MINING] - Burnside's Mining Bond
+* [https://www.litecoinglobal.com/security?s=LTC-CHARTS LTC-CHARTS] - Ad income paid as dividends
 
 = Gambling =
 * [http://greenishblue.info/litedice/index.html Litedice] 
 * [http://litecoinlottery.com/ LTC Lottery]
 * [http://spendlitecoin.com/poker/ Poker]
+* [http://www.ltc-play.com LTC Play] - Litecoin casino with roulette, blackjack and slots
 
 = Merchant tools =
 * [https://litepay-app.com/ Litepay]
