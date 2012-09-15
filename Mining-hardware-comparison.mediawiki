@@ -227,6 +227,8 @@ gpu_thread_concurrency 6144 /zhezhe
 |-
 | ARM Cortex-A9 || 2.39 || ? || 1200 || 2 || pooler's cpuminer 2.2.3 || -- || Debian 7 armhf || Samsung Galaxy S II - CFLAGS="-O3 -mfpu=neon"
 |-
+| ARM Cortex-A9 || 4.72 || ? || 1400 || 4 || pooler's cpuminer 2.2.3 || -- || Gentoo armhf || ODROID-X - CFLAGS="-O3 -mfpu=neon"
+|-
 | Qualcomm Krait || 4.03 || ? || 1500 || 2 || pooler's cpuminer 2.2.3 || -- || Android 4.0.3 || HTC One X - CFLAGS="-O3 -mfpu=neon"
 |-
 | Sun UltraSPARC-II || 0.17 || ? || 450 || 1 || pooler's cpuminer 2.2.2 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
