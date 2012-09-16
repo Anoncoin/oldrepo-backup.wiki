@@ -20,13 +20,13 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | burnside's Pool || 24000 || PPLNS || 0% || - || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US || 2<sup>-12</sup>
 |-
-| Coinotron || 15000 || PPS || - || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-13</sup>
-|-
 | litecoinpool.org || 30000 || PPS || - || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
 | notroll.in || 7000 || PPS || - || 4.8% || 2012-07-11 || [https://bitcointalk.org/index.php?topic=92716.0 Link] || [http://notroll.in/ Link] || US || 2<sup>-12</sup>
 |-
 | Xurious's Pool || 12000 || PPS || - || 3% || 2012-07-25 || [http://forum.litecoin.net/index.php/topic,45.0.html Link] || [http://ltc.xurious.com/ Link] || US || 2<sup>-12</sup>
+|-
+| Coinotron || 15000 || RBPPS || - || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-13</sup>
 |-
 | LTCMine.ru || (down) || RSMPPS || 0% || - || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || 2<sup>-8</sup>
 |-
@@ -36,7 +36,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 * '''Proportional''' - When a block is found, the reward is distributed among all workers proportionally to how many shares each of them has found.
 * '''PPLNS''' - Pay Per Last N Shares. Similar to proportional, but instead of looking at the number of shares in the round, instead looks at the last N shares, regardless of round boundaries.
 * '''PPS''' - Pay Per Share. Each submitted share is worth a certain amount of litecoins. It is risky for pool operators, hence the fee is highest.
-* '''SMPPS''' - Shared Maximum Pay Per Share. Like Pay Per Share, but never pays more than the pool earns.
+* '''RBPPS''' - Round-Based Pay Per Share. Like PPS, but payouts are delayed till a block is found and confirmed by the network. If a found block gets orphaned, earnings relative to it are not paid.
+* '''SMPPS''' - Shared Maximum Pay Per Share. Like PPS, but never pays more than the pool earns.
 * '''RSMPPS''' - Recent Shared Maximum Pay Per Share. Like SMPPS, but aims to prioritize the most recent miners.
 
 === Difficulty ===
