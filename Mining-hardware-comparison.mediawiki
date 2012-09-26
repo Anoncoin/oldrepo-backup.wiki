@@ -185,6 +185,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5970 || 750 || ? || 900 MHz || 1100 MHz || Reaper v13 Beta || 5 GPU Threads @ Aggression 17
 |-
+| 5970 || 760 || ? || 800 MHz || 1000 MHz || Reaper v13 Beta || worksize 256 @ aggression 16 @ threads_per_gpu 1 @ sharethreads 10 @ lookup_gap 2 @ gpu_thread_concurrency 5632
+|-
 | 6770 || 210 || ? || 950 MHz || 1300 MHz || Reaper v13 Beta || @ 256 Worksize @ Aggression 16 @ gpu_thread_concurrency 3100
 |-
 | 6770 || 143 || ? || 800 MHz || 1100 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 11 @ gap 2  @ gpu_thread_concurrency 3096 // MSI Default Clock
