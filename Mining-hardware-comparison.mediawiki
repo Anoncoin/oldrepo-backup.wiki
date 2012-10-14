@@ -219,6 +219,14 @@ sharethreads 10
 lookup_gap 2
 gpu_thread_concurrency 6144 /zhezhe
 |-
+| 6950 || 508.5 || ? || 950 MHz || 1320 MHz || Reaper v13 Beta 4 || aggression 18
+threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cores fully loaded)
+worksize 256
+sharethreads 4
+lookup_gap 2
+gpu_thread_concurrency 8144
+Sapphire toxic 1536 SP
+|-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |-
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
