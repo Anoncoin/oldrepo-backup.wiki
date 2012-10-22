@@ -259,6 +259,8 @@ Sapphire toxic 1536 SP
 |-
 | Oracle UltraSPARC T2 || 2.48 || 123 || 1415 || 8 (64 SMT)  || pooler's cpuminer 2.1.4 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
 |-
+| Oracle UltraSPARC T4 || 11.87 || ? || 2850 || 8 (64 SMT)  || pooler's cpuminer 2.2.3 || -- || Solaris 13 || CFLAGS="-xtarget=t4 -m64 -xO5"
+|-
 | IBM Power 7 || 2.05 || ? || 3100 || 8 || pooler's cpuminer 2.2.0 || -- || AIX 6.1 || CFLAGS="-maix64 -O3"; 2.05 kHash/s measured with 1 CPU core
 |-
 |}
