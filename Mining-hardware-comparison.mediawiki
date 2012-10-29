@@ -220,7 +220,7 @@ lookup_gap 2
 gpu_thread_concurrency 6144 /zhezhe
 |-
 | 6950 || 508.5 || ? || 950 MHz || 1320 MHz || Reaper v13 Beta 4 || aggression 18
-threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu cores are fully loaded)
+threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu cores fully loaded)
 worksize 256
 sharethreads 4
 lookup_gap 2
