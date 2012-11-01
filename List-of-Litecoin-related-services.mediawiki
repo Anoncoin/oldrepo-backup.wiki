@@ -1,3 +1,1 @@
-Go to:
-
-http://wiki.litecoin.net/index.php/List_of_Litecoin_related_services
+Go to [[the official wiki | http://wiki.litecoin.net/index.php/List_of_Litecoin_related_services]].
