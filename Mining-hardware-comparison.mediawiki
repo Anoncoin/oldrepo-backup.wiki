@@ -1,1 +1,266 @@
-Go to [[the official wiki | http://wiki.litecoin.net/index.php/Mining_hardware_comparison]].
+Mining hardware comparison
+
+Below are some statistics about the mining performance of various hardware used in a mining rig.
+
+The table shows (mostly) stock clock numbers. 10-20% performance improvement can be achieved with CPU overclocking tools.
+
+'''Notes:'''
+* kHash/s = total hashing speed of all cores added together
+
+==Intel CPUs==
+{| class="wikitable sortable"
+|-
+! Model !! kHash/s !! Watts !! Clock (GHz) !! Cores !! Miner !! Command line arguments !! Operating system !! Notes
+|-
+| Intel Pentium M || 1.23 || ? || 1.60 || 1 || pooler's cpuminer 2.2 || -- || Gentoo Linux, 32-bit || --
+|-
+| Intel Atom N270 || 2.57 || 5.5 (TDP) || 1.66 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu Linux, 32-bit || --
+|-
+| Intel Atom N450 || 2.61 || 5.5 (TDP) || 1.66 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu Linux, 64-bit || --
+|-
+| Intel Atom N2800 || 5.81 || 6.5 (TDP) || 1.87 || 2 (4 threads) || pooler's cpuminer 2.2.2 || -- || Xubuntu 12.04, 64bit || with no desktop just command line ||
+|-
+| Intel Pentium Dual T3400 || 8.5 || 35 (TDP) || 2.16 || 2 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.04, 64-bit
+|| --
+|-
+| Intel Celeron 440 || 4 || 35 (TDP) || 2.0 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.04, 64-bit
+|| --
+|-
+| Intel Core 2 Duo T5500 || 7.28 || ? || 1.66 || 2 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux, 64-bit || --
+|-
+| Intel Core 2 Duo T7250 || 5 || ? || 2.00 || 2 || pooler's cpuminer v? || -- || Ubuntu 8 || running under wine
+|-
+| Intel Core 2 Duo T7500 || 6.5 || ? || 2.20 || 2 || pooler's cpuminer 2.2 || -- || Windows Vista 32-bit || --
+|-
+| Intel Core 2 Duo E2200 || 9.20 || ? || 2.20 || 2 || pooler's cpuminer v2.2.2 || -t 2 || Windows XP Pro. 32-bit || Overclocked to 2.9 ghz
+|-
+| Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 x64 || --
+|-
+| Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
+|-
+| Intel Core 2 Duo E7500 || 13.1 || ? || 2.93 || 2 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
+|-
+| Intel Core 2 Quad Q8400 || 21.6 || ? || 2.66 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || --
+|-
+| Intel Core 2 Quad Q9550 || 27.5 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
+|-
+| Intel Core 2 Quad Q9550 || 32.2 || ? || 3.40(OC) || 4 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
+|-
+| Intel Xeon E5405 || 18.8 || -- || 2.00 || 4 || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
+|-
+| Intel Xeon X5450 || 22 || 120 (TDP) || 3.00 || 4 || pooler's cpuminer v? || -- || Ubuntu Server 10.04.3 LTS x86_64 || nice 19
+|-
+| 2x Intel Xeon E5504 || 42 || &nbsp; || 2.00 || 2x4 || pooler's cpuminer 2.2.2 || -t16 || Gentoo x64 || &nbsp; 
+|-
+| Intel Xeon E5620 || 26.4 || -- || 2.40 || 4 (8 HT) || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
+|-
+| Intel Core i3 540 || 15.4 || ? || 3.06 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t4 || Windows 7 x64 || --
+|-
+| Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || --
+|-
+| Intel Core i3 2130 || 23 || 65 (TDP) || 3.40 || 2 (4 HT) || pooler's cpuminer 2.2.3 || -t4 || Windows Server 2008 x64 || --
+|-
+| Intel Core i5 2400S || 32.8 || ? || 2.50 || 4 || pooler's cpuminer 2.2.3 || -- || Linux Mint 13 || -- 
+|-
+| Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
+|-
+| Intel Core i5 2500T || 28 || 45 (TDP) || 2.40 || 4 || pooler's cpuminer v? || -- || Ubuntu 11.10 || --
+|-
+| Intel Core i7 740QM || 16 || ? || 1.73 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Windows 7 x64 || --
+|-
+| Intel Core i7 860 || 25 || 153 || 2.80 || 4 (8 HT) || pooler's cpuminer v? || -- || Gentoo Linux, 64-bit || CFLAGS="-O3 -msse2"
+|-
+| Intel Core i7 870 || 35.4 || ? || 3.4 || 4 (8 HT) || pooler's cpuminer 2.2.2 || -t8 || Windows 7 x64 || --
+|-
+| Intel Core i7 920 || 37 || ? || 2.67 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Windows 7 x64 || --
+|-
+| Intel Core i7 920 || 41 || ? || 4.00 || 4 (8 HT) || pooler's cpuminer 2.2.1 || -- || Windows 7 x64 || --
+|-
+| Intel Core i7 2600 || 47.15 || ? || 3.40 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Ubuntu 11.10 || --
+|-
+| Intel Core i7 2600K || 49 || ? || 4.60 || 4 (8 HT) || pooler's cpuminer v? || -- || Windows 7 x64 || normal priority 
+|-
+| Intel Core i7 3770 || 60 || ? || 4.38 || 4 (8 HT) || pooler's cpuminer v2.2.2 || -t 8 || Windows 7 x64 || bclck 107 mhz, Multiplier 41
+|-
+| Intel Core i7 3930K || 98 || 200 || 4.50 || 6 (12 HT) || pooler's cpuminer v2.2.2 || -t 11 || Windows 7 x64 || Last thread used for GPU Mining
+|-
+| Intel Core i7 3960X || 101 || ? || 4.29 || 6 (12 HT) || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || -- 
+|-
+| Intel Core i7 2630QM || 16 || 50 || 2.00 || 4 (8 HT) || pooler's cpuminer v? || -t 6 || Windows 7 x64 || --
+|-
+| Intel Core i7 2760QM || 38 || ? || 2.40 || 4 (8 HT) || pooler's cpuminer v? || -- || Ubuntu 11.10, 64-bit || CFLAGS="-m64 -O3"
+|-
+| Intel Xeon E3-1230 || 44.4 || 80 (TDP) || 3.20 || 4 (8 HT) || pooler's cpuminer 2.2.2 || -- || Debian 6 || --
+|}
+
+==AMD CPUs==
+The speed in kHash/s of a single core of a K10-based CPU can roughly be calculated multiplying the clock frequency in GHz by 1.85.
+{| class="wikitable sortable"
+|-
+! Model !! kHash/s !! Watts !! Clock (GHz) !! Cores !! Miner !! Command line arguments !! Operating system !! Notes
+|-
+| AMD Fusion E-350 || 2.4 || 18 (TDP) || 1.60 || 2 || pooler's cpuminer 2.2.2 || -- || Debian 6 || --
+|-
+| AMD Athlon 64 X2 5600+ || 6.07 || 89 (TDP) || 2.80 || 2 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux, 64-bit || --
+|-
+| AMD Sempron 145 || 10.65 || 45 (TDP) || 2.80 || 2 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux, 64-bit || --
+|-
+| AMD Phenom II X4 940 Black Edition || 20 || 125 (TDP) || 3.00 || 4 || pooler's cpuminer v? || -- || Debian 6, 2.6.32-5-amd64 || nice 19
+|-
+| AMD Phenom II X4 955 Black Edition || 22 || 125 (TDP) || 3.20 || 4 || pooler's cpuminer 2.1.5 || -- || Windows 7 x64 || --
+|-
+| AMD Phenom II X4 955 Black Edition || 27.85 || 125 (TDP) || 3.90 || 4 || pooler's cpuminer 2.1.5 || -- || Windows 7 x64 || --
+|-
+| AMD Phenom II X4 965 Black Edition || ~25 || 125 (TDP) || 4.00 || 4 || pooler's cpuminer 2.1.2 || -- || Windows 
+7 x64 || low priority
+|-
+| AMD Phenom II X6 1045T || 30.4 || 95 (TDP) || 2.70 || 6 || pooler's cpuminer v2.2.3 || --s 6 --threads 6 || Windows 7 x64 || --
+|-
+| AMD Phenom II X6 1055T || 34.6 || 125 (TDP) || 3.10 || 6 || pooler's cpuminer v? || -- || Windows 7 x64 || 15% overclock
+|-
+| AMD Phenom II X6 1055T || 40.1 || 95 (TDP) || 3.50 || 6 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux || 25% overclock
+|-
+| AMD FX 8120  || 46 || ? || 3.25 || 8 || pooler's cpuminer 2.2.2 || -- || Windows 7 x64 || --
+|-
+| AMD FX 8120  || 65 || 125 (TDP) || 4.50 || 4M/8T || ufasoft 64-bit miner || -- || Windows 7 x64 || modifed with XOP instructions
+|-
+| AMD FX 8150  || 56 || 125 (TDP) || 3.60 || 4M/8T || pooler's cpuminer 2.2.2 || -- || Ubuntu 11.10 || --
+|-
+
+|}
+
+==Nvidia GPUs==
+{| class="wikitable sortable"
+|-
+! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
+|-
+| GTX285 || 43 || ? || 680 || 1250 || Reaper v13 Beta || aggression 14
+|-
+| GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
+|-
+| GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
+|-
+| GTX550Ti || 44 || ? || stock (911 MHz) || stock || Reaper v13 Beta 4 || worksize 160, aggression 14, threads_per_gpu 1, sharethreads 8, lookup_gap 1, gpu_thread_concurrency 2047
+|-
+| GTX560 || 75 || ? || 900 || 1025 || Reaper v13 Beta || aggression 14, worksize 128, threads_per_gpu 6, sharethreads 16, gpu_thread_concurrency 4096
+|-
+| GTX560Ti || 71 || ? || ? || ? || Reaper v13 Beta || aggression 12
+|-
+| GTX560Ti || 84 || ? || 1950 || 2150 || Reaper v13 Beta || aggression 17--stable for a few hours
+|-
+| GTX570 || 120 || ? || ? || ? || Reaper v13 Beta || --
+|-
+| GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
+|-
+|}
+
+==ATI (AMD) GPUs==
+{| class="wikitable sortable"
+|-
+! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
+|-
+| 4870 || 127 || ? || 830 MHz || 490 MHz || cgminer 2.6.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=100 voltage=1.25 memclock=490 engine=830 engineshaders=800 thread-concurrency=6144 lookup-gap=2 threads=1 intensity=15 temp=62C Xubuntu 12.04 x64 repo ATI drivers and SDK 2.6 http://goo.gl/vP3G9
+|-
+| 4890 || 145 || ? || 835 MHz || 575 MHz || cgminer 2.7.5 || Powercolor HD4890 113-B79002-103 Win 7 x64 Catalyst 12.4 SDK 2.7 72 C Fanspeed 55% VDDC 1.312 --thread-concurrency 6400 --gpu-threads 1 --intensity 15 --lookup-gap 2 --worksize 128 --no-submit-stale --auto-fan  --temp-target 75 --gpu-engine 835-835 --gpu-memclock 575
+|-
+| 5770 || 210 || ? || 910 MHz || 1250 MHz || Reaper V13 Beta 4 x644 || 256Work, Agg 17, 4 GPU Threads, Win7 x64
+|-
+| 5830 || 282 || ? || 850 MHz || 1250 MHz || cgminer 2.6.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=950 lookup-gap=2 threads=1 intensity=20
+|-
+| 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
+|-
+| 5850 || 290 || ? || 790 MHz || 1100 MHz || Reaper v13 Beta 4 x86 || 256 Worksize, Aggression 15, gpu_thread_concurrency 6500, BAMT Linux x86, Catalyst 12.6, SDK 2.6
+|-
+| 5850 || 312 || ? || 775 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
+|-
+| 5850 || 383 || ? || 900 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
+|-
+| 5850 || 384.4 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 12.6ccc, SDK 2.6, pekv2
+|-
+| 5850 || 384.4 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 12.6ccc, SDK 2.6, pekv2
+|-
+| 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
+|-
+| 5870 || 310 || ? || 920 MHz || 1250 MHz || Reaper v13 Beta || XFX board, 5 GPU Threads @ Aggression 18
+|-
+| 5870 || 440 || ? || 970 MHz || 1200 MHz || Reaper v13 Beta || Refference card, 5 GPU Threads @ Aggression 18
+|-
+| 5970 || 750 || ? || 900 MHz || 1100 MHz || Reaper v13 Beta || 5 GPU Threads @ Aggression 17
+|-
+| 5970 || 760 || ? || 800 MHz || 1000 MHz || Reaper v13 Beta || worksize 256 @ aggression 16 @ threads_per_gpu 1 @ sharethreads 10 @ lookup_gap 2 @ gpu_thread_concurrency 5632
+|-
+| 6770 || 210 || ? || 950 MHz || 1300 MHz || Reaper v13 Beta || @ 256 Worksize @ Aggression 16 @ gpu_thread_concurrency 3100
+|-
+| 6770 || 143 || ? || 800 MHz || 1100 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 11 @ gap 2  @ gpu_thread_concurrency 3096 // MSI Default Clock
+|-
+| 6770 || 200 || ? || 950 MHz || 1000 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18 ; Gentoo x64, driver 12.6, SDK 2.7
+|-
+| 6850 || 216 || ? || 800 MHz || 1025 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6144, Win7 x64, Catalyst 12.6, SDK 2.6
+|-
+| 6850 || 259 || ? || 925 MHz || 1025 MHz || Reaper v13 Beta || 2 GPU Threads @ 256 Worksize @ Aggression 17
+|-
+| 6850 || 271 || ? || 945 MHz || 1005 MHz || Reaper v13 Beta || 2 GPU Threads @ 128 Worksize @ Aggression 17
+|-
+| 6870 || 320 || ? || 900 MHz || 800 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19 ; Gentoo x64, driver 12.6, SDK 2.7
+|-
+| 6870 || 355 || ? || 1050 MHz || 1150 MHz || cgminer 2.7.5 || XFX Black Edition 113-687AZNB-10 Win 7 x64 Catalyst 12.4 SDK 2.7 75 C Fanspeed 70% VDDC 1.250 --thread-concurrency 6720 --gpu-threads 1 --intensity 18 --lookup-gap 2        --worksize 64 --no-submit-stale --auto-fan --temp-target 75 --gpu-engine 1050-1050 --gpu-memclock 1150
+|-
+| 6930 || 392 || ? || 1000 MHz || 900 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18 ; Gentoo x64, driver 12.6, SDK 2.7
+|-
+| 6950 || 398 || ? || 800 MHz || 1350 MHz || Reaper v13 Beta || Stock Shaders @ Aggression 18, gpu_thread_concurrency 5632
+|-
+| 6950 || 522 || ? || 955 MHz || 1270 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios) @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
+|-
+| 6950 || 445 || ? || 890 MHz || 1300 MHz || Reaper v13 Beta 4 || Stock Shaders @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
+|-
+| 6950 || 450 || ? || 840 MHz || 1250 MHz || Reaper v13 Beta 1 || aggression 16
+threads_per_gpu 2
+sharethreads 10
+lookup_gap 2
+gpu_thread_concurrency 6144 /zhezhe
+|-
+| 6950 || 508.5 || ? || 950 MHz || 1320 MHz || Reaper v13 Beta 4 || aggression 18
+threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu cores fully loaded)
+worksize 256
+sharethreads 4
+lookup_gap 2
+gpu_thread_concurrency 8144
+Sapphire toxic 1536 SP
+|-
+| 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
+|-
+| 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
+|}
+
+==Other==
+{| class="wikitable sortable"
+|-
+! Model !! kHash/s !! Watts !! Clock (MHz) !! Cores !! Miner !! Command line arguments !! Operating system !! Notes
+|-
+| PowerMac G5 DP 2.3 || 8.5 || 285 || 2300 || 2 || ssvb's cpuminer || -- || Gentoo Linux, 64-bit || CFLAGS="-O3 -mcpu=970 -fstrict-aliasing"
+|-
+| PlayStation3 FAT 80GB (FW 3.15) || 34 || 129 || 3200 || 1 (2 Hyper) + 6 SPU || ssvb's cpuminer || -- || Gentoo Linux, 32-bit || SPU code compiled with spu-elf-gcc 4.6.2
+|-
+| ARM 1176JZ(F)-S || 0.19 || ? || 412 || 1 || pooler's cpuminer 2.2.3 || -- || Darwin 10 || iPhone 3G
+|-
+| ARM Cortex-A8 || 0.62 || ? || 800 || 1 || pooler's cpuminer 2.2.3 || -- || Ubuntu 10.10 || CFLAGS="-O3 -mfpu=neon"
+|-
+| ARM Cortex-A8 (L2=512KiB) || 0.99 || ? || 1000 || 1 || pooler's cpuminer 2.2.3 || -- || Android 2.2 || Samsung GT-P1000 - CFLAGS="-O3 -mfpu=neon"
+|-
+| ARM Cortex-A9 || 2.39 || ? || 1200 || 2 || pooler's cpuminer 2.2.3 || -- || Debian 7 armhf || Samsung Galaxy S II - CFLAGS="-O3 -mfpu=neon"
+|-
+| ARM Cortex-A9 || 4.72 || 6 || 1400 || 4 || pooler's cpuminer 2.2.3 || -- || Gentoo armhf || ODROID-X (undervolted) - CFLAGS="-O3 -mfpu=neon"
+|-
+| Qualcomm Krait || 4.03 || ? || 1500 || 2 || pooler's cpuminer 2.2.3 || -- || Android 4.0.3 || HTC One X - CFLAGS="-O3 -mfpu=neon"
+|-
+| Sun UltraSPARC-II || 0.17 || ? || 450 || 1 || pooler's cpuminer 2.2.2 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
+|-
+| Fujitsu SPARC64-VII || 8.96 || ? || 2400 || 4 (8 SMT) || pooler's cpuminer 2.1.4 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
+|-
+| Oracle UltraSPARC T2 || 2.48 || 123 || 1415 || 8 (64 SMT)  || pooler's cpuminer 2.1.4 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
+|-
+| Oracle UltraSPARC T4 || 11.87 || ? || 2850 || 8 (64 SMT)  || pooler's cpuminer 2.2.3 || -- || Solaris 11 || CFLAGS="-xtarget=t4 -m64 -xO5"
+|-
+| IBM Power 7 || 2.05 || ? || 3100 || 8 || pooler's cpuminer 2.2.0 || -- || AIX 6.1 || CFLAGS="-maix64 -O3"; 2.05 kHash/s measured with 1 CPU core
+|-
+|}
