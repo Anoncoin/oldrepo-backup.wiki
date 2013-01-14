@@ -48,6 +48,8 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
+* [https://ltcexchange.bitparking.com/main/ Bitparking]
+* [https://www.omnicoins.com/ Omnicoins]
 
 = Mining Calculators =
 * [http://allchains.info/ Allchains]
