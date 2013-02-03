@@ -64,6 +64,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
 |-
+| Intel Core i5 750 || 30 - 31 || 96 (TDP) || 3.30 (OC) || 4 || pooler's cpuminer v2.2.3 || -- || Windows 8 x64 || Overclocked. Normal CPU 2.67GHz.
+|-
 | Intel Core i5 2500T || 28 || 45 (TDP) || 2.40 || 4 || pooler's cpuminer v? || -- || Ubuntu 11.10 || --
 |-
 | Intel Core i7 740QM || 16 || ? || 1.73 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Windows 7 x64 || --
