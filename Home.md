@@ -1,4 +1,4 @@
-## [![Litecoin logo](http://litecoin.org/images/logo.png)](http://www.litecoin.org/) wiki
+## Litecoin wiki
 http://www.litecoin.org/
 
 [Grab the source](https://github.com/litecoin-project/litecoin) - _or_ - [Download the client] (https://github.com/litecoin-project/litecoin/downloads)
