@@ -18,7 +18,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://www.cryptotron.com/ CryptoTron]
 
 = Investment =
-* [https://www.litecoinglobal.com/ LTC-Global]
+* [https://www.litecoinglobal.com/ LTC-Global] - Virtual Security Exchange
 
 = Securities =
 * [https://bitcointalk.org/index.php?topic=93539.0 LTC-MINING] - Burnside's Mining Bond
