@@ -19,7 +19,6 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://marketscry.info/?s=ltcbtc&t=0 MarketSCry]
 
 = Investment =
-* [https://bitcointalk.org/index.php?board=67.40 LTCPPT] - Litecoin Pirate Pass Through
 
 = Securities =
 * [https://bitcointalk.org/index.php?topic=93539.0 LTC-MINING] - Burnside's Mining Bond
