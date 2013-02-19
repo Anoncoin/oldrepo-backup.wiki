@@ -25,6 +25,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [https://www.litecoinglobal.com/security?s=LTC-CHARTS LTC-CHARTS] - Ad income paid as dividends
 
 = Gambling =
+* [http://diceoncrack.com DiceOnCrack ]
 * [http://greenishblue.info/litedice/index.html Litedice] 
 * [http://litecoinlottery.com/ LTC Lottery]
 * [http://spendlitecoin.com/poker/ Poker]
