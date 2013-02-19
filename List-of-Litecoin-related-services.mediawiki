@@ -19,6 +19,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://marketscry.info/?s=ltcbtc&t=0 MarketSCry]
 
 = Investment =
+* [https://www.litecoinglobal.com/ LTC-Global]
 
 = Securities =
 * [https://bitcointalk.org/index.php?topic=93539.0 LTC-MINING] - Burnside's Mining Bond
