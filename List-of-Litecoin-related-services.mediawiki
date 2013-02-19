@@ -16,7 +16,6 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Charts =
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptotron.com/ CryptoTron]
-* [http://marketscry.info/?s=ltcbtc&t=0 MarketSCry]
 
 = Investment =
 * [https://www.litecoinglobal.com/ LTC-Global]
