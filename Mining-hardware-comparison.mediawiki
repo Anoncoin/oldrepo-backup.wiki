@@ -138,6 +138,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX285 || 43 || ? || 680 || 1250 || Reaper v13 Beta || aggression 14
 |-
+| GTX450 || 37 || ? || ? || ? || Reaper v13 Beta || --
+|-
 | GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
 |-
 | GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
