@@ -56,7 +56,9 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i3 540 || 15.4 || ? || 3.06 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t4 || Windows 7 x64 || --
 |-
-| Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || --
+| Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || ---
+|-
+| Intel Core i3 2120 || 21.5 || 65 (TDP) || 3.30 || 2 (4 HT) || pooler's cpuminer 2.2.3 || -t4 || Windows 7 x64 || ~61C with stock cooler ||
 |-
 | Intel Core i3 2130 || 23 || 65 (TDP) || 3.40 || 2 (4 HT) || pooler's cpuminer 2.2.3 || -t4 || Windows Server 2008 x64 || --
 |-
