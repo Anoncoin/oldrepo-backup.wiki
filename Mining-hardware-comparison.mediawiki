@@ -130,7 +130,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | AMD FX 8150  || 56 || 125 (TDP) || 3.60 || 4M/8T || pooler's cpuminer 2.2.2 || -- || Ubuntu 11.10 || --
 |-
-
+| AMD FX 8350  || 41 || 125 (TDP) || 4 || 8 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.10 || --
+|-
 |}
 
 ==Nvidia GPUs==
@@ -245,6 +246,8 @@ Sapphire toxic 1536 SP
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
 |-
 | 7970 || 522 || 250w TDP || 950 MHz || 1700 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576 -- RAM OC'd to 1866MHz (Affect unknown), 13.2 drivers. A higher aggression results in lag and a lower rate. Full build: http://pcpartpicker.com/p/CLNL Would love to see the magic formula for 600KHash/s+
+|-
+| 7970 || 580 || ? || 1170 MHz || 1600 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 28 @ lookup_gap 2 @ gpu_thread_concurrency 24576, 13.1 drivers. -- Gigabyte GV-R797OC-3GD (GPU & RAM overclocked)
 |}
 
 ==Other==
