@@ -18,7 +18,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | NuKingsMiningCo || 1000 || PPLNS || 0% || - || 2012-07-10 || [https://bitcointalk.org/index.php?topic=92603.0 Link] ||  [http://ltc.nushor.net Link] || US || 2<sup>-14</sup>
 |-
-| burnside's Pool || 50000 || PPLNS || 0% || - || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US || 2<sup>-12</sup>
+| burnside's Pool || 117000  || PPLNS || 0% || - || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US || 2<sup>-12</sup>
 |-
 | litecoinpool.org || 68000 || PPS || - || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
