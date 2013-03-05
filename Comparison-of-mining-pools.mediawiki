@@ -28,7 +28,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Coinotron || 18000 || RBPPS || - || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |-
-| LTCMine.ru || (down) || RSMPPS || 0% || - || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || 2<sup>-8</sup>
+| LTCMine.ru || 30000 || PPS || 3% || - || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || floating
 |-
 |}
 
