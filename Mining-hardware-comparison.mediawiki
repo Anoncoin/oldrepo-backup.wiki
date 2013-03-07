@@ -132,6 +132,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | AMD FX 8350  || 41 || 125 (TDP) || 4 || 8 || pooler's cpuminer 2.2.2 || -- || Ubuntu 12.10 || --
 |-
+| AMD FX 8350  || 65 || 125 (TDP) || 4 || 8 || pooler's cpuminer 2.2.2 || -- || win 7 x64 || --
+|-
 |}
 
 ==Nvidia GPUs==
