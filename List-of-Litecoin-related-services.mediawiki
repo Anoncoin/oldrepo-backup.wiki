@@ -56,14 +56,24 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Mining Calculators =
 * [http://allchains.info/ Allchains]
-* [http://calc.litecoin.net/calc.php calc.litecoin.net]
+* [http://ltc.kattare.com/calc.php burnside's Mining Calculator]
 
-= Litecoin Miners/Tools =
+= Miners and Mining Tools =
 * [https://bitcointalk.org/index.php?topic=55038.0 Pooler's CPU Miner]
 * [https://bitcointalk.org/index.php?topic=92887.0 Scrypt cgminer GPU Miner]
 * [http://wiki.solidcoin.info/wiki/Reaper Reaper GPU Miner]
 * [https://bitcointalk.org/index.php?topic=62414.0 ScryptMiner GUI]
 * [https://bitcointalk.org/index.php?topic=50464.0 LTC Windows Stealth Miner] - Remotely Manage your miners!
+
+= Mining Pools =
+* [http://www.p2pool.org/static/ Litecoin p2pool]
+* [http://notroll.in notroll.in LTC PPS Pool]
+* [http://litecoinpool.org litecoinpool.org]
+* [http://ltc.kattare.com burnside's Litecoin Mining Pool]
+* [http://pool-x.eu/ Pool-X]
+* [http://newlc.ozco.in/ OzCoin]
+* [http://coinotron.com/ Coinotron]
+* [http://ltcmine.ru/ Ltcmine.ru]
 
 = Open Source =
 * [http://forum.litecoin.net/index.php/topic,533.0.html Litecoin Faucet]
