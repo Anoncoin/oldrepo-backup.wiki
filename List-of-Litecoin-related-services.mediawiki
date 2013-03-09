@@ -1,9 +1,8 @@
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
 = Forums =
-* [http://litecointalk.eu/ Litecointalk.eu] - official Litecoin forum
+* [http://forum.litecoin.net/ Litecoin.net Forums] - official Litecoin forum
 * [http://litecoinforums.org/ Litecoin Forums]
-* [http://ghub.name/ltc/ Litecoin Image Board]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
 
 = Block Explorers =
@@ -12,10 +11,12 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Wallet services =
 * [http://address.litecoin.net/ address.litecoin.net] - Client-side Litecoin wallet generator 
+* [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
 
 = Charts =
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
-* [http://www.cryptotron.com/ CryptoTron]
+* [http://www.cryptocoincharts.info  Cryptocoin Charts] - orderbook, long time charts
+* [http://btc.penek.org Penek.org CandleSticks/Volume Graphs] - for the BTC-e exchange
 
 = Investment =
 * [https://www.litecoinglobal.com/ LTC-Global] - Virtual Security Exchange
