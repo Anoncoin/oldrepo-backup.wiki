@@ -70,6 +70,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i5 2500T || 28 || 45 (TDP) || 2.40 || 4 || pooler's cpuminer v? || -- || Ubuntu 11.10 || --
 |-
+| Intel Core i5 3470 || 43 || 77 (TDP) || 3.2 || 4 || pooler's cpuminer v2.2.3 || -- || Ubuntu 12.10 || --
+|-
 | Intel Core i7 740QM || 16 || ? || 1.73 || 4 (8 HT) || pooler's cpuminer 2.2 || -- || Windows 7 x64 || --
 |-
 | Intel Core i7 860 || 25 || 153 || 2.80 || 4 (8 HT) || pooler's cpuminer v? || -- || Gentoo Linux, 64-bit || CFLAGS="-O3 -msse2"
