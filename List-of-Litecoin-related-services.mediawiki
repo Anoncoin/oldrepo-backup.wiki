@@ -17,6 +17,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptocoincharts.info  Cryptocoin Charts] - orderbook, long time charts
 * [http://btc.penek.org Penek.org CandleSticks/Volume Graphs] - for the BTC-e exchange
+* [http://www.litecoinpool.org/charts litecoinpool.org] - Network hashrate charts
 
 = Investment =
 * [https://www.litecoinglobal.com/ LTC-Global] - Virtual Security Exchange
