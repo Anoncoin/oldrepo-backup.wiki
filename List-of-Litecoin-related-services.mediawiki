@@ -13,11 +13,12 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://address.litecoin.net/ address.litecoin.net] - Client-side Litecoin wallet generator 
 * [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
 
-= Charts =
+= Charts / Updates =
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptocoincharts.info  Cryptocoin Charts] - orderbook, long time charts
 * [http://btc.penek.org Penek.org CandleSticks/Volume Graphs] - for the BTC-e exchange
 * [http://www.litecoinpool.org/charts litecoinpool.org] - Network hashrate charts
+The #litecoin-market channel on freenode IRC chat provides real-time trade information.
 
 = Investment =
 * [https://www.litecoinglobal.com/ LTC-Global] - Virtual Security Exchange
