@@ -260,7 +260,10 @@ Sapphire toxic 1536 SP
 | 7970 || 682 || 204W || 1000 MHz || 1600 MHz || cgminer 2.10.4 || --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256  Card is a Gigabyte GV-R797OC-3GD, Catalyst 12.10.  Wattage measured approx. with killawatt-ez.  Operating temp is 72C.  OC done with MSi Afterburner.  GUI interaction/100% cpu lowers hashrate slightly.
 |-
 | 7970 || 580 || ? || 1170 MHz || 1600 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 28 @ lookup_gap 2 @ gpu_thread_concurrency 24576, 13.1 drivers. -- Gigabyte GV-R797OC-3GD (GPU & RAM overclocked)
-|}
+|-
+| 7970 || 825 || ? || 1190 MHz || 2000 MHz || cgminer 2.11.2 || Operating temp 65 C, ambient -13 C. -I 13 -g 2. MSI Lightning 3GB GDDR5 OC. Linux, Catalyst 13.1.
+|
+}
 
 ==Other==
 {| class="wikitable sortable"
