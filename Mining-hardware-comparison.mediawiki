@@ -245,7 +245,7 @@ Sapphire toxic 1536 SP
 |-
 | 6990 || 800 - 900 || ~435 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 6,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
-| 6990x2 || 1580 - 1780 || ~910 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 4,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
+| 6990x2 || 1580 - 1780 || ~880 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 4,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |-
