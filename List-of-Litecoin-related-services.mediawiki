@@ -35,7 +35,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://diceoncrack.com DiceOnCrack ]
 * [http://satoshiroulette.com/?mode=LTC Satoshi Roulette LTC ]
 * [http://greenishblue.info/litedice/index.html Litedice] 
-* [http://litecoinlottery.com/ LTC Lottery]
+* [http://www.ltc-lottery.com/ LTC-Lottery.com]
 * [http://spendlitecoin.com/poker/ Poker]
 * [http://www.ltc-play.com LTC Play] - Litecoin casino with roulette, blackjack and slots
 
