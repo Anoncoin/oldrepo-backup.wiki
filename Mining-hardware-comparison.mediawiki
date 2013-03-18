@@ -38,6 +38,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 x64 || --
 |-
+| Intel Core 2 Duo E6750 || 7.28 || ? || 2.66 || 2 || pooler's cpuminer v2.2.3 || -- || Windows Vista Ultimate - 32 Bit || --
+|-
 | Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
 |-
 | Intel Core 2 Duo E7500 || 13.1 || ? || 2.93 || 2 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
