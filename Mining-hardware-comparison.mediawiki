@@ -249,7 +249,7 @@ lookup_gap 2
 gpu_thread_concurrency 8144
 Sapphire toxic 1536 SP
 |-
-| 6970 || 482 || ? || 890 MHz || 1375 MHz || cgminer 2.11.2 || Shaders: 1536 Intensity 18 GPU Threads 2 Worksize 256
+| 6970 || 482 || ? || 890 MHz || 1375 MHz || cgminer 2.11.2 || Shaders: 1536 Intensity 18 GPU Threads 2 Worksize 256 Powertune 20 Lookup-Gap 2
 |-
 | 6990 || 800 - 900 || ~435 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 6,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
