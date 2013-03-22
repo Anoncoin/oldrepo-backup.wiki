@@ -43,10 +43,10 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [https://litepay-app.com/ Litepay]
 
 = Hosting =
+* [http://litehosting.org/ LiteHosting]
 * [http://crowncloud.net/ Crowncloud]
 * [http://Bytesized-hosting.com/ Bytesized]
 * [http://fennec.name/ FIS] - Fennec Internet Services
-* [http://litehosting.org/ LiteHosting]
 * [http://forum.litecoin.net/index.php/topic,599.0.html Torrent Seed]
 
 = Services =
