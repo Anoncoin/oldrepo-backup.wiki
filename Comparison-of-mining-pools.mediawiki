@@ -4,7 +4,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
-| give-me-ltc.com || 70000 || Proportional || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-12</sup>
+| give-me-ltc.com || 80000 || Proportional || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-12</sup>
 |-
 | OzCoin || (down) || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozco.in/ Link] || AU || 2<sup>-12</sup>
 |-
