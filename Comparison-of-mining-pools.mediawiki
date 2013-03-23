@@ -17,7 +17,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Pool-X.eu || 80000 || PPLNS || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || [http://pool-x.eu/ Link] || FR || 2<sup>-14</sup>
 |-
-| P2Pool || 10000 || PPLNS || 0% || - || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub] || P2P || Adaptive
+| P2Pool || 80000 || PPLNS || 0% || - || 2011-11-07 || [https://bitcointalk.org/index.php?topic=47417.0 Link] || [https://github.com/forrestv/p2pool GitHub] || P2P || Adaptive
 |-
 | Ecki Co LTD || 2000 || PPLNS || 1% || - || 2011-11-21 || [https://bitcointalk.org/index.php?topic=51229.0 Link] || [https://miner.ecki.net:444/ Link] || TH, DE || 2<sup>-14</sup>
 |-
