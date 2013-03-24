@@ -7,13 +7,13 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | suprnova.cc || 10000 || Proportional || 0% || - || 2013-03-01 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [https://suprnova.cc/ Link] || EU/DE || 2<sup>-12</sup>
 |-
 |-
-| give-me-ltc.com || 80000 || Proportional || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-12</sup>
-|-
 | OzCoin || (down) || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozco.in/ Link] || AU || 2<sup>-12</sup>
 |-
 | SimpleCoin.us || (down) || Proportional || 0% || - || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || [http://www.simplecoin.us/ Link] || US || ?
 |-
 | Litecoincash.com || 5000 || Proportional || 1% || - || 2012-07-10 || [https://bitcointalk.org/ Link] || [http://litecoincash.com/  Link] || NL || 2<sup>-12</sup>
+|-
+| give-me-ltc.com || 80000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-12</sup>
 |-
 | Pool-X.eu || 80000 || PPLNS || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || [http://pool-x.eu/ Link] || FR || 2<sup>-14</sup>
 |-
