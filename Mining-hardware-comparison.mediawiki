@@ -190,6 +190,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
 |-
+| 5830 || 303 || ? || 917 MHz || 1250 MHz || cgminer 2.1.3 || Ubuntu 12.04 x64, driver 11.11, APP SDK 2.5, GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=917 lookup-gap=2 threads=1 intensity=20
+|-
 | 5850 || 290 || ? || 790 MHz || 1100 MHz || Reaper v13 Beta 4 x86 || 256 Worksize, Aggression 15, gpu_thread_concurrency 6500, BAMT Linux x86, Catalyst 12.6, SDK 2.6
 |-
 | 5850 || 312 || ? || 775 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
