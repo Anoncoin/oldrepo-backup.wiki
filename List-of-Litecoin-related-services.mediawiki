@@ -7,6 +7,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Block Explorers =
 * [http://explorer.litecoin.net/ explorer.litecoin.net]
+* [http://litecoinscout.com/ Litecoin Scout]
 * [http://testnet-explorer.litecoin.net/ Testnet-Explorer.litecoin.net]
 
 = Wallet services =
