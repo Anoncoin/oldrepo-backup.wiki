@@ -259,7 +259,7 @@ Sapphire toxic 1536 SP
 |-
 | 6990x2 || 1580 - 1780 || ~880 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 4,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
-| 7750 || 155.6 || ? || 880 MHz || 1150 MHz || Reaper v13 Beta 4 || @ 128 Worksize @ Aggression 15 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 Sapphire Radeon 7750 Ultimate 72°C
+| 7750 || 155.6 || ~55 || 880 MHz || 1150 MHz || Reaper v13 Beta 4 || @ 128 Worksize @ Aggression 15 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 Sapphire Radeon 7750 Ultimate 72°C
 |-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |-
