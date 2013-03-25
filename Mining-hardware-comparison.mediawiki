@@ -265,6 +265,8 @@ Sapphire toxic 1536 SP
 |-
 | 7850 || 291 || ? || 915 MHz || 1375 MHz || cgminer 2.10.5 || Intensity=13, rest defaults; best core/mem ratio was ~0.67
 |-
+| 7850 || 370 || 130w TDP || 1100 MHz || 1200 MHz || Reaper v13 Beta 4 || worksize 256, aggression 20, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 10240 
+|-
 | 7950 || ~620 || ? || 1025 MHz || 1480 MHz || Reaper v13 Beta 4 || 256 Worksize, vectors 1, Aggression 18, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 24576.  Win7, 13.2 drivers, 1100mV, 1025core, 1480mem (Currently running 1200+ kh/s with 2x).
 |-
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
