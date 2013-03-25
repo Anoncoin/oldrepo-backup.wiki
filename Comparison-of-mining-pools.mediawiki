@@ -13,7 +13,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Litecoincash.com || 5000 || Proportional || 1% || - || 2012-07-10 || [https://bitcointalk.org/ Link] || [http://litecoincash.com/  Link] || NL || 2<sup>-12</sup>
 |-
-| give-me-ltc.com || 225000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-12</sup>
+| give-me-ltc.com || 225000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [https://give-me-ltc.com/ Link] || US/EU || 2<sup>-14</sup>
 |-
 | Pool-X.eu || 80000 || PPLNS || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || [http://pool-x.eu/ Link] || FR || 2<sup>-14</sup>
 |-
