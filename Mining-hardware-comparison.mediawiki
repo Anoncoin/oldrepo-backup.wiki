@@ -204,6 +204,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
 |-
+| 5870 || 420 || ? || 900 MHz || 1200 MHz || Reaper v13 Beta || XFX board, 2 GPU Threads @ Aggression 18
+|-
 | 5870 || 310 || ? || 920 MHz || 1250 MHz || Reaper v13 Beta || XFX board, 5 GPU Threads @ Aggression 18
 |-
 | 5870 || 440 || ? || 970 MHz || 1200 MHz || Reaper v13 Beta || Refference card, 5 GPU Threads @ Aggression 18
