@@ -25,7 +25,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | burnside's Pool || 153000  || PPLNS || 0% || - || 2012-07-15 || [https://bitcointalk.org/index.php?topic=93540.0 Link] || [http://ltc.kattare.com/ Link] || US || 2<sup>-12</sup>
 |-
-| Mining Foreman || 5500  || PPLNS || 0% || - || 2013-03-23 || [http://forum.litecoin.net/index.php?topic=1388.0 Link] || [http://mining-foreman.no-ip.org/ Link] || EU || 2<sup>-12</sup>
+| Mining Foreman || 10000  || PPLNS || 0% || - || 2013-03-23 || [http://forum.litecoin.net/index.php?topic=1388.0 Link] || [http://mining-foreman.no-ip.org/ Link] || EU || 2<sup>-12</sup>
 |-
 | litecoinpool.org || 68000 || PPS || - || 5% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
