@@ -14,7 +14,7 @@ Visit the main project website: http://www.litecoin.org/
 
 2. Join the [Litecoin.net Forums](http://forum.litecoin.net/) and introduce yourself.
 
-3. Decide if you're interested in [mining](https://en.bitcoin.it/wiki/Mining), [development on the core project](https://github.com/litecoin-project/litecoin) or other services, or obtaining litecoins by selling goods and services. Another option to get involved is to exchange your other money for litecoins. 
+3. Decide if you're interested in [mining](https://en.bitcoin.it/wiki/Mining), [development on the core project](https://github.com/litecoin-project/litecoin) or other [services](https://github.com/litecoin-project/litecoin/wiki/List-of-Litecoin-related-services), or obtaining litecoins by selling goods and services. Another option to get involved is to [exchange](https://github.com/litecoin-project/litecoin/wiki/List-of-Litecoin-related-services#wiki-Exchanges) your other money for litecoins. 
 
 ### Mining
 
