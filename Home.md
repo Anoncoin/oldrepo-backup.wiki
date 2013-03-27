@@ -1,4 +1,3 @@
-
 ## What is Litecoin?
 
 Litecoin is a peer-to-peer Internet currency that enables instant payments to anyone in the world. It differs from its parent Bitcoin in that can be efficiently mined with consumer-grade hardware. Litecoin provides faster confirmations (targeted at every 2.5 minutes on average) and uses memory-hard, scrypt-based mining to target the CPUs and GPUs most people already have. The Litecoin network is scheduled to produce four times as many currency units as Bitcoin.
@@ -8,6 +7,14 @@ One of the aims of Litecoin was to provide a mining algorithm that could run at 
 [Download the client] (https://github.com/litecoin-project/litecoin/downloads)  - _or_ -  [Grab the source](https://github.com/litecoin-project/litecoin)
 
 Visit the main project website: http://www.litecoin.org/
+
+### Quick Start
+
+1. [Download the client] (https://github.com/litecoin-project/litecoin/downloads) for your operating system.
+
+2. Join the [Litecoin.net Forums](http://forum.litecoin.net/) and introduce yourself.
+
+3. Decide if you're interested in [mining](https://en.bitcoin.it/wiki/Mining), [development on the core project](https://github.com/litecoin-project/litecoin) or other services, or obtaining litecoins by selling goods and services. Another option to get involved is to exchange your other money for litecoins. 
 
 ### Mining
 
