@@ -14,8 +14,6 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Pentium M || 1.23 || ? || 1.60 || 1 || pooler's cpuminer 2.2 || -- || Gentoo Linux, 32-bit || --
 |-
-| Intel Pentium D || 2.4 || 95 (TDP) || 2.7 || 2 || pooler's cpuminer 2.2.3 || -- || Windows 8, 32-bit || Underclocked 925 chip
-|-
 | Intel Atom N270 || 2.57 || 5.5 (TDP) || 1.66 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu Linux, 32-bit || --
 |-
 | Intel Atom N450 || 2.61 || 5.5 (TDP) || 1.66 || 1 || pooler's cpuminer 2.2.2 || -- || Ubuntu Linux, 64-bit || --
@@ -37,8 +35,6 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 | Intel Core 2 Duo E2200 || 9.20 || ? || 2.20 || 2 || pooler's cpuminer v2.2.2 || -t 2 || Windows XP Pro. 32-bit || Overclocked to 2.9 ghz
 |-
 | Intel Core 2 Duo E6600 || 10.45 || ? || 2.40 || 2 || pooler's cpuminer v2.2.0 || -- || Windows 7 x64 || --
-|-
-| Intel Core 2 Duo E6750 || 7.28 || ? || 2.66 || 2 || pooler's cpuminer v2.2.3 || -- || Windows Vista Ultimate - 32 Bit || --
 |-
 | Intel Core 2 Duo E7300 || 7 || 92 || 2.70 || 2 || pooler's cpuminer v? || -- || Windows XP Pro. 32-bit || idle priority
 |-
@@ -69,8 +65,6 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 | Intel Core i5 750 || 30 - 31 || 96 (TDP) || 3.30 (OC) || 4 || pooler's cpuminer v2.2.3 || -- || Windows 8 x64 || Overclocked. Normal CPU 2.67GHz.
 |-
 | Intel Core i5 2400S || 32.8 || ? || 2.50 || 4 || pooler's cpuminer 2.2.3 || -- || Linux Mint 13 || -- 
-|-
-| Intel Core i5 2400 || 30.8 || ? || 3.1 || 4 || ScryptMiner || -- || Windows 7 x64 || -- 
 |-
 | Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
 |-
@@ -157,8 +151,6 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
 |-
-| GTX480 || 109 || ? || 900 || 2000 || CGMINER || aggression 12, worksize 64
-|-
 | GTX550Ti || 44 || ? || stock (911 MHz) || stock || Reaper v13 Beta 4 || worksize 160, aggression 14, threads_per_gpu 1, sharethreads 8, lookup_gap 1, gpu_thread_concurrency 2047
 |-
 | GTX560 || 75 || ? || 900 || 1025 || Reaper v13 Beta || aggression 14, worksize 128, threads_per_gpu 6, sharethreads 16, gpu_thread_concurrency 4096
@@ -169,11 +161,7 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX570 || 120 || ? || ? || ? || Reaper v13 Beta || --
 |-
-| GTX580x2 || 130 || ? || ? || ? || Reaper v13 Beta || aggression max worksize 128 threads_per_gpu 32 sharethread 8 lookup_gap 1 gpu_thead_concurrency 2047
-|-
 | GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
-|-
-| NVS 4200M || 7 || ? || ? || ? || Reaper v13 Beta || --
 |-
 |}
 
@@ -192,21 +180,17 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
 |-
-| 5830 || 303 || ? || 917 MHz || 1250 MHz || cgminer 2.11.3 || Ubuntu Server 12.04 x64, driver 11.11, APP SDK 2.5, GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=917 lookup-gap=2 threads=1 intensity=20 shaders=1120 thread_concurrency 5600
-|-
 | 5850 || 290 || ? || 790 MHz || 1100 MHz || Reaper v13 Beta 4 x86 || 256 Worksize, Aggression 15, gpu_thread_concurrency 6500, BAMT Linux x86, Catalyst 12.6, SDK 2.6
 |-
 | 5850 || 312 || ? || 775 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
 |-
 | 5850 || 383 || ? || 900 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
 |-
-| 5850 || 384.6 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 13.2B7ccc, SDK 13.2B7installer's, pekv2
+| 5850 || 384.4 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 12.6ccc, SDK 2.6, pekv2
 |-
-| 5850 || 384.6 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 13.2B7ccc, SDK 13.2B7installer's, pekv2
+| 5850 || 384.4 || ? || 908 MHz || 1160 MHz || ckolivas-cgminer-43752ee 2.5.0 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 12.6ccc, SDK 2.6, pekv2
 |-
 | 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
-|-
-| 5870 || 420 || ? || 900 MHz || 1200 MHz || Reaper v13 Beta || XFX board, 2 GPU Threads @ Aggression 18
 |-
 | 5870 || 310 || ? || 920 MHz || 1250 MHz || Reaper v13 Beta || XFX board, 5 GPU Threads @ Aggression 18
 |-
@@ -257,23 +241,15 @@ lookup_gap 2
 gpu_thread_concurrency 8144
 Sapphire toxic 1536 SP
 |-
-| 6970 || 482 || ? || 890 MHz || 1375 MHz || cgminer 2.11.2 || Shaders: 1536 Intensity 18 GPU Threads 2 Worksize 256 Powertune 20 Lookup-Gap 2
+| 6970 || 500 || ? || 950 MHz || ? MHz || ? || ?
 |-
 | 6990 || 800 - 900 || ~435 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 6,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
 | 6990x2 || 1580 - 1780 || ~880 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 4,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
 |-
-| 7750 || 141 || 55W TDP || 800 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 128 Worksize @ Aggression 15 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
-|-
-| 7750 || 155.6 || ~55 || 880 MHz || 1150 MHz || Reaper v13 Beta 4 || @ 128 Worksize @ Aggression 15 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 Sapphire Radeon 7750 Ultimate 72°C
-|-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |-
 | 7850 || 350 || ? || 1000 MHz || 1350 MHz || cgminer 2.10.5 || Intensity 13 (any higher gives lower hashrate) all other cgminer settings are default
-|-
-| 7850 || 291 || ? || 915 MHz || 1375 MHz || cgminer 2.10.5 || Intensity=13, rest defaults; best core/mem ratio was ~0.67
-|-
-| 7850 || 370 || 130w TDP || 1100 MHz || 1200 MHz || Reaper v13 Beta 4 || worksize 256, aggression 20, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 10240 
 |-
 | 7950 || ~620 || ? || 1025 MHz || 1480 MHz || Reaper v13 Beta 4 || 256 Worksize, vectors 1, Aggression 18, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 24576.  Win7, 13.2 drivers, 1100mV, 1025core, 1480mem (Currently running 1200+ kh/s with 2x).
 |-
@@ -284,12 +260,6 @@ Sapphire toxic 1536 SP
 | 7970 || 682 || 204W || 1000 MHz || 1600 MHz || cgminer 2.10.4 || --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256  Card is a Gigabyte GV-R797OC-3GD, Catalyst 12.10.  Wattage measured approx. with killawatt-ez.  Operating temp is 72C.  OC done with MSi Afterburner.  GUI interaction/100% cpu lowers hashrate slightly.
 |-
 | 7970 || 580 || ? || 1170 MHz || 1600 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 28 @ lookup_gap 2 @ gpu_thread_concurrency 24576, 13.1 drivers. -- Gigabyte GV-R797OC-3GD (GPU & RAM overclocked)
-|-
-| 7970 || 604 || ? || 1175 MHz || 1880 MHz || cgminer version 2.11.3 || --intensity 13 --worksize 256 -g 1 --thread-concurrency 8192 - Catalyst 13.3 beta3
-|-
-| 7970 || 520 || ? || 1110 MHz || 1575 MHz || Reaper 13 Beta 4 || --intensity 13 --worksize 256 -g 1 --thread-concurrency 24000 --sharethreads 28 Catalyst 13.1 Win7 x64
-|-
-| 7970 || 837 || ? || 1210 MHz || 2000 MHz || cgminer 2.11.2 || Operating temp 65 C, ambient -13 C. -I 13 -g 2. MSI Lightning 3GB GDDR5 OC. Linux, Catalyst 13.1.
 |}
 
 ==Other==
