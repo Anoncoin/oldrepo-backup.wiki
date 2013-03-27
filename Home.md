@@ -6,6 +6,8 @@ http://www.litecoin.org/
 ***
 
 ### Intro
+[[What is Litecoin?]]
+
 [[Comparison between Bitcoin and Litecoin]].
 
 [[List of Litecoin related services]]
