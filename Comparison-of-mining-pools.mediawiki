@@ -7,7 +7,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | suprnova.cc || 10000 || Proportional || 0% || - || 2013-03-01 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [https://suprnova.cc/ Link] || EU/DE || 2<sup>-12</sup>
 |-
 |-
-| OzCoin || (down) || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozco.in/ Link] || AU || 2<sup>-12</sup>
+| OzCoin || 85000 || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || AU || 2<sup>-12</sup>
 |-
 | SimpleCoin.us || (down) || Proportional || 0% || - || 2011-10-26 || [https://bitcointalk.org/index.php?topic=45347.0 Link] || [http://www.simplecoin.us/ Link] || US || ?
 |-
