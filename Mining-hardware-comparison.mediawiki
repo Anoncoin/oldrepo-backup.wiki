@@ -186,11 +186,11 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 5850 || 312 || ? || 775 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
 |-
-| 5850 || 383 || ? || 900 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6
+| 5850 || 383 || ? || 900 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6 
 |-
-| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
+| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
 |-
-| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 . Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
+| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
 |-
 | 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
 |-
