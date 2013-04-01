@@ -37,7 +37,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | LTCMine.ru || 320000 || PPS || - || 3% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
 |-
-| MNLAN Pool || 0 || P2Pool || - || 2% || 2013-30-03 || [Link] || [http://mine.mnlan.net/ Link] || US || P2Pool
+| MNLAN Pool || 0 || PPLNS || 2% || - || 2013-30-03 || [Link] || [http://mine.mnlan.net/ Link] || US || P2Pool
 |}
 
 === Reward types ===
