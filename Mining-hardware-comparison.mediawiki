@@ -231,6 +231,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | 6950 || 522 || ? || 955 MHz || 1270 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios) @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
 |-
+| 6950 || 484 || ? || 920 MHz || 1300 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios),  256 Worksize, Aggression 18, threads_per_gpu 2, sharethreads 4, lookup_gap 2, gpu_thread_concurrency 6144, long_polling yes
+|-
 | 6950 || 445 || ? || 890 MHz || 1300 MHz || Reaper v13 Beta 4 || Stock Shaders @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
 |-
 | 6950 || 450 || ? || 840 MHz || 1250 MHz || Reaper v13 Beta 1 || aggression 16
