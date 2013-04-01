@@ -68,6 +68,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i5 2500K || 31 || 103 || 5.00 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || low priority 
 |-
+| Intel Core i5 3570K || 55 || 83 || 4.5 || 4 || pooler's cpuminer 2.2.2 || -- || Windows 7 x64 || low priority 
+|-
 | Intel Core i5 2500T || 28 || 45 (TDP) || 2.40 || 4 || pooler's cpuminer v? || -- || Ubuntu 11.10 || --
 |-
 | Intel Core i5 3470 || 43 || 77 (TDP) || 3.2 || 4 || pooler's cpuminer v2.2.3 || -- || Ubuntu 12.10 || --
