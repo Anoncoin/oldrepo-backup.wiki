@@ -8,6 +8,9 @@ One of the aims of Litecoin was to provide a mining algorithm that could run at 
 
 Visit the main project website: http://www.litecoin.org/
 
+### Why Litecoin?
+[Reasons for Litecoin: Why you should mine and trade them](http://www.reddit.com/r/litecoin/comments/1bbfdc/will_mining_litecoins_make_me_more_money_than/)
+
 ### Quick Start
 
 1. [Download the client] (https://github.com/litecoin-project/litecoin/downloads) for your operating system.
