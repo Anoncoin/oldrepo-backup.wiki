@@ -281,6 +281,8 @@ Sapphire toxic 1536 SP
 |-
 | ARM 1176JZ(F)-S || 0.19 || ? || 412 || 1 || pooler's cpuminer 2.2.3 || -- || Darwin 10 || iPhone 3G
 |-
+| ARM 1176JZF-S || 0.5 || 3.5 || 1000 || 1 || pooler's cpuminer 2.2.3 || -- || Raspbian || Raspberry Pi (Model B)
+|-
 | ARM Cortex-A8 || 0.62 || ? || 800 || 1 || pooler's cpuminer 2.2.3 || -- || Ubuntu 10.10 || CFLAGS="-O3 -mfpu=neon"
 |-
 | ARM Cortex-A8 (L2=512KiB) || 0.99 || ? || 1000 || 1 || pooler's cpuminer 2.2.3 || -- || Android 2.2 || Samsung GT-P1000 - CFLAGS="-O3 -mfpu=neon"
