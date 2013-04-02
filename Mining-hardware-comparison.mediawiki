@@ -262,6 +262,8 @@ Sapphire toxic 1536 SP
 |-
 | 7850 || 350 || ? || 1000 MHz || 1350 MHz || cgminer 2.10.5 || Intensity 13 (any higher gives lower hashrate) all other cgminer settings are default
 |-
+| 7850 || 350 || ? || 1000 MHz || 1300 MHz || cgminer 2.11.3 || Intensity 17, voltage 1.0v
+|-
 | 7950 || ~620 || ? || 1025 MHz || 1480 MHz || Reaper v13 Beta 4 || 256 Worksize, vectors 1, Aggression 18, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 24576.  Win7, 13.2 drivers, 1100mV, 1025core, 1480mem (Currently running 1200+ kh/s with 2x).
 |-
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
