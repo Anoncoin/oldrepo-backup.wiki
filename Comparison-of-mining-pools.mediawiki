@@ -27,7 +27,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Mining Foreman || 18,000  || PPLNS || 0% || - || 2013-03-23 || [http://forum.litecoin.net/index.php?topic=1388.0 Link] || [http://mining-foreman.no-ip.org/ Link] || EU || 2<sup>-12</sup>
 |-
-| CoinPool || 11,000  || PPLNS || 2% || - || 2013-03-23 || [http://forum.litecoin.net/index.php/topic,1581.0.html Link] || [http://coinpool.net/ Link] || EU || Dynamic
+| CoinPool || 22,000  || PPLNS || 2% || - || 2013-03-23 || [http://forum.litecoin.net/index.php/topic,1581.0.html Link] || [http://coinpool.net/ Link] || EU || Dynamic
 |-
 | litecoinpool.org || 432,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
