@@ -33,7 +33,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Xurious's Pool || (down) || PPS || - || 3% || 2012-07-25 || [http://forum.litecoin.net/index.php/topic,45.0.html Link] || [http://ltc.xurious.com/ Link] || US || 2<sup>-12</sup>
 |-
-| Coinotron || 322,000 || RBPPS || - || 2% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
+| Coinotron || 322,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |-
 | LTCMine.ru || 320,000 || PPS || - || 3% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
 |-
