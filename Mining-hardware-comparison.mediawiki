@@ -90,7 +90,9 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i7 2600K || 49 || ? || 4.60 || 4 (8 HT) || pooler's cpuminer v? || -- || Windows 7 x64 || normal priority 
 |-
-| Intel Core i7 3770 || 60 || ? || 4.38 || 4 (8 HT) || pooler's cpuminer v2.2.2 || -t 8 || Windows 7 x64 || bclck 107 mhz, Multiplier 41
+| Intel Core i7 2700K || 50 || 80 || 3.9 || 4 (8 HT) || ScryptMiner GUI x64 || -- || Windows 7 x64 || --
+|-
+| Intel Core i7 3770 || 60 || ? || 4.38  || 4 (8 HT) || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || bclck 107 mhz, Multiplier 41 
 |-
 | Intel Core i7 3930K || 98 || 200 || 4.50 || 6 (12 HT) || pooler's cpuminer v2.2.2 || -t 11 || Windows 7 x64 || Last thread used for GPU Mining
 |-
