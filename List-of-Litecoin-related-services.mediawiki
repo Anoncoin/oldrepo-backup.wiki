@@ -15,6 +15,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
 
 = Charts / Updates =
+* [http://litecoinexchangerate.org LitecoinExchangeRate.org] - exchange rate vs. many currencies
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptocoincharts.info  Cryptocoin Charts] - orderbook, long time charts
 * [http://btc.penek.org Penek.org CandleSticks/Volume Graphs] - for the BTC-e exchange
@@ -62,6 +63,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 
 = Mining Calculators =
 * [http://allchains.info/ Allchains]
+* [http://litecoinminingcalculator.com LitecoinMiningCalculator.com]
 * [http://ltc.kattare.com/calc.php burnside's Mining Calculator]
 
 = Miners and Mining Tools =
