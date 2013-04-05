@@ -56,7 +56,7 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i3 540 || 15.4 || ? || 3.06 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t4 || Windows 7 x64 || --
 |-
-| Intel Core i3 2100 || 19 || ? || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || ---
+| Intel Core i3 2100 || 19 || 29 || 3.10 || 2 (4 HT) || pooler's cpuminer 2.2.2 || -t3 || Windows 7 x64 || ---
 |-
 | Intel Core i3 2120 || 21.5 || 65 (TDP) || 3.30 || 2 (4 HT) || pooler's cpuminer 2.2.3 || -t4 || Windows 7 x64 || ~61C with stock cooler ||
 |-
@@ -205,9 +205,9 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5850 || 383 || ? || 900 MHz || 1000 MHz || Reaper v13 Beta 4 x64 || 256 Worksize, Aggression 18, gpu_thread_concurrency 6500, Win7 x64, Catalyst 12.6, SDK 2.6 
 |-
-| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
+| 5850 || 400.9 || 170 || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
 |-
-| 5850 || 400.9 || ? || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
+| 5850 || 400.9 || 170 || 944 MHz || 1180 MHz || cgminer-2.11.3-win32 || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.2B7ccc, SDK 13.2B7 supplied, pekv2
 |-
 | 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
 |-
