@@ -8,6 +8,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Block Explorers =
 * [http://explorer.litecoin.net/ explorer.litecoin.net]
 * [http://litecoinscout.com/ Litecoin Scout]
+* [http://ltc.block-explorer.com ltc.block-explorer.com]
 * [http://testnet-explorer.litecoin.net/ Testnet-Explorer.litecoin.net]
 
 = Wallet services =
@@ -15,6 +16,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
 
 = Charts / Updates =
+* [http://ltc.block-explorer.com/charts ltc.block-explorer.com] - full trade data history, blockchain analytics
 * [http://litecoinexchangerate.org LitecoinExchangeRate.org] - exchange rate vs. many currencies
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
 * [http://www.cryptocoincharts.info  Cryptocoin Charts] - orderbook, long time charts
@@ -36,6 +38,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 = Gambling =
 * [http://diceoncrack.com DiceOnCrack ]
 * [http://satoshiroulette.com/?mode=LTC Satoshi Roulette LTC ]
+* [http://litecoindice.com Litecoin Dice]
 * [http://greenishblue.info/litedice/index.html Litedice] 
 * [http://www.ltc-lottery.com/ LTC-Lottery.com]
 * [http://spendlitecoin.com/poker/ Poker]
