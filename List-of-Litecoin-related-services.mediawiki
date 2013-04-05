@@ -36,7 +36,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [https://bitcointalk.org/index.php?topic=145006.0 CryptoClothing ]
 
 = Gambling =
-* [http://litecoionhilo.com Litecoin Hi-Lo Card Game ]
+* [http://litecoinhilo.com Litecoin Hi-Lo Card Game ]
 * [http://diceoncrack.com DiceOnCrack ]
 * [http://satoshiroulette.com/?mode=LTC Satoshi Roulette LTC ]
 * [http://litecoindice.com Litecoin Dice]
