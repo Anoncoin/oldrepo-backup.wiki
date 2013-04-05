@@ -229,7 +229,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6570 || 55 || ? || 650 MHz || 900 MHz || cgminer version 2.10.5 || @ 256 Worksize @ Aggression 16 @ gpu_thread_concurrency 5760
 |-
-| 6750 ||  || ? || 735 MHz || 1150 MHz || GUIMiner-scrypt alpha v0.2 || @ 128 Worksize @ intensity 16 @ gpu_thread_concurrency 4096 @ i GPU thread @ 1 Vector
+| 6750 || 160 || ? || 735 MHz || 1150 MHz || GUIMiner-scrypt alpha v0.2 || @ 128 Worksize @ intensity 16 @ gpu_thread_concurrency 4096 @ i GPU thread @ 1 Vector
 |-
 | 6770 || 210 || ? || 950 MHz || 1300 MHz || Reaper v13 Beta || @ 256 Worksize @ Aggression 16 @ gpu_thread_concurrency 3100
 |-
