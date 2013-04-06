@@ -7,7 +7,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | OzCoin || 85,000 || Proportional || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || AU || 2<sup>-12</sup>
 |-
-| suprnova.cc || 10,000 || Proportional || 0% || - || 2013-03-20 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [https://suprnova.cc/ Link] || DE || 2<sup>-12</sup>
+| suprnova.cc || 40,000 || Proportional || 0% || - || 2013-03-20 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [https://suprnova.cc/ Link] || DE || 2<sup>-12</sup>
 |-
 | give-me-ltc.com || 920,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
