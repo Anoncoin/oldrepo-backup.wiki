@@ -179,9 +179,11 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX660Ti || 112 || ? || ? || ? || Cudaminer || EVGA Superclocked+ 3GB RAM https://bitcointalk.org/index.php?topic=167229
 |-
-| GTX670 || 106 || ? || 915 || 3004 || Cudaminer 2013-04-06 || --
+| GTX670 || 106 || ? || 915 (1084) || 3004 || Cudaminer 2013-04-06 || --
 |-
-| GTX670 || 116 || ? || 1015 || 3104 || Cudaminer 2013-04-06 || --
+| GTX670 || 115 || ? || 1015 (1176) || 3104 || Cudaminer 2013-04-06 || --
+|-
+| GTX670 || 120 || ? || 1065 (1228) || 3254 || Cudaminer 2013-04-06 || --
 |-
 | GTX570 || 120 || ? ||800 || 2000 || Reaper v13 Beta || worksize 128, aggression 14, threads_per_gpu 1
 sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
