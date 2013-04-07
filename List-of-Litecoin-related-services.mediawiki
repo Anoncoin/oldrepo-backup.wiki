@@ -44,6 +44,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://www.ltc-lottery.com/ LTC-Lottery.com]
 * [http://spendlitecoin.com/poker/ Poker]
 * [http://www.ltc-play.com LTC Play] - Litecoin casino with roulette, blackjack and slots
+* [http://www.winvery.com Winvery] - High Stakes flash Casino & Poker accepting Litecoins
 
 = Merchant tools =
 * [https://litepay-app.com/ Litepay]
