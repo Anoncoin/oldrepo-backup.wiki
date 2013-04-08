@@ -153,6 +153,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 ! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
 |-
+| GT440 || 18.5 || ? || 810 || 1620 || Cudaminer || Stock clocks.
+|-
 | GT520 || 9 || ? || ? || ? || Cudaminer || Stock running, stock clocks. https://bitcointalk.org/index.php?topic=167229.msg1744139#msg1744139
 |-
 | GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
