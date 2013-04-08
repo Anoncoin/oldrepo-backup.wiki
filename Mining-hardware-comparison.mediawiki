@@ -245,6 +245,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6320 || 5 || ? || 600 MHz || 600 MHz || cgminer 2.11.3 || Intensity 9
 |-
+| 6320 || 14 || ? || 600 MHz || 1333 MHz || cgminer 2.11.3 || I12, Worksize 64 (E-450 APU, Shared Memory)
+|-
 | 6450 || 16 || ? || 720 MHz || 1000 MHz || Reaper v13 Beta 4 ||  worksize 64, aggression max, threads_per_gpu 2, sharethreads 6, lookup_gap 2, gpu_thread_concurrency 640, 
 |-
 | 6570 || 55 || ? || 650 MHz || 900 MHz || cgminer version 2.10.5 || @ 256 Worksize @ Aggression 16 @ gpu_thread_concurrency 5760
