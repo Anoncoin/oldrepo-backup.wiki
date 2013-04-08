@@ -40,7 +40,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Litebonk || 4,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-14</sup>
 |-
-| MNLan || 1,000 || PPLNS || 2% || - || 2013-03-20 || [Link] || [http://mine.mnlan.net/ Link] || US || P2Pool;</sup>
+| MNLan || 1,000 || PPLNS || 2% || - || 2013-03-20 || [Link] || [http://mine.mnlan.net/ Link] || US || P2Pool</sup>
 |}
 
 === Reward types ===
