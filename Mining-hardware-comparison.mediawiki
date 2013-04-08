@@ -64,6 +64,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core i3 2130 || 23 || 65 (TDP) || 3.40 || 2 (4 HT) || pooler's cpuminer 2.2.3 || -t4 || Windows Server 2008 x64 || --
 |-
+| Intel Core i5 650 || 17.18 || ? || 3.20 || 2 (4 HT) || pooler's cpuminer v2.2.3 || -- || Fedora 18 x64 || --
+|-
 | Intel Core i5 750 || 30 - 31 || 96 (TDP) || 3.30 (OC) || 4 || pooler's cpuminer v2.2.3 || -- || Windows 8 x64 || Overclocked. Normal CPU 2.67GHz.
 |-
 | Intel Core i5 2467M || 12 || ? || 1.6 || 4 || ScryptMiner GUI x64 (4 threads) || -- || Windows 7 Home Premium || -- 
