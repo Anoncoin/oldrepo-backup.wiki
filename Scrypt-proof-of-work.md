@@ -1,6 +1,7 @@
 ### Scrypt hashing
 
-Here's the source code in C for the Scrypt hashing function: https://github.com/coblee/litecoin/blob/master/src/scrypt.c
+Here's the source code in C for the Scrypt hashing function: 
+https://github.com/litecoin-project/litecoin/blob/master/src/scrypt.c
 
 Litecoin uses these values for the call to Scrypt:
 
