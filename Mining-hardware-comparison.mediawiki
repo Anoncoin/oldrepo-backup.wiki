@@ -165,31 +165,36 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
 |-
-| GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
+| GT9600M || 7.1 || ? || ? || ? || Cudaminer 2013-04-09 || -l 4x4
 |-
-| GTX450 || 37 || ? || ? || ? || Reaper v13 Beta || --
+| GTX260 || 44 || ? || ? || ? || Cudaminer 2013-04-09 || -l S27x3 216 core version. 
 |-
 | GTX285 || 43 || ? || 680 || 1250 || Reaper v13 Beta || aggression 14
 |-
-| GTX260 || 44 || ? || ? || ? || Cudaminer || 216 core version. https://bitcointalk.org/index.php?topic=167229
+| GTX450 || 37 || ? || ? || ? || Reaper v13 Beta || --
 |-
-| GTX550Ti || 44 || ? || stock (911 MHz) || stock || Reaper v13 Beta 4 || worksize 160, aggression 14, threads_per_gpu 1, sharethreads 8, lookup_gap 1, gpu_thread_concurrency 2047
+| GTX460 || 74 || ? || ? || ? || Cudaminer 2013-04-09 || -l 56x2
 |-
 | GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
 |-
-| GTX460 || 64 || ? || ? || ? || Cudaminer || https://bitcointalk.org/index.php?topic=167229
+| GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
 |-
-| GTX560Ti || 71 || ? || ? || ? || Reaper v13 Beta || aggression 12
+| GTX470 || 109 || ? ||625 || 851 || Cudaminer 2013-04-06 || (stock clocks, empty miner settings) proof http://imm.io/12pIf
 |-
 | GTX560 || 75 || ? || 900 || 1025 || Reaper v13 Beta || aggression 14, worksize 128, threads_per_gpu 6, sharethreads 16, gpu_thread_concurrency 4096
+|-
+| GTX550Ti || 44 || ? || stock (911 MHz) || stock || Reaper v13 Beta 4 || worksize 160, aggression 14, threads_per_gpu 1, sharethreads 8, lookup_gap 1, gpu_thread_concurrency 2047
+|-
+| GTX560Ti || 71 || ? || ? || ? || Reaper v13 Beta || aggression 12
 |-
 | GTX560Ti || 84 || ? || 1950 || 2150 || Reaper v13 Beta || aggression 17--stable for a few hours
 |-
 | GTX570 || 130 || ? || 1950 || 2150 || CudaMiner Alpha || https://bitcointalk.org/index.php?topic=167229.0
 |-
-| GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
+| GTX570 || 120 || ? ||800 || 2000 || Reaper v13 Beta || worksize 128, aggression 14, threads_per_gpu 1
+sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
-| GTX660Ti || 112 || ? || ? || ? || Cudaminer || EVGA Superclocked+ 3GB RAM https://bitcointalk.org/index.php?topic=167229
+| GTX660Ti || 130 || ? || ? || ? || Cudaminer 2013-04-09 || -l 290x2 EVGA Superclocked+ 3GB RAM
 |-
 | GTX670 || 106 || ? || 915 (1084) || 3004 || Cudaminer 2013-04-06 || --
 |-
@@ -197,10 +202,7 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX670 || 120 || ? || 1065 (1228) || 3254 || Cudaminer 2013-04-06 || --
 |-
-| GTX570 || 120 || ? ||800 || 2000 || Reaper v13 Beta || worksize 128, aggression 14, threads_per_gpu 1
-sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
-|-
-| GTX470 || 109 || ? ||625 || 851 || Cudaminer 2013-04-06 || (stock clocks, empty miner settings) proof http://imm.io/12pIf
+| GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
 |-
 |}
 
