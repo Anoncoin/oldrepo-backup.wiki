@@ -334,6 +334,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7850 || 350 || ? || 1000 MHz || 1300 MHz || cgminer 2.11.3 || Intensity 17, voltage 1.0v
 |-
+| 7850 || 382 || 130 || 1120 MHz || 1250 MHz || cgminer 2.11.4 || -I 17 --worksize 256 --thread-concurrency 8192 -v 1 --shaders 1024 (Win7 x64, Catalyst 13.1, Athlon64 X2 4000+ 2.1GHz, RAM 2Gb)
+|-
 | 7850 || 411 || ? || 1200 MHz || 1365 MHz || cgminer 2.11.3 || -I 19 --worksize 256 --thread-concurrency 16000  --gpu-engine 1200 --gpu-memclock 1365 -G 1
 |-
 | 7870 Ghz Interactive || 400kH/s 350WU/m || ? || 1300 MHz || 1500 MHz || cgminer 2.11.3 || Intensity 12, voltage 1.219v, tc: 8192, g: 2, lg: 2, ws: 256
