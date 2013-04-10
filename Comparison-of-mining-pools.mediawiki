@@ -55,7 +55,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 | MNLan || 1,300 || 2% || 2013-03-20 || -- || [http://mine.mnlan.net Link] || US
 |-
-| Syari.net || 400 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,501.msg12815.html#msg12815 Link] || [http://freya.syari.net:9327 Link] || EU
+| Syari || 400 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,501.msg12815.html#msg12815 Link] || [http://freya.syari.net:9327 Link] || EU
 |}
 
 === Reward types ===
