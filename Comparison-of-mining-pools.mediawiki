@@ -40,8 +40,22 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | Coinotron || 322,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |-
 | Litebonk || 4,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-14</sup>
+|}
+
+=== P2Pool Public Nodes ===
+
+The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password.
+
+{| class="wikitable sortable"
 |-
-| MNLan || 1,000 || PPLNS || 2% || - || 2013-03-20 || [Link] || [http://mine.mnlan.net/ Link] || US || P2Pool;</sup>
+! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
+|-
+|-
+| 8Pool || 10,100 || 0% || 2013-04-07 || [http://forum.litecoin.net/index.php/topic,2016.0.html Link] || [http://www.8pool.net:9327 Link] || US
+|-
+| MNLan || 1,300 || 2% || 2013-03-20 || -- || [http://mine.mnlan.net Link] || US
+|-
+| Syari.net || 400 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,501.msg12815.html#msg12815 Link] || [http://freya.syari.net:9327 Link] || EU
 |}
 
 === Reward types ===
