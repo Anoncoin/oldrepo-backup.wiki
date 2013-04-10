@@ -217,7 +217,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 4890 || 145 || ? || 835 MHz || 575 MHz || cgminer 2.7.5 || Powercolor HD4890 113-B79002-103 Win 7 x64 Catalyst 12.4 SDK 2.7 72 C Fanspeed 55% VDDC 1.312 --thread-concurrency 6400 --gpu-threads 1 --intensity 15 --lookup-gap 2 --worksize 128 --no-submit-stale --auto-fan  --temp-target 75 --gpu-engine 835-835 --gpu-memclock 575
 |-
-| 5450 || 20.7 || ? || 899 MHz || 875 MHz || cgminer 2.11.3 || --intensity 12 --lookup-gap 2 --shaders 80 --worksize 256 // Arch linux, Catalyst 13.1-4
+| 5450 || 21.6 || ? || 891 MHz || 875 MHz || cgminer 2.11.3 || --intensity 18 --lookup-gap 2 --shaders 80 --worksize 256 // Arch linux, Catalyst 13.1-4
 |-
 | 5770 || 167 || ? || 725 MHz || 1100 MHz || cgminer 2.6.1 || --shaders 800 --intensity 18 --worksize 256 --lookup-gap 2 --auto-gpu --auto-fan @ Debian Linux
 |-
