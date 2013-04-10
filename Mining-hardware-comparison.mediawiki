@@ -167,13 +167,13 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GT9600M || 7.1 || ? || ? || ? || Cudaminer 2013-04-09 || -l 4x4
 |-
-| GTX260 || 44 || ? || ? || ? || Cudaminer 2013-04-09 || -l S27x3 216 core version. 
+| GTX260 || 46 || ? || ? || ? || Cudaminer 2013-04-10 || -l S27x3  the GPU is the 216 core version. 
 |-
 | GTX285 || 43 || ? || 680 || 1250 || Reaper v13 Beta || aggression 14
 |-
 | GTX450 || 37 || ? || ? || ? || Reaper v13 Beta || --
 |-
-| GTX460 || 74 || ? || ? || ? || Cudaminer 2013-04-09 || -l 56x2
+| GTX460 || 94 || ? || ? || ? || Cudaminer 2013-04-10 || -l 56x2
 |-
 | GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
 |-
