@@ -357,7 +357,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | PowerMac G5 DP 2.3 || 8.5 || 285 || 2300 || 2 || ssvb's cpuminer || -- || Gentoo Linux, 64-bit || CFLAGS="-O3 -mcpu=970 -fstrict-aliasing"
 |-
-| PlayStation3 FAT 80GB (FW 3.15) || 34 || 129 || 3200 || 1 (2 Hyper) + 6 SPU || ssvb's cpuminer || -- || Gentoo Linux, 32-bit || SPU code compiled with spu-elf-gcc 4.6.2
+| PlayStation3 FAT 80GB (FW 3.15) || 38 || 129 || 3200 || 1 (2 Hyper) + 6 SPU || ssvb's cpuminer || -- || Gentoo Linux, 32-bit || SPU code compiled with spu-elf-gcc 4.6.2
 |-
 | ARM 1176JZ(F)-S || 0.19 || ? || 412 || 1 || pooler's cpuminer 2.2.3 || -- || Darwin 10 || iPhone 3G
 |-
