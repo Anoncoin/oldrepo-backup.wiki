@@ -44,7 +44,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 
 === P2Pool Public Nodes ===
 
-The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password.
+The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password. The nodes are also interchangeable due to the nature of P2Pool and as such it is recommended to setup a more than one in your miner config as a fallback.
 
 {| class="wikitable sortable"
 |-
