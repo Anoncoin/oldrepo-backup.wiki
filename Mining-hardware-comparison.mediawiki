@@ -111,6 +111,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 | Intel Core i7 3720QM || 42 || ? || 2.60 || 4 (8 HT) || pooler's cpuminer  2.3.2 || -- || Windows 8 x64 || -- 
 |-
 | Intel Xeon E3-1230 || 44.4 || 80 (TDP) || 3.20 || 4 (8 HT) || pooler's cpuminer 2.2.2 || -- || Debian 6 || --
+|-
+| Intel Core i7 3770 || ? || -- || 3.40 || 4 (8 HT) || bfgminer 3.0.0 || -t 16 || openSUSE 12.3 || --
 |}
 
 ==AMD CPUs==
