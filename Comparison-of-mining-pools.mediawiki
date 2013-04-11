@@ -51,7 +51,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 ! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
 |-
 |-
-| 8Pool || 10,100 || 0% || 2013-04-07 || [http://forum.litecoin.net/index.php/topic,2016.0.html Link] || [http://www.8pool.net:9327 Link] || USA
+| 8Pool || 12,300 || 0% || 2013-04-07 || [http://forum.litecoin.net/index.php/topic,2016.0.html Link] || [http://www.8pool.net Link] || USA
 |-
 | Carnth's || 11,350 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
 |-
