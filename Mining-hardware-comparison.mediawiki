@@ -416,6 +416,8 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | ARM Cortex-A9 || 4.72 || 6 || 1400 || 4 || pooler's cpuminer 2.2.3 || -- || Gentoo armhf || ODROID-X (undervolted) - CFLAGS="-O3 -mfpu=neon"
 |-
+| ARM Cortex-A15 || 3.81 || ? || 1700 || 2 || pooler's cpuminer 2.2.3 || -- || Gentoo armhf || Samsung Chromebook XE303C12 - CFLAGS="-O3 -mfpu=neon"
+|-
 | Qualcomm Krait || 4.03 || ? || 1500 || 2 || pooler's cpuminer 2.2.3 || -- || Android 4.0.3 || HTC One X - CFLAGS="-O3 -mfpu=neon"
 |-
 | Qualcomm Krait APQ8064 || 7.2 || ? || 1500 || 4 || pooler's cpuminer 2.2.3 || -- || Android 4.1.2 || Xiaomi Mi2, Neon, proof : http://i.imgur.com/GGFqCI0.png
