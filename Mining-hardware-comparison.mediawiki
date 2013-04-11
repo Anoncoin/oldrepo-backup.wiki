@@ -219,7 +219,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 4770 || 18 || ? || 830 MHz || 850 MHz || cgminer 2.6.3 || threads=1 intensity=10
 |-
-| 4850 || 74 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=13 temp=64C Windows 7 64-bit
+| 4850 || 74-80 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=13 temp=64C Windows 7 64-bit
 |-
 | 4850 || 90 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=14 temp=68C Windows 7 64-bit
 |-
