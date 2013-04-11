@@ -289,7 +289,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6850 || 271 || ? || 945 MHz || 1005 MHz || Reaper v13 Beta || 2 GPU Threads @ 128 Worksize @ Aggression 17
 |-
-| 6850 || 261 || ? || 920 MHz || 1100 MHz || cgminer 2.11.4 || -I 17 --worksize 128 --shaders 960  --thread-concurrency 6144
+| 6850 || 261 || 250W (load) || 920 MHz || 1100 MHz || cgminer 2.11.4 || -I 17 --worksize 128 --shaders 960  --thread-concurrency 6144
 |-
 | 6870 || 320 || ? || 900 MHz || 800 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19 ; Gentoo x64, driver 12.6, SDK 2.7
 |-
