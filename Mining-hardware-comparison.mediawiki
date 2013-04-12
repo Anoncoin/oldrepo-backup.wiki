@@ -269,6 +269,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 |5870  || 400 || ? || 850 MHz || 1200 MHz|| cgminer 2.11.3   || cgminer --scrypt -o --shaders 1600 --intensity 18 --worksize 256 -g 1 --thread-concurrency 7168
 |-
+| 5870 || 435 || ? || 900 MHz || 1300 MHz || cgminer 2.11.3 via guiminer scrypt || sapphire card, 1 gpu thread, 7500 thread concurrency, agression 18, worksize 256, win 7 64-bit
+|-
 | 5870 || 440 || ? || 970 MHz || 1200 MHz || Reaper v13 Beta || Refference card, 5 GPU Threads @ Aggression 18
 |-
 | 5970 || 750 || ? || 900 MHz || 1100 MHz || Reaper v13 Beta || 5 GPU Threads @ Aggression 17
