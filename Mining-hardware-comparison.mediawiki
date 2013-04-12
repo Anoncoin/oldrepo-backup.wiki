@@ -239,6 +239,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5450 || 21.6 || ? || 891 MHz || 875 MHz || cgminer 2.11.3 || --intensity 18 --lookup-gap 2 --shaders 80 --worksize 256 // Arch linux, Catalyst 13.1-4
 |-
+| 5750 || 179 || ? || 870 MHz || 1428 MHz || cgminer 2.11.3 || --intensity 16 -g 1 --thread-concurrency 4320 --lookup-gap 2 --worksize 256 GPU overclocked via MSI Afterburner, at stock ~143 kHash/s, Win7 x64
+|-
 | 5770 || 167 || ? || 725 MHz || 1100 MHz || cgminer 2.6.1 || --shaders 800 --intensity 18 --worksize 256 --lookup-gap 2 --auto-gpu --auto-fan @ Debian Linux
 |-
 | 5770 || 210 || ? || 910 MHz || 1250 MHz || Reaper V13 Beta 4 x644 || 256Work, Agg 17, 4 GPU Threads, Win7 x64
