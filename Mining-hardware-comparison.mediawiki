@@ -352,6 +352,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7790 || 244 || 65 || 830 MHz || 1500 MHz || cgminer 2.11.3 ||  -I 17 --worksize 128 --thread-concurrency 8000  --gpu-engine 830 --gpu-memclock 1500 -G 1
 |-
+| 7850 || 345 || ? || 950 MHz || 600 MHz || Reaper v13 Beta 4 || Intensity 19 (8192 threads) (Only stable/fast at intensity 11(4500)/12(5000)/19(8192))
+|-
 | 7850 || 350 || ? || 1000 MHz || 1350 MHz || cgminer 2.10.5 || Intensity 13 (any higher gives lower hashrate) all other cgminer settings are default
 |-
 | 7850 || 350 || ? || 1000 MHz || 1300 MHz || cgminer 2.11.3 || Intensity 17, voltage 1.0v
