@@ -386,7 +386,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || ~620 || ? || 1025 MHz || 1480 MHz || Reaper v13 Beta 4 || 256 Worksize, vectors 1, Aggression 18, threads_per_gpu 1, sharethreads 32, lookup_gap 2, gpu_thread_concurrency 24576.  Win7, 13.2 drivers, 1100mV, 1025core, 1480mem (Currently running 1200+ kh/s with 2x).
 |-
-| 7950 || ~631 || ? || 1100 MHz || 1500 MHz || cgminer 2.11.4 || --shaders 1792 -I 19 -w 256 --lookup-gap 2 --thread-concurrency 24000 -g 1  Windows 7, Catalyst 13.2
+| 7950 || 631 || ? || 1100 MHz || 1500 MHz || cgminer 2.11.4 || --shaders 1792 -I 19 -w 256 --lookup-gap 2 --thread-concurrency 24000 -g 1  Windows 7, Catalyst 13.2, temps sitting at 77/78c with fan on 100%
 |-
 | 7950 || 655 || ? || 1075 MHz || 1650 MHz || cgminer 2.11.13 || --shaders 1792 --gpu-engine 1075 --gpu-memclock 1650 --temp-target 75 -I 20 -w 256 --lookup-gap 2 --thread-concurrency 21712 -g 1  Win8, 13.3 beta drivers
 |-
