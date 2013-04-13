@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| LiteBonk.com || 20,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-14</sup>
+|-
 | NetcodePool.org || 30,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
 | give-me-ltc.com || 1,550,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
@@ -39,8 +41,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | notroll.in || 1,114,000 || PPS || - || 33% || 2012-07-11 || [https://bitcointalk.org/index.php?topic=92716.0 Link] || [http://notroll.in/ Link] || US, FR || 2<sup>-12</sup>
 |-
 | Coinotron || 322,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
-|-
-| LiteBonk || 14,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-14</sup>
 |}
 
 === P2Pool Public Nodes ===
