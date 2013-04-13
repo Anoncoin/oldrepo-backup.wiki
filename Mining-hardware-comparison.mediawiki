@@ -255,7 +255,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5830 || 290 || ? || 875 MHz || 1200 MHz || Reaper v13 Beta || Worksize 64, Aggression 18
 |-
-| 5830 || 303 || ? || 917 MHz || 1250 MHz || cgminer 2.11.3 || Ubuntu Server 12.04 x64, driver 11.11, APP SDK 2.5, GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=917 lookup-gap=2 threads=1 intensity=20 shaders=1120 thread_concurrency 5600
+| 5830 || 303 || ? || 917 MHz || 1250 MHz || cgminer 2.11.3 || Ubuntu Server 12.04 x64, driver 11.11, APP SDK 2.5, GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=917 lookup-gap=2 threads=1 intensity=20 shaders=1120 thread_concurrency=5600
 |-
 | 5850 || 290 || ? || 790 MHz || 1100 MHz || Reaper v13 Beta 4 x86 || 256 Worksize, Aggression 15, gpu_thread_concurrency 6500, BAMT Linux x86, Catalyst 12.6, SDK 2.6
 |-
@@ -273,7 +273,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5870 || 338 || ? || 725 MHz || 1200 MHz || cgminer 2.6.1 || --shaders 1600 --intensity 18 --worksize 256 --lookup-gap 2 --auto-fan --auto-gpu @ Debian Linux
 |-
-|5870  || 400 || ? || 850 MHz || 1200 MHz|| cgminer 2.11.3   || cgminer --scrypt -o --shaders 1600 --intensity 18 --worksize 256 -g 1 --thread-concurrency 7168
+| 5870 || 400 || ? || 850 MHz || 1200 MHz|| cgminer 2.11.3   || cgminer --scrypt -o --shaders 1600 --intensity 18 --worksize 256 -g 1 --thread-concurrency 7168
 |-
 | 5870 || 435 || ? || 900 MHz || 1300 MHz || cgminer 2.11.3 via guiminer scrypt || sapphire card, 1 gpu thread, 7500 thread concurrency, agression 18, worksize 256, win 7 64-bit
 |-
@@ -282,6 +282,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 | 5970 || 750 || ? || 900 MHz || 1100 MHz || Reaper v13 Beta || 5 GPU Threads @ Aggression 17
 |-
 | 5970 || 760 || ? || 800 MHz || 1000 MHz || Reaper v13 Beta || worksize 256 @ aggression 16 @ threads_per_gpu 1 @ sharethreads 10 @ lookup_gap 2 @ gpu_thread_concurrency 5632
+|-
+| 5970 || 800 || ? || 844 MHz || 1250 MHz || cgminer 2.11.3 || Ubuntu Server 12.04 x64, driver 11.11, APP SDK 2.5, GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=auto memclock=1250 engine=944 lookup-gap=2 threads=1 intensity=20 shaders=1600 thread_concurrency=8000 worksize=128
 |-
 | 6320 || 5 || ? || 600 MHz || 600 MHz || cgminer 2.11.3 || Intensity 9
 |-
