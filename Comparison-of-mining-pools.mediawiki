@@ -56,6 +56,8 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 | Carnth's || 11,350 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
 |-
+| Wincoin || 8,300 || 5% || 2013-04-12 || [http://forum.litecoin.net/index.php/topic,2232.0.html Link] || ||[http://ltc.wincoin.com/ Link] || France
+|-
 | Dlunch|| 1,450 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
 |-
 | MNLan || 1,300 || 2% || 2013-03-20 || [http://forum.litecoin.net/index.php/topic,1535.0.html Link] || [http://mine.mnlan.net Link] || USA
