@@ -179,6 +179,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GT520 || 18.4 || 25 || 930 || 810 || Cudaminer 2013-04-13 || Texture Cache off, secondary card (no monitor)
 |-
+| GT640 || 39 || ? || ? || ? || Cudaminer 2013-04-14 || -l 82x2  4GB DDR3 memory on 128 bit bus
+|-
 | GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
 |-
 | GT9600M || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
