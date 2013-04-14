@@ -39,7 +39,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | LTCMine.ru || 1,320,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
 |-
-| notroll.in || 1,114,000 || PPS || - || 33% || 2012-07-11 || [https://bitcointalk.org/index.php?topic=92716.0 Link] || [http://notroll.in/ Link] || US, FR || 2<sup>-12</sup>
+| notroll.in || 2,065,580 || PPS || - || 33% || 2012-07-11 || [https://bitcointalk.org/index.php?topic=92716.0 Link] || [http://notroll.in/ Link] || US, FR || 2<sup>-12</sup>
 |-
 | Coinotron || 322,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |}
