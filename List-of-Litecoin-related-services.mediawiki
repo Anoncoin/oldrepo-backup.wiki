@@ -89,6 +89,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://newlc.ozco.in/ OzCoin]
 * [http://coinotron.com/ Coinotron]
 * [http://ltcmine.ru/ Ltcmine.ru]
+* [http://ltc.wincoin.com/ ltc.wincoin.com]
 
 = Open Source =
 * [http://forum.litecoin.net/index.php/topic,533.0.html Litecoin Faucet]
