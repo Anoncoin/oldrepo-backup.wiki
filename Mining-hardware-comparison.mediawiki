@@ -416,7 +416,7 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 ! Model !! kHash/s !! Watts !! Clock (MHz) !! Miner !! Command line arguments !! Operating system !! Notes
 |-
-| ATI 7970m || 190-220 || ? || stock || cgminer 2.11.3 || Intensity=14,shaders=1280,tc=8192,lookup-gap=2 || Windows 8 64-bit || Temps ~85-90oc
+| ATI 7970m || 150-260 || ? || 850 || cgminer 2.11.4 || Intensity=15,shaders=1280,tc=8192,lookup-gap=2 || Windows 8 64-bit || Temps ~85-90oc
 |-
 | ATI 7970m || 315-320 || ? || Core: 900 (OC from 850; stable) || GUIMiner Scrypt (cgminer 2.11.3) || Intensity=18,tc=8000,worksize=128 || Windows 8 64-bit || Temps 75-80c; Alienware M17xR4
 |}
