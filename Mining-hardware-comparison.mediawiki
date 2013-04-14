@@ -40,6 +40,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Core 2 Duo E7500 || 13.1 || ? || 2.93 || 2 || pooler's cpuminer v2.2.3 || -- || Windows 7 x64 || --
 |-
+| Intel Core 2 Quad Q6600 || 9.68 || 105 (TDP) || 2.40 || 4 || pooler's cpuminer v1.0.2 || -- || Debian sid x64 || --
+|-
 | Intel Core 2 Quad Q8400 || 21.6 || ? || 2.66 || 4 || pooler's cpuminer v? || -- || Windows 7 x64 || --
 |-
 | Intel Core 2 Quad Q9550 || 27.5 || ? || 2.83 || 4 || pooler's cpuminer v2.2.2 || -- || Windows 7 x64 || --
