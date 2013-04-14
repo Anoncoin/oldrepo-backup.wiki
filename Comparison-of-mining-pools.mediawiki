@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| PooledBits || 360,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive
+|-
 | NetcodePool.org || 30,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
 | WeMineLTC.com || 350,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive
@@ -12,8 +14,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | give-me-ltc.com || 1,550,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
-|-
-| PooledBits || 360,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive
 |-
 | OzCoin || 40,000 || DGM/PPS || 0% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || US || 2<sup>-12</sup>
 |-
