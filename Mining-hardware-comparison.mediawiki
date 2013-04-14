@@ -345,6 +345,8 @@ lookup_gap 2
 gpu_thread_concurrency 8144
 Sapphire toxic 1536 SP
 |-
+| 6970 || 427 || ? || 900 MHz || 1375 MHz ||  cgminer v 2.11.4 ||  --scrypt --worksize 256 -g 2 -I 15 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --shaders 1564 -- Card is a Gigabyte GV-R697OC-2GD, Temp: 67.0°C, Catalyst 13.1 Proof: http://img402.imageshack.us/img402/6034/13914411.jpg
+|-
 | 6970 || 512 || ~245 || 945 MHz || 1525 MHz || CgMiner 2.11.4 || Win 7 x86 Catalyst 12.4 SDK 2.7 
 |-
 | 6990 || 800 - 900 || ~435 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 6,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
