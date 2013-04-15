@@ -361,6 +361,8 @@ Sapphire toxic 1536 SP
 |-
 | 7750 || 141 || ~55 || 800 MHz || 1125 MHz || cgminer 2.11.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 --scrypt --intensity 11 --shaders 512 --gpu-threads 2 --worksize 64, Kubuntu 12.04 amd64, Catalyst 13.1, default clocks, desktop fully usable. Higher or lower intensity is useless. Proof: http://i.imgur.com/V3zbcjU.png
 |-
+| 7750  || 176 || ~110 || 1000 MHz || 1300 MHz || cgminer 2.11.3 || GPU_MAX_ALLOC_PERCENT=100 --scrypt --intensity 11 --shaders 512 --gpu-threads 2 --worksize 64, Win7 x64 amd A8 black edition, Catalyst 13.1, MSI AB O/C to 1000/1300, thanks to the guy above me for most of the settings
+|-
 | 7770 || ~150 || ? || 1000 MHz || 1125 MHz || cgminer 2.11.4 || --intensity 12 --temp-target 69  --auto-fan --auto-gpu
 |-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
