@@ -382,7 +382,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7850 || 382 || 130 || 1120 MHz || 1250 MHz || cgminer 2.11.4 || -I 17 --worksize 256 --thread-concurrency 8192 -v 1 --shaders 1024 (Win7 x64, Catalyst 13.1, Athlon64 X2 4000+ 2.1GHz, RAM 2Gb, HIS 7850 2Gb)
 |-
-| 7850 || 385 || ? || 1120 MHz || 1300 MHz || cgminer 2.11.4 || --intensity 19 --thread-concurrency 27164 (Win7 x64, Catalyst 13.1, A10-5800K 3.8GHz, RAM 8Gb, ASUS 7850 2Gb V2)
+| 7850 || 385 || ? || 1120 MHz || 1300 MHz || cgminer 2.11.4 || --intensity 19 --thread-concurrency 27164 (Win7 x64, Catalyst 13.1, A10-5800K 3.8GHz, RAM 8Gb, ASUS 7850 2Gb V2, use setx GPU_MAX_ALLOC_PERCENT 100)
 |-
 | 7850 || 411 || ? || 1200 MHz || 1365 MHz || cgminer 2.11.3 || -I 19 --worksize 256 --thread-concurrency 16000  --gpu-engine 1200 --gpu-memclock 1365 -G 1
 |-
