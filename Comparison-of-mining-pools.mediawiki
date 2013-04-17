@@ -4,7 +4,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
-| LitecoinRain.org || 60,000 || PPS || - ||  2-4% depends on hashrate || 2013-04-08 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || Adaptive
+| LitecoinRain.org || 60,000 || PPS (depends on hashrate) || - ||  2-4% || 2013-04-08 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || Adaptive
 |-
 | NetcodePool.org || 60,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
