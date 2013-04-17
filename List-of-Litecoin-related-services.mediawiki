@@ -4,7 +4,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://forum.litecoin.net/ Litecoin.net Forums] - official Litecoin forum
 * [http://litecoinforums.org/ Litecoin Forums]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
-* [http://litecointain.org/forum/ Litecoin forums] an litecoinrain.org
+* [http://litecoinrain.org/forum/ Litecoin forums] an litecoinrain.org
  
 = Block Explorers =
 * [http://explorer.litecoin.net/ explorer.litecoin.net]
