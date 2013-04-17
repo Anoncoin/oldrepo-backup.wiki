@@ -65,7 +65,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 | Dlunch|| 1,450 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
 |-
-| MNLan || 6,500 || 0% || 2013-03-20 || [http://forum.litecoin.net/index.php/topic,1535.0.html Link] || [http://mine.mnlan.net Link] || USA
+| MNLan || 8,000 || 0% || 2013-03-20 || [http://forum.litecoin.net/index.php/topic,1535.0.html Link] || [http://mine.mnlan.net Link] || USA
 |-
 | P2Pool.org || 1,700 || 2% || 2012-12-09 || [http://forum.litecoin.net/index.php/topic,937.0.html Link] || [http://p2pool.org Link] || USA
 |-
