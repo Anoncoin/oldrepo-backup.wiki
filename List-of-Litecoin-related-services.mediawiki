@@ -4,7 +4,8 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://forum.litecoin.net/ Litecoin.net Forums] - official Litecoin forum
 * [http://litecoinforums.org/ Litecoin Forums]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
-
+* [http://litecointain.org/forum/ Litecoin forums] an litecoinrain.org
+ 
 = Block Explorers =
 * [http://explorer.litecoin.net/ explorer.litecoin.net]
 * [http://litecoinscout.com/ Litecoin Scout]
@@ -92,6 +93,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://coinotron.com/ Coinotron]
 * [http://ltcmine.ru/ Ltcmine.ru]
 * [http://ltc.wincoin.com/ ltc.wincoin.com]
+* [http://litecoinrain.org Litecoin mining pool]
 
 = Open Source =
 * [http://forum.litecoin.net/index.php/topic,533.0.html Litecoin Faucet]
