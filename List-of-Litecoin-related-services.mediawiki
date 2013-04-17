@@ -15,7 +15,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 = Wallet services =
 * [http://address.litecoin.net/ address.litecoin.net] - Client-side Litecoin wallet generator 
 * [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
-* [https://ltc-wallet.com ltc-wallet.com] - Server-side LiteCoin wallet. No fees on deposits and withdrawals
+* [https://ltc-wallet.com LTC-Wallet.com] - Online Litecoin wallet. No fees on deposits and withdrawals
 
 = Charts / Updates =
 * [http://ltc.block-explorer.com/charts ltc.block-explorer.com] - full trade data history, blockchain analytics
