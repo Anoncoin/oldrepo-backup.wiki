@@ -207,6 +207,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX550Ti || 44 || ? || stock (911 MHz) || stock || Reaper v13 Beta 4 || worksize 160, aggression 14, threads_per_gpu 1, sharethreads 8, lookup_gap 1, gpu_thread_concurrency 2047
 |-
+| GTX560 || 130 || ? || 950 || 1800 || Cudaminer 2013-04-14 || -l 14x8 ||
+|-
 | GTX560 || 128 || ? || 975 || 2004 || cudaMiner 2013-4-12 || -l 168x2 EVGA GTX 560 2 GiB GDDR5 (Stock: 864 Core 2004 Memory)
 |-
 | GTX560Ti || 144 || ? || 900 || 2106 || Cudaminer 2013-04-14 || -l 32x4 EVGA SC 1024 MB GDDR5
