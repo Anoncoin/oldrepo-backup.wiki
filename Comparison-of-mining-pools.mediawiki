@@ -35,7 +35,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | CoinPool || 22,000  || PPLNS || 2% || - || 2013-03-23 || [http://forum.litecoin.net/index.php/topic,1581.0.html Link] || [http://coinpool.net/ Link] || EE || Dynamic
 |-
-| yalp.no-ip.org || 1,000  || PPLNS || 1% || - || 2013-04-16 || [http://forum.litecoin.net/index.php/topic,2402.0.html Link] || [http://yalp.no-ip.org/ Link] || DE || 2<sup>-12</sup>
+| yalp.no-ip.org || 1,000  || PPLNS || 1% || - || 2013-04-16 || [http://forum.litecoin.net/index.php/topic,2402.0.html Link] || [http://yalp.no-ip.org/ Link] || DE || 2<sup>-20</sup>
 |-
 | litecoinpool.org || 432,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
