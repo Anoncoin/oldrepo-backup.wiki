@@ -333,6 +333,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6950 || 398 || ? || 800 MHz || 1350 MHz || Reaper v13 Beta || Stock Shaders @ Aggression 18, gpu_thread_concurrency 5632
 |-
+| 6950 || 420 || 220 || 840 MHz || 1325 MHz || cgminer 2.11.4 win7 || --worksize 256 --lookup-gap 2 --thread-concurrency 7040 -g 1 --intensity 19
+|-
 | 6950 || 425 || ? || 860 MHz || 1450 MHz || cgminer 2.11.4 || stock shaders, thread_concurrency=8064, Intensity=18 , worksize was 256 by default, 4GB RAM, VisionTek 1GB 6950
 |-
 | 6950 || 522 || ? || 955 MHz || 1270 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios) @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
