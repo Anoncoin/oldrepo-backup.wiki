@@ -156,6 +156,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | AMD Phenom II X6 1055T || 40.1 || 95 (TDP) || 3.50 || 6 || pooler's cpuminer 2.2.2 || -- || Gentoo Linux || 25% overclock
 |-
+| AMD FX 6300  || 50.6 || ? || 4.50 || 6 || pooler's cpuminer 2.2.2 || -- || Windows 7 x64 || --
+|-
 | AMD FX 8120  || 46 || ? || 3.25 || 8 || pooler's cpuminer 2.2.2 || -- || Windows 7 x64 || --
 |-
 | AMD FX 8120  || 65 || 125 (TDP) || 4.50 || 4M/8T || ufasoft 64-bit miner || -- || Windows 7 x64 || modifed with XOP instructions
