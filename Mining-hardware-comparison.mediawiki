@@ -257,6 +257,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 4850 || 100 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=15 temp=71C Windows 7 64-bit
 |-
+| 4850 || 110 || 110 || 650MHz || 993 MHz || guiminer-scrypt v0.03/cgminer || Threads=1 Worksize=128 Vectors=1 Thread_concurrency=3200 Intensity=16 Extra flags: --gpu-engine 650 --gpu-memclock 993 -auto-fan
+|-
 | 4870 || 127 || ? || 830 MHz || 490 MHz || cgminer 2.6.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 fan=100 voltage=1.25 memclock=490 engine=830 engineshaders=800 thread-concurrency=6144 lookup-gap=2 threads=1 intensity=15 temp=62C Xubuntu 12.04 x64 repo ATI drivers and SDK 2.6 http://goo.gl/vP3G9
 |-
 | 4890 || 145 || ? || 835 MHz || 575 MHz || cgminer 2.7.5 || Powercolor HD4890 113-B79002-103 Win 7 x64 Catalyst 12.4 SDK 2.7 72 C Fanspeed 55% VDDC 1.312 --thread-concurrency 6400 --gpu-threads 1 --intensity 15 --lookup-gap 2 --worksize 128 --no-submit-stale --auto-fan  --temp-target 75 --gpu-engine 835-835 --gpu-memclock 575
