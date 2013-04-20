@@ -238,7 +238,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | GTX670 || 120 || ? || 1065 (1228) || 3254 || Cudaminer 2013-04-06 || --
 |-
-| GTX670 || 161 || ? || 980 (1058) || 3004 || Cudaminer 2013-04-17 || --
+| GTX670 || 147 || ? || 980 (1058) || 3004 || Cudaminer 2013-04-17 || --
 |-
 | GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
 |-
