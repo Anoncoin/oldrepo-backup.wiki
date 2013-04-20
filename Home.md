@@ -13,7 +13,7 @@ Visit the main project website: http://www.litecoin.org/
 
 ### Quick Start
 
-1. [Download the client] (https://github.com/litecoin-project/litecoin/downloads) for your operating system.
+1. [Download the client] (https://github.com/litecoin-project/litecoin/downloads) for your operating system. - _or_ - [Create online wallet] (https://github.com/litecoin-project/litecoin/wiki/List-of-Litecoin-related-services#wiki-Wallet_services)
 
 2. Join the [Litecoin.net Forums](http://forum.litecoin.net/) or [logon to IRC](http://webchat.freenode.net/?channels=litecoin) and introduce yourself.
 
