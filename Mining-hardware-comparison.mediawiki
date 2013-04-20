@@ -363,6 +363,8 @@ Sapphire toxic 1536 SP
 |-
 | 6970 || 427 || ? || 900 MHz || 1375 MHz ||  cgminer v 2.11.4 ||  --scrypt --worksize 256 -g 2 -I 15 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --shaders 1564 -- Card is a Gigabyte GV-R697OC-2GD, Temp: 67.0°C, Catalyst 13.1 Proof: http://img402.imageshack.us/img402/6034/13914411.jpg
 |-
+| 6970 || 480.3 ||? || 880MHz || 1450 MHz || Reaper v13 Beta 4 || worksize: 256, vectors: 1, aggression: 20, threads per gpu: 1, sharethreads: 32, lookup gap: 2, gpu thread concurrency: 16256, Win 7 x64, 13.1 drivers, Fan set at 90%, week average- steady around 478-482 throughout, temperature 70 degrees C, room ambient is 18 degrees C, 
+|-
 | 6970 || 512 || ~245 || 945 MHz || 1525 MHz || CgMiner 2.11.4 || Win 7 x86 Catalyst 12.4 SDK 2.7 
 |-
 | 6990 || 800 - 900 || ~435 || 880 MHz || 5000 MHz || Reaper v13 Beta 4 || aggression 17 / threads_per_gpu 1  worksize 256 / sharethreads 24 / lookup_gap 2 / gpu_thread_concurrency 8144 (stale ~ 6,5%) (100% fan Arctic Cooling Accelero Twin Turbo 6990)
@@ -423,6 +425,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 | 7950 || 655 || ? || 1075 MHz || 1650 MHz || cgminer 2.11.13 || --shaders 1792 --gpu-engine 1075 --gpu-memclock 1650 --temp-target 75 -I 20 -w 256 --lookup-gap 2 --thread-concurrency 21712 -g 1  Win8, 13.3 beta drivers
 |-
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
+|-
+| 7950 || 617 || ? || 1050 MHz || 1575 MHz || reaper v13 beta 4 || Aggression 20, GPU Thread Concurrency: 24768, Vectors: 1, Lookup Gap: 2, Work Size: 256, Share Threads: 32, Threads Per GPU: 1, avg temp: 83 degrees C (air conditioned server room - ambient 18 degrees), 13.1 drivers, Win7 x64, fan speed set to 90%, is an XFX Black Edition (Factory OC'd- and then tweaked with MSI AfterBurner)- speed quoted is average over a week.
 |-
 | 7970 || 522 || 250w TDP || 950 MHz || 1700 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576 -- RAM OC'd to 1866MHz (Affect unknown), 13.2 drivers. A higher aggression results in lag and a lower rate. Full build: http://pcpartpicker.com/p/CLNL Would love to see the magic formula for 600KHash/s+
 |-
