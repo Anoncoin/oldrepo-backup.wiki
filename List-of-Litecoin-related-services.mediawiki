@@ -64,7 +64,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 = Services =
 * [https://bitcointalk.org/index.php?topic=96088.0 Software development services]
 * [http://litehosting.org Rent a coder]
-* [http://www.cryptopixel.com/ CryptoPixel]
+* [http://www.cryptopixel.com/ CryptoPixel] - Buy a little piece of website
 
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
