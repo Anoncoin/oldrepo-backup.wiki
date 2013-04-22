@@ -360,7 +360,7 @@ sharethreads 10
 lookup_gap 2
 gpu_thread_concurrency 6144 /zhezhe
 |-
-| 6950 || 459 || 250 || 920 MHz || 1375 MHz || cgminer 2.11.4 win7 || --worksize 256 --lookup-gap 2 --gpu-engine 920 --gpu-memclock 1375 --thread-concurrency 7040 -g 1 --intensity 20
+| 6950 || 450 || 250 || 900 MHz || 1375 MHz || cgminer 2.11.4 win7 || --worksize 256 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --thread-concurrency 7040 -g 1 --intensity 19
 
 |-
 | 6950 || 484 || ? || 920 MHz || 1300 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios),  256 Worksize, Aggression 18, threads_per_gpu 2, sharethreads 4, lookup_gap 2, gpu_thread_concurrency 6144, long_polling yes
