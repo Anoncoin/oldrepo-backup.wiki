@@ -218,6 +218,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX560Ti || 144 || ? || 900 || 2106 || Cudaminer 2013-04-14 || -l 32x4 EVGA SC 1024 MB GDDR5
 |-
+| GTX560Ti || 218 || ? || ? || ? || Cudaminer 2013-04-22 || -l 28x8 -C 2   Zotac 448 core edition
+|-
 | GTX560Ti || 71 || ? || ? || ? || Reaper v13 Beta || aggression 12
 |-
 | GTX560Ti || 84 || ? || 1950 || 2150 || Reaper v13 Beta || aggression 17--stable for a few hours
