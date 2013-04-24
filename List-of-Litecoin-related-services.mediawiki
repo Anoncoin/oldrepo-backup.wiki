@@ -2,6 +2,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 
 = Forums =
 * [http://forum.litecoin.net/ Litecoin.net Forums] - official Litecoin forum
+* [http://reddit.com/r/litecoin Litecoin Sub-Reddit] - A Popular Litecoin Sub-Reddit
 * [http://litecoinforums.org/ Litecoin Forums]
 * [https://bitcointalk.org/index.php?board=67.0 Alternate cryptocurrencies] at bitcointalk.org
 * [http://litecoinrain.org/forum/ Litecoin forums] an litecoinrain.org
