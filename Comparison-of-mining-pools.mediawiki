@@ -4,11 +4,11 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| NetcodePool.org || 100,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
+|-
 | WeMineLTC.com || 1,100,000 || RBPPS || 0% || 0% || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive
 |-
 | PooledBits || 495,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || 2<sup>-12</sup>
-|-
-| NetcodePool.org || 100,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
 | LitecoinRain.org || 60,000 || PPS (depends on hashrate) || - ||  2-4% || 2013-04-08 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || Adaptive
 |-
