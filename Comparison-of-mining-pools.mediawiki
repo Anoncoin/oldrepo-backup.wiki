@@ -16,7 +16,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | LiteBonk.com || 35,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-12</sup>
 |-
-| give-me-ltc.com || 2,350,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
+| give-me-ltc.com || 3,000,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
 |-
 | OzCoin || 40,000 || DGM || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || US || 2<sup>-12</sup>
@@ -45,7 +45,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | LTCMine.ru || 1,320,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
 |-
-| Coinotron || 2,523,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
+| Coinotron || 3,000,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |}
 
 === P2Pool Public Nodes ===
