@@ -444,6 +444,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || 655 || ? || 1075 MHz || 1650 MHz || cgminer 2.11.13 || --shaders 1792 --gpu-engine 1075 --gpu-memclock 1650 --temp-target 75 -I 20 -w 256 --lookup-gap 2 --thread-concurrency 21712 -g 1  Win8, 13.3 beta drivers
 |-
+| 7950 || 500 || ? || 900 MHz || 1200 MHz || cgminer 2.11.4 || --shaders 1792 --gpu-engine 900 --gpu-memclock 1200 --temp-target 80 -I 17 -w 256 --lookup-gap 2 --thread-concurrency 23040 -g 1  Ubuntu 12.04, AMD 12.10 drivers, higher settings result in temps above 80 C
+|-
 | 7950 || 550 || ? || 1000 MHz || 1450 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 20 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576
 |-
 | 7950 || 617 || ? || 1050 MHz || 1575 MHz || reaper v13 beta 4 || Aggression 20, GPU Thread Concurrency: 24768, Vectors: 1, Lookup Gap: 2, Work Size: 256, Share Threads: 32, Threads Per GPU: 1, avg temp: 83 degrees C (air conditioned server room - ambient 18 degrees), 13.1 drivers, Win7 x64, fan speed set to 90%, is an XFX Black Edition (Factory OC'd- and then tweaked with MSI AfterBurner)- speed quoted is average over a week.
