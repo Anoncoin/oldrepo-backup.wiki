@@ -70,7 +70,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 | Syari || 11,100 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
 |-
-| http://54.225.117.105:9327 || 820 || 1% || 2013-04-20 || [Link] || [http://54.225.117.105:9327 Link] || America
+| p2pool.us || 820 || 1% || 2013-04-20 || [Link] || [http://54.225.117.105:9327 Link] || USA
 |}
 
 === Reward types ===
