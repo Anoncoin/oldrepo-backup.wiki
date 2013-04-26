@@ -4,6 +4,10 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| Coinotron || 3,000,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
+|-
+| give-me-ltc.com || 3,000,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
+|-
 | NetcodePool.org || 100,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [http://www.netcodepool.org/ Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
 | WeMineLTC.com || 1,100,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive
@@ -15,9 +19,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | CrypDough.com || 6,000  || PPLNS || 0.5% || - || 2013-04-13 || [https://forum.litecoin.net/index.php/topic,2261.0.html Link] || [https://www.crypdough.com Link] || US || 2<sup>-12</sup>
 |-
 | LiteBonk.com || 35,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-12</sup>
-|-
-| give-me-ltc.com || 3,000,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
-|-
 |-
 | OzCoin || 40,000 || DGM || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || US || 2<sup>-12</sup>
 |-
@@ -44,8 +45,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | litecoinpool.org || 1,660,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
 | LTCMine.ru || 1,800,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
-|-
-| Coinotron || 3,000,000 || RBPPS || 2% || 3.5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |}
 
 === P2Pool Public Nodes ===
