@@ -231,6 +231,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | GTX580 || 230 || ? ||911 || 2138 || Cudaminer 2013-04-10 || (Slight OC, auto miner settings) proof http://i.imgur.com/6mZN0b8.png in 32x7 config.
 |-
+| GTX580 (MSI Twin Frozr OC)|| 250 || ? ||930 || 2300 || Cudaminer 2013-04-10 || (Slight OC, auto miner settings, get's hot though).
+|-
 | GT640 (GT640-DCSL-2GD3) || 25 || 65 || 1046 (OC) || 1982 (OC) || guiminer-scryp 0.03 || preset 7770 modified: worksize: 128; intensity: 14 - card is a bit sensitive, can freeze system... 
 |-
 | GTX660 || 125 || ? || 1203 || stock || Cudaminer 2013-04-09 || --
