@@ -440,6 +440,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7870 Ghz Overnight || 438 || ? || 1140 MHz || 1450 MHz || cgminer 2.11.4 || Intensity 19, tc: 14208, lg: 2, ws: 256
 |-
+| 7870x2 XFX DD || 750 || 400 || 970 MHz || 1450 MHz || cgminer 2.11.4 || shaders 1280, intensity 17, worksize 256, g 1, lookup-gap 2, thread-concurrency 14208, gpu-engine 970, gpu-memclock 1450, auto-fan, win8
+|-
 | 7950 || ~600 || ? || 1000 MHz || 1250 MHz || cgminer 2.11.4 || -I 20 --thread-concurrency 24768 --worksize 256  Win7, 13.3 beta drivers (Currently running avg : 1.2 Mh/s with 2x).
 |-
 | 7950 || ~610 || ? || 1000 MHz || 1500 MHz || cgminer || --shaders 1792 -I 20 -w 256 --lookup-gap 2 --thread-concurrency 24000 -g 1  Win7, 13.2 drivers (Currently running avg : 1.2 Mh/s with 2x).
