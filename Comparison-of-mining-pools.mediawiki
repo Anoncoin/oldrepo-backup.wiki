@@ -55,7 +55,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 ! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
 |-
-| Mine Litecoin || 10,300 || 0 || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://www.mine-litecoin.ca Link] || (Chicago) USA - East Coast
+| Mine-Litecoin || 10,300 || 0 || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://www.mine-litecoin.com Link] || (Chicago) USA - East Coast
 |-
 | Carnth's || 11,350 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
 |-
