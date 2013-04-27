@@ -274,7 +274,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5450 || 21.6 || ? || 891 MHz || 875 MHz || cgminer 2.11.3 || --intensity 18 --lookup-gap 2 --shaders 80 --worksize 256 // Arch linux, Catalyst 13.1-4
 |-
-| 5570 || ~100 || ? || 775 MHz || 790 MHz || Reaper v13 Beta 4 x64 || worksize 128, vectors 1, aggression 15, threads_per_gpu 2, sharethreads 24, lookup_gap 2, gpu_thread_concurrency 4096 / Win8 x64 / Catalyst 12.8 / Proof: http://i.imgur.com/tgHGr2I.png
+| 5570 || 90 || ? || 775 MHz || 790 MHz || Reaper v13 Beta 4 x64 || worksize 128, vectors 1, aggression 15, threads_per_gpu 2, sharethreads 24, lookup_gap 2, gpu_thread_concurrency 4096 / Win8 x64 / Catalyst 12.8 / Proof: http://i.imgur.com/tgHGr2I.png
 |-
 | 5670 || ~100 || ? || 850 MHz || 1000 MHz || cgminer 2.11.4 || --worksize 128 --lookup-gap 2 --thread-concurrency 3048 -g 2 --intensity 16
 |-
