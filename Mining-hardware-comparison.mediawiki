@@ -466,6 +466,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || 662 || ? || 1100 MHz || 1600 MHz || cgminer 3.1.0 || --thread-concurrency 21712 -w 256 -I 20 --lookup-gap 2 -g 1 --gpu-powertune 20 Catalyst 13.3 beta drivers, default openCL, win7 x64, Cards are Sapphire Dual-X 7950s.
 |-
+| 7950x2 || 1354 || ? || 1100 MHz || 1500 MHz || cgminer 3.1.0 ||  --gpu-powertune 20 --gpu-engine 1150 --gpu-memclock 1500 --temp-target 78 -I 20 -w 256 --lookup-gap 2  -g 1 Catalyst 13.4 drivers, xbuntu13.4, Cards are Sapphire Dual-X 7950s.
+|-
 | 7970 || 522 || 250w TDP || 950 MHz || 1700 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ vectors 1 @ Aggression 13 @ threads_per_gpu 1 @ sharethreads 32 @ lookup_gap 2  @ gpu_thread_concurrency 24576 -- RAM OC'd to 1866MHz (Affect unknown), 13.2 drivers. A higher aggression results in lag and a lower rate. Full build: http://pcpartpicker.com/p/CLNL Would love to see the magic formula for 600KHash/s+
 |-
 | 7970 || 525 || ? || 1050 MHz || 1900 MHz || cgminer 2.11.4 || -g 2 -I 18 -w 256 --gpu-powertune 20 --lookup-gap 2 --shaders 2048 --gpu-memclock 1900 --gpu-engine 1050.   Card is XFX Radeon HD 7970 Double D 3GB DDR5 2XmDP HDMI
