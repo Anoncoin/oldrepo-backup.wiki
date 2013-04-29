@@ -70,6 +70,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [https://bitcointalk.org/index.php?topic=96088.0 Software development services]
 * [http://litehosting.org Rent a coder]
 * [http://www.cryptopixel.com/ CryptoPixel] - Promote your website using pixels!
+* [http://psycho-coaching.eu/ Psycho-coaching] - Advanced personality consulting
 
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
