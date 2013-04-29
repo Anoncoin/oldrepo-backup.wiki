@@ -488,6 +488,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7990x2 || 2252 || ? || 1075 MHz || 1700 MHz || cgminer v 2.11.4 ||  --scrypt --intensity 13 --gpu-engine 1075  --gpu-memclock 1700 --thread-concurrency 14336 -- Cards Club3D CGAX-7999 , Temp: 66.0-84°C, Catalyst 13.1 Proof: https://imageshack.us/scaled/large/607/proof7990.png
 |-
+| 7990x2 || 2305 || ? || 1090 MHz || 1725 MHz || cgminer v 3.1.0 ||  --scrypt -I 13 --thread-concurrency 8192 -W 256 -g 1 --gpu-engine 1090  --gpu-memclock 1725 -- Cards Club3D CGAX-7999 , Temp: 70-87C, Catalyst 13.1
 |}
 
 ==Laptop/Portable==
