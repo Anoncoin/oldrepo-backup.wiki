@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| Litepool.eu || 13,400 || PPS || 2% || - || 2013-04-04 || [http://forum.litecoin.net/index.php/topic,1768.0 Link] || [http://litepool.eu/ Link] || UK ||  Adaptive
+|-
 | Coinat.com || 5,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup>
 |-
 | NetcodePool.org || 150,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
@@ -25,8 +27,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | OzCoin || 40,000 || DGM || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48653.0 Link] || [https://lc.ozcoin.net/ Link] || US || 2<sup>-12</sup>
 |-
 | suprnova.cc || 40,000 || Proportional || 0% || - || 2013-03-20 || [https://bitcointalk.org/index.php?topic=155289.0 Link] || [http://suprnova.cc/ Link] || DE || 2<sup>-12</sup>
-|-
-| Litepool.eu || 13,400 || PPLNS || 1% || - || 2013-04-04 || [http://forum.litecoin.net/index.php/topic,1768.0 Link] || [http://litepool.eu/ Link] || EU ||  Adaptive
 |-
 | Pool-X.eu || 80,000 || PPLNS || 2% || - || 2011-10-17 || [https://bitcointalk.org/index.php?topic=48688.0 Link] || [http://pool-x.eu/ Link] || FR || 2<sup>-14</sup>
 |-
