@@ -251,6 +251,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | GTX670 || 158 || ? || 1050 (1129) || 3004 || Cudaminer 2013-04-17 || --
 |-
+| GTX670 || 163 || ? || 705 (1129) || 3004 || Cudaminer 2013-04-29 || PNY Flags: -C 2 -D -i 0 -l 56x5. 80C proof: http://imgur.com/n9V7Ca7
+|-
 | GTX680 || 92 || ? || stock (1162 MHz) || stock || Reaper v13 Beta 4 || worksize 576, aggression 15, threads_per_gpu 1, sharethreads 8, lookup_gap 2, gpu_thread_concurrency 8192 
 |-
 | GTX680 (OC))|| 207 || ? || OC (1240) || OC (6400) || cudaminer-2013-04-14  || Stratum Proxy >99% valid; -l 233x2 -i 0
