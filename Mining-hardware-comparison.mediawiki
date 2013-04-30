@@ -266,6 +266,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 4770 || 18 || ? || 830 MHz || 850 MHz || cgminer 2.6.3 || threads=1 intensity=10
 |-
+| 4770 || 116 || ? || 850 MHz || 850 Mhz || cgminer 2.11.4 || Threads=1 Worksize=128 Vectors=1 Thread_concurrency=2560 Intensity=11
+|-
 | 4850 || 74-80 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=13 temp=64C Windows 7 64-bit
 |-
 | 4850 || 90 || ? || 625 MHz || 993 MHz || cgminer 2.11.4 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 threads=1 intensity=14 temp=68C Windows 7 64-bit
@@ -313,6 +315,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 | 5870 || 310 || ? || 920 MHz || 1250 MHz || Reaper v13 Beta || XFX board, 5 GPU Threads @ Aggression 18
 |-
 | 5870 || 338 || ? || 725 MHz || 1200 MHz || cgminer 2.6.1 || --shaders 1600 --intensity 18 --worksize 256 --lookup-gap 2 --auto-fan --auto-gpu @ Debian Linux
+|-
+| 5870 || 394 || ? || 850 MHz || 1200 MHz|| cgminer 2.11.4   || cgminer --scrypt -o --shaders 1600 --intensity 18 --worksize 256 -g 1 --thread-concurrency 6144
 |-
 | 5870 || 400 || ? || 850 MHz || 1200 MHz|| cgminer 2.11.3   || cgminer --scrypt -o --shaders 1600 --intensity 18 --worksize 256 -g 1 --thread-concurrency 7168
 |-
