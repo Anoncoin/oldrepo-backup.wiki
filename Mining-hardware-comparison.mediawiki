@@ -374,7 +374,10 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6870 || 320 || ? || 900 MHz || 800 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19 ; Gentoo x64, driver 12.6, SDK 2.7
 |-
-| 6870 || 355 || ? || 1050 MHz || 1150 MHz || cgminer 2.7.5 || XFX Black Edition 113-687AZNB-10 Win 7 x64 Catalyst 12.4 SDK 2.7 75 C Fanspeed 70% VDDC 1.250 --thread-concurrency 6720 --gpu-threads 1 --intensity 18 --lookup-gap 2        --worksize 64 --no-submit-stale --auto-fan --temp-target 75 --gpu-engine 1050-1050 --gpu-memclock 1150
+| 6870 || 355 || ? || 1050 MHz || 1150 MHz || cgminer 2.7.5 || XFX Black Edition 113-687AZNB-10 Win 7 x64 Catalyst 12.4 SDK 2.5 77C/83C Fanspeed 85% VDDC 1.250 --thread-concurrency 6720 --gpu-threads 1 --intensity 18 --lookup-gap 2        --worksize 64 --no-submit-stale --auto-fan --temp-target 75 --gpu-engine 1050-1050 --gpu-memclock 1150
+|-
+| 6870x2 || 600 || 330 || 900 MHz || 1150 MHz || cgminer 3.0.0 || PowerColor Radeon HD 6870 Ubuntu 12.04 x64 Catalyst 11.1 SDK 2.5 77C/83C Fanspeed 85% --thread-concurrency 6720 --gpu-threads 1 --inten
+sity 16 --lookup-gap 2 --worksize 64 --no-submit-stale
 |-
 | 6930 || 392 || ? || 1000 MHz || 900 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18 ; Gentoo x64, driver 12.6, SDK 2.7
 |-
@@ -460,7 +463,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7870 Ghz Overnight || 425 || ? || 1000 MHz || 1500 MHz || cgminer 2.11.3 || Intensity 18, voltage 1.219v, tc: 15232, g: 1, lg: 2, ws: 256
 |-
-| 7870 Ghz Overnight || 475 || ? || 1139 MHz || 1500 MHz || cgminer 3.1.0 || http://s61.radikal.ru/i172/1305/4c/83ad22206b87.jpg
+| 7870 Ghz Overnight || 458 || ? || 1139 MHz || 1500 MHz || cgminer 3.1.0 || http://s019.radikal.ru/i626/1305/75/46d51e63f231.jpg
 |-
 | 7870x2 XFX DD || 750 || 400 || 970 MHz || 1450 MHz || cgminer 2.11.4 || shaders 1280, intensity 17, worksize 256, g 1, lookup-gap 2, thread-concurrency 14208, gpu-engine 970, gpu-memclock 1450, auto-fan, win8
 |-
