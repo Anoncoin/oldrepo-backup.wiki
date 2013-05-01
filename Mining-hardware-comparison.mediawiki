@@ -376,7 +376,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6870 || 355 || ? || 1050 MHz || 1150 MHz || cgminer 2.7.5 || XFX Black Edition 113-687AZNB-10 Win 7 x64 Catalyst 12.4 SDK 2.5 77C/83C Fanspeed 85% VDDC 1.250 --thread-concurrency 6720 --gpu-threads 1 --intensity 18 --lookup-gap 2        --worksize 64 --no-submit-stale --auto-fan --temp-target 75 --gpu-engine 1050-1050 --gpu-memclock 1150
 |-
-| 6870x2 || 600 || 330 || 900 MHz || 1150 MHz || cgminer 3.0.0 || PowerColor Radeon HD 6870 Ubuntu 12.04 x64 Catalyst 11.1 SDK 2.5 77C/83C Fanspeed 85% --thread-concurrency 6720 --gpu-threads 1 --inten
+| 6870x2 || 600 || 330 || 900 MHz || 1150 MHz || cgminer 3.0.0 x64 || PowerColor Radeon HD 6870 Ubuntu 12.04 x64 Catalyst 11.1 SDK 2.5 77C/83C Fanspeed 85% --thread-concurrency 6720 --gpu-threads 1 --inten
 sity 16 --lookup-gap 2 --worksize 64 --no-submit-stale
 |-
 | 6930 || 392 || ? || 1000 MHz || 900 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 18 ; Gentoo x64, driver 12.6, SDK 2.7
