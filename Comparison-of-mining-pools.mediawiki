@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| MiningPool.nl || 5,500 || PPLNS || 2% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
+|-
 | LitecoinRain.org || 50,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup>
 |-
 | MiningPool.nl || 5,500 || PPLNS || 2% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
