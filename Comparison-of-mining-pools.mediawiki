@@ -24,7 +24,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
-| P2Pool.org || 1,700 || PPLNS || 0% || 2012-12-09 || [http://forum.litecoin.net/index.php/topic,937.0.html Link] || [http://p2pool.org Link] || USA
+| P2Pool.org || 1,700 || PPLNS || 0% || 0% || 2012-12-09 || [http://forum.litecoin.net/index.php/topic,937.0.html Link] || [http://p2pool.org Link] || USA
 |-
 | CrypDough.com || 6,000  || PPLNS || 0.5% || - || 2013-04-13 || [https://forum.litecoin.net/index.php/topic,2261.0.html Link] || [https://www.crypdough.com Link] || US || 2<sup>-12</sup>
 |-
