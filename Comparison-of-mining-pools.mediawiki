@@ -24,6 +24,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
+| P2Pool.org || 1,700 || 2% || 2012-12-09 || [http://forum.litecoin.net/index.php/topic,937.0.html Link] || [http://p2pool.org Link] || USA
+|-
 | CrypDough.com || 6,000  || PPLNS || 0.5% || - || 2013-04-13 || [https://forum.litecoin.net/index.php/topic,2261.0.html Link] || [https://www.crypdough.com Link] || US || 2<sup>-12</sup>
 |-
 | LiteBonk.com || 35,000 || PPLNS || 0% || - || 2013-03-20 || [http://forum.litebonk.com Link] || [http://litebonk.com/ Link] || US || 2<sup>-12</sup>
@@ -72,8 +74,6 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 | Dlunch|| 1,450 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
 |-
 | MNLan || 8,000 || 0% || 2013-03-20 || [http://forum.litecoin.net/index.php/topic,1535.0.html Link] || [http://mine.mnlan.net Link] || USA
-|-
-| P2Pool.org || 1,700 || 2% || 2012-12-09 || [http://forum.litecoin.net/index.php/topic,937.0.html Link] || [http://p2pool.org Link] || USA
 |-
 | Skyrim-Online || 850 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France
 |-
