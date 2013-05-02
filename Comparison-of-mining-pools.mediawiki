@@ -51,6 +51,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | litecoinpool.org || 1,660,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive
 |-
 | LTCMine.ru || 1,800,000 || PPS || - || 2.5% || 2012-07-07 || [https://bitcointalk.org/index.php?topic=92522.0 Link] || [http://ltcmine.ru/ Link] || RU || Dynamic
+|-
+| coinpool.in || 25,000 || PPLNS || - || 0.7% || 2013-05-01 || N/A || [https://coinpool.in/ Link] || NO || Dynamic
 |}
 
 === P2Pool Public Nodes ===
