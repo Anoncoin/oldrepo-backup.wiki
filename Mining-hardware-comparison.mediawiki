@@ -312,9 +312,9 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 5850 || 396 || ? || 930 MHz || 1179 MHz || GUIMiner-scrypt alpha - latest version 04/13 || 128 Worksize, Intensity 19, gpu_thread_concurrency 5824, Win7 x64, Catalyst 13.1, SDK 2.5, ASUS EAH DIRECTCU, very stable at these settings for this card
 |-
-| 5850 || 400.9 || 170 || 944 MHz || 1180 MHz || cgminer-3.0.1-Win || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.5B2ccc, SDK 13.5B2 supplied, pekv2
+| 5850 || 401.9 || 170 || 944 MHz || 1180 MHz || cgminer-3.0.1-Win || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5824 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.5B2ccc, SDK 13.5B2 supplied, pekv2 http://pastebin.com/zedRaNTb
 |-
-| 5850 || 400.9 || 170 || 944 MHz || 1180 MHz || cgminer-3.0.1-Win || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5760 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.5B2ccc, SDK 13.5B2 supplied, pekv2
+| 5850 || 401.4 || 170 || 944 MHz || 1180 MHz || cgminer-3.0.1-Win || cgminer --scrypt -o --worksize 256 --lookup-gap 2 --thread-concurrency 5824 -g 1 --intensity 19 (Stale .50-1%). Win7 x64, 13.5B2ccc, SDK 13.5B2 supplied, pekv2 http://pastebin.com/zedRaNTb
 |-
 | 5870 || 226 || ? || 850 MHz || 1200 MHz || Reaper v13 Beta || --
 |-
