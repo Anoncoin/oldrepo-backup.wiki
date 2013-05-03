@@ -43,6 +43,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://allthingsluxury.biz/ All Things Luxury]
 
 = Gambling =
+* [http://livebitcoinpoker.com Bitcoin & Litecoin Poker Room ]
 * [http://bitpotato.com Bit Potato - Low Risk High Reward ]
 * [http://litecoinhilo.com Litecoin Hi-Lo Card Game ]
 * [http://diceoncrack.com DiceOnCrack ]
