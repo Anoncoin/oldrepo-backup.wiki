@@ -180,8 +180,6 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 ! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
 |-
-| 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520
-|-
 | GT440 || 18.5 || ? || 810 || 900 || Cudaminer 2013-04-06 || Stock clocks.
 |-
 | GT440 || 36 || ? || 900 || 1000 || Cudaminer 2013-04-12 || Overclocked. New version of cudaminer boosts performance even further. autotune set -l 12x2.
@@ -191,12 +189,6 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 | GT520 || 20.20 || 25 || 930 || 810 || Cudaminer 2013-04-17 || -C 2 -i 0, secondary card (no monitor) http://i.imgur.com/zSDPP1a.png
 |-
 | GT640 || 40 || ? || ? || ? || Cudaminer 2013-04-22 || -l 82x2 -C 2 -i 0 4GB DDR3 memory on 128 bit bus
-|-
-| GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
-|-
-| GT650M || 34 || ? || 950 || 900 || Cudaminer 2013-04-30 || -l 6x6 
-|-
-| GT9600M || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
 |-
 | GTX260 || 46 || ? || ? || ? || Cudaminer 2013-04-10 || -l S27x3  the GPU is the 216 core version. 
 |-
@@ -213,10 +205,6 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 | GTX460 || 110 || ? || 780 || 1800 || Cudaminer 4-30-13 || Default (runs 14x7)
 |-
 | GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
-|-
-| GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
-|-
-| GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
 |-
 | GTX470 || 150 || ? ||830 || 851 || Cudaminer 2013-04-09 || (GPU clock 625->830, auto miner settings) proof http://imm.io/12st5
 |-
@@ -515,6 +503,18 @@ Why you'd want to run this on a laptop is beyond me...
 {| class="wikitable sortable"
 |-
 ! Model !! kHash/s !! Watts !! Clock (MHz) !! Miner !! Command line arguments !! Operating system !! Notes
+|-
+| 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520 Windows Vista
+|-
+| 9600M GT || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
+|-
+| GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
+|-
+| GT650M || 34 || ? || 950 || 900 || Cudaminer 2013-04-30 || -l 6x6 
+|-
+| GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
+|-
+| GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
 |-
 | ATI 7520G || ~29-30 || ? || Core: 686 / Memory: 800 || cgminer 2.11.3 || --shaders 192 --intensity 9 --worksize 64 -g 1 --gpu-memclock 800 || Windows 7 64-bit || Temps 65-75c / Samsung NP355V5C-A05UK 
 |-
