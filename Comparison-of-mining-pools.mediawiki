@@ -4,9 +4,9 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
-| MiningPool.nl || 15,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
-|-
 | NetcodePool.org || 200,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
+|-
+| MiningPool.nl || 15,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
 | MyLTCPool.com || 650 || PPLNS || 2% || - || 2013-05-01 || N/A || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup>
 |-
