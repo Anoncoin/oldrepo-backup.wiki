@@ -180,6 +180,8 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 ! Model !! kHash/s !! Watts !! Clock !! Mem Clock !! Miner !! Notes
 |-
+| 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520
+|-
 | GT440 || 18.5 || ? || 810 || 900 || Cudaminer 2013-04-06 || Stock clocks.
 |-
 | GT440 || 36 || ? || 900 || 1000 || Cudaminer 2013-04-12 || Overclocked. New version of cudaminer boosts performance even further. autotune set -l 12x2.
@@ -208,9 +210,13 @@ The speed in kHash/s of a single core of a K10-based CPU can roughly be calculat
 |-
 | GTX460 || 100 || ? || ? || ? || Cudaminer 2013-04-14 || -l 28x4
 |-
+| GTX460 || 110 || ? || 780 || 1800 || Cudaminer 4-30-13 || Default (runs 14x7)
+|-
 | GTX460 || 55 || ? || ? || ? || Reaper v13 Beta || --
 |-
 | GTX460M || 30 || ? || 675 || 1250 || Reaper v13 Beta || aggression 15
+|-
+| GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
 |-
 | GTX470 || 150 || ? ||830 || 851 || Cudaminer 2013-04-09 || (GPU clock 625->830, auto miner settings) proof http://imm.io/12st5
 |-
