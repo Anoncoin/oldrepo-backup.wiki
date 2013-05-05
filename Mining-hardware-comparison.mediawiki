@@ -463,7 +463,7 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || 655 || ? || 1075 MHz || 1650 MHz || cgminer 2.11.13 || --shaders 1792 --gpu-engine 1075 --gpu-memclock 1650 --temp-target 75 -I 20 -w 256 --lookup-gap 2 --thread-concurrency 21712 -g 1  Win8, 13.3 beta drivers
 |-
-| 7950 || ~660 || ? || 1200 MHz || 1700 MHz || GUIMiner Scrypt 0.3 || Thread-concurrency 21712 Worksize 256  Win8, 13.1
+| 7950 || ~660 || ? || 1200 MHz || 1700 MHz || GUIMiner Scrypt 0.3 || Thread-concurrency 21712, Worksize 256, GPU Threads 1,  Win8, 13.1, ASUS 7950 DCUII-Rev2 @ 1.25v
 |-
 | 7950 || 520 || ? || 900 MHz || 1250 MHz || cgminer 2.11.4 || --shaders 1792 --gpu-engine 900 --gpu-memclock 1250 --temp-target 80 -I 17 -w 256 --lookup-gap 2 --thread-concurrency 23040 -g 1  Ubuntu 12.04, AMD 13.4 drivers, runs at about 84 C
 |-
