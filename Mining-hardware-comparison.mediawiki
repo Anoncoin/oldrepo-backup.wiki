@@ -488,6 +488,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7970 || 770 || ? || 1130 MHz || 1900 MHz || cgminer v 2.11.3 ||  --scrypt --gpu-engine 1130 --gpu-memclock 1900 --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256 --lookup-gap 2 -- Diamond reference card, full watercooled block, running at 1.150V @ 43C. Proof: http://i.imgur.com/n5eZ03d.png
 |-
+| 7970 || 730 || ? || 1050 MHz || 1700 MHz || cgminer v 3.1.0 ||  --scrypt --gpu-engine 1050 --gpu-memclock 1750 --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256 --lookup-gap 2 -- MSI Lightening Boost Edition (Can be pushed to >750 Kh/s with some more tweaking) Proof: http://imgur.com/bUicPyN
+|-
 | 7970 || 750 || ? || 1085 MHz || 1500 MHz || cgminer v 2.11.2 ||  --scrypt --worksize 256 -g 2 -I 13 --lookup-gap 2 --gpu-engine 1085 --gpu-memclock 1500 --shaders 2048 -- Card is a Gigabyte GV-R797OC-3GD, Temp: 70.0°C, 1.170V, Catalyst 13.1
 |-
 | 7970x2 || 1415 || ? || 1035 MHz || 1650 MHz || cgminer v 2.11.4 ||  --scrypt  --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256 2 Gigabyte Windforce cards, air cooled. Top card 85C, bottom card 66C. Catalyst 13.1. Display Driver 9.12. Proof: http://i.imgur.com/lKHVJXN.png
