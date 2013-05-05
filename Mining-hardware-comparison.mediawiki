@@ -12,7 +12,7 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 ! Model !! kHash/s !! Watts !! Clock (GHz) !! Cores !! Miner !! Command line arguments !! Operating system !! Notes
 |-
-| Intel Pentium M 740 || 1 || ? || 1.73 || 1 || pooler's cpuminer 2.2.2 || -- || Windows XP Pro. 32-bit || --
+| Intel Pentium M 740 || 0.8 || ? || 1.73 || 1 || pooler's cpuminer 2.2.2 || -- || Windows XP Pro. 32-bit || --
 |-
 | Intel Pentium M || 1.23 || ? || 1.60 || 1 || pooler's cpuminer 2.2 || -- || Gentoo Linux, 32-bit || --
 |-
