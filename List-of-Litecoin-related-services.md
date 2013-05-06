@@ -29,6 +29,7 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://wallet.it.cx/ LiteCoin  "instawallet"] - 
 
 = Charts / Updates =
+* [http://ctpathfinder.com CT Path Finder] - trading calculator, optimal exchange sequences
 * [http://ltc.block-explorer.com/charts ltc.block-explorer.com] - full trade data history, blockchain analytics
 * [http://litecoinexchangerate.org LitecoinExchangeRate.org] - exchange rate vs. many currencies
 * [http://www.ltc-charts.com/ LTC-Charts] - orderbook, long time charts
