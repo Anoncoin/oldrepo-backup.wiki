@@ -383,6 +383,8 @@ sity 16 --lookup-gap 2 --worksize 64 --no-submit-stale
 |-
 | 6950 || 425 || ? || 860 MHz || 1450 MHz || cgminer 2.11.4 || stock shaders, thread_concurrency=8064, Intensity=18 , worksize was 256 by default, 4GB RAM, VisionTek 1GB 6950
 |-
+| 6950 || 445 || ? || 900 MHz || 1450 MHz || cgminer 2.11.4 xubuntu || Stock Shaders. --intensity 20 --worksize 256 --gpu-memclock 1450 --gpu-engine 900 --thread-concurrency 8128
+|-
 | 6950 || 445 || ? || 890 MHz || 1300 MHz || Reaper v13 Beta 4 || Stock Shaders @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
 |-
 | 6950 || 450 || ? || 840 MHz || 1250 MHz || Reaper v13 Beta 1 || aggression 16 threads_per_gpu 2 sharethreads 10 lookup_gap 2 gpu_thread_concurrency 6144 /zhezhe
@@ -399,6 +401,8 @@ threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu core
 | 6970 || 427 || ? || 900 MHz || 1375 MHz ||  cgminer v 2.11.4 ||  --scrypt --worksize 256 -g 2 -I 15 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --shaders 1564 -- Card is a Gigabyte GV-R697OC-2GD, Temp: 67.0°C, Catalyst 13.1 Proof: http://img402.imageshack.us/img402/6034/13914411.jpg
 |-
 | 6970 || 480.3 ||? || 880MHz || 1450 MHz || Reaper v13 Beta 4 || worksize: 256, vectors: 1, aggression: 20, threads per gpu: 1, sharethreads: 32, lookup gap: 2, gpu thread concurrency: 16256, Win 7 x64, 13.1 drivers, Fan set at 90%, week average- steady around 478-482 throughout, temperature 70 degrees C, room ambient is 18 degrees C, 
+|-
+| 6970 || 481 || ? || 900MHz || 1550 MHz || cgminer 2.11.4 xubuntu || --intensity 20 --worksize 256 --gpu-memclock 1550 --gpu-engine 900 --thread-concurrency 8128
 |-
 | 6970 || 512 || ~245 || 945 MHz || 1525 MHz || CgMiner 2.11.4 || Win 7 x86 Catalyst 12.4 SDK 2.7 
 |-
