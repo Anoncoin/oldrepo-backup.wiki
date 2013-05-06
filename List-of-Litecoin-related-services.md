@@ -103,6 +103,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [https://bitcointalk.org/index.php?topic=50464.0 LTC Windows Stealth Miner] - Remotely Manage your miners!
 
 = Mining Pools =
+* [http://litepool.in/ Litecoin mining pool, low fee]
 * [https://www.coinat.com/ Coinat.com Litecoin Mining Pool]
 * [http://suprnova.cc/ Suprnova.cc LTC Proportional Pool]
 * [http://www.p2pool.org/static/ Litecoin p2pool]
