@@ -1,3 +1,13 @@
+## This page has moved to: http://wiki.litecoin.net/wiki/Service_Directory 
+
+
+
+
+----
+
+
+
+
 This page is intended for listing any Litecoin-related services, such as exchanges, charts, escrows, online wallets, and other services that provide anything for Litecoin.
 
 = Forums =
