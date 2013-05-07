@@ -71,7 +71,6 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 
 = Merchant tools =
 * [https://litepay-app.com/ Litepay]
-* [http://ltcpak.com/] - Exchange litecoins for moneypak
 
 = Hosting =
 * [http://litehosting.org/ LiteHosting]
@@ -85,6 +84,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://litehosting.org Rent a coder]
 * [http://www.cryptopixel.com/ CryptoPixel] - Promote your website using pixels!
 * [http://psycho-coaching.eu/ Psycho-coaching] - Advanced personality consulting
+* [http://ltcpak.com/] - Exchange litecoins for moneypak
 
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
