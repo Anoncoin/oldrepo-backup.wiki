@@ -4,7 +4,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
-| bigtlc.cc || 10,000 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=197779.0 Link] || [http://bigltc.cc/ Link] || DE || 2<sup>-12</sup>
+| bigltc.cc || 10,000 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=197779.0 Link] || [http://bigltc.cc/ Link] || DE || 2<sup>-12</sup>
 |-
 |-
 | NetcodePool.org || 200,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
