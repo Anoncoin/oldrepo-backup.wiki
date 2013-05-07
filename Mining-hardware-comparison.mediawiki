@@ -537,7 +537,7 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | GTX460M || 55 || ? || ? || ? || Cudaminer 4-22-13 || Default (Sager NP8130)
 |-
-| ATI 6990m (x 2) in M18X  || ~360 || ? || ? || ? || cgminer || cgminer --scrypt -o ? -u ? -p ? --thread-concurrency 5600,5600 -g 1 -w 128,128 -I 11,16 --no-submit-stale  Temps: 80~82 / 76~78 (Better cooling could improve hashes by 40~80 by increasing intensity of gpu 1 which seems to heat up more)
+| ATI 6990m (x 2) in M18X  || ~360 || ? || ? || ? || cgminer --scrypt -o ? -u ? -p ? --thread-concurrency 5600,5600 -g 1 -w 128,128 -I 11,16 --no-submit-stale  || Windows 7 x64 || Temps: 80~82 / 76~78 -- Better cooling could improve hashes by 40~80 by increasing intensity of gpu 1 which seems to heat up more
 |-
 | ATI 7520G || ~29-30 || ? || Core: 686 / Memory: 800 || cgminer 2.11.3 || --shaders 192 --intensity 9 --worksize 64 -g 1 --gpu-memclock 800 || Windows 7 64-bit || Temps 65-75c / Samsung NP355V5C-A05UK 
 |-
