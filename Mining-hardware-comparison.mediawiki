@@ -420,6 +420,9 @@ threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu core
 |-
 | 7750 || 98 || ? || 800 MHz || 800 MHz || cgminer || Intensity: 11
 |-
+| 7750 || 175.5 || ? || 1020 MHz || 1250 MHz || Guiminer --scrypt alpha:cgminer || --thread-concurrency 7168 --Shaders 512 -I 15 -g 1 -w 64-128 -v 1(lower worksize is more efficient on stales, i only get 10% or less stales.)(super unstable, if not mining. otherwise can use firefox without issue while mining)(weird?)
+(1055 mV)(runs at 61 degrees with +/- 1 degree at times. fan at 80%)
+|-
 | 7750 || 174 || ? || 1024 MHz || 1150 MHz || cgminer || --thread-concurrency 8000 -I 17 -g 1 --gpu-engine 1024 -gpu-memclock 1150 (The important part is to go high on thread concurrency with only 1 thread)
 |-
 | 7750 || 141 || ~55 || 800 MHz || 1125 MHz || cgminer 2.11.3 || GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 --scrypt --intensity 11 --shaders 512 --gpu-threads 2 --worksize 64, Kubuntu 12.04 amd64, Catalyst 13.1, default clocks, desktop fully usable. Higher or lower intensity is useless. Proof: http://i.imgur.com/V3zbcjU.png
