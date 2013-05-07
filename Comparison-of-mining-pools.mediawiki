@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| Litepool.in || 3,000 || PPLNS || 1.5% || - || 2013-05-04 || - || [http://litepool.in/ Link] || SE, DE, EU || Adaptive
+|-
 | yet another litecoinpool.de || 15,000  || PPLNS || 1% || - || 2013-04-16 || [http://litecoinpool.de/forum Link] || [http://litecoinpool.de/ Link] || DE || 2<sup>-14</sup>
 |-
 | Hypernova || 25,000 || Proportional || 1% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Adaptive
@@ -15,8 +17,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | PooledBits.com || 488,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || 2<sup>-12</sup>
 |-
 | Multipool || 3,300 || PPLNS || 0% || - || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,3190.0.html Link] || [http://multipool.in Link] || North America || 16
-|-
-| Litepool.in || 3,000 || PPLNS || 1.5% || - || 2013-05-04 || - || [http://litepool.in/ Link] || SE, DE, EU || Adaptive
 |-
 | vvpool.com || 100,000 || PPLNS || 0% || - || 2013-05-5 || [http://vvpool.com/ Link] || [http://vvpool.com Link] || EU || 2<sup>-12</sup>
 |-
