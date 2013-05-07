@@ -76,7 +76,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 ! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
 |-
-| Mine-Litecoin P2Pool || 25,300 || 0 || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America
+| Mine-Litecoin || 2,100 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America
 |-
 | Carnth's || 11,350 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
 |-
@@ -88,7 +88,7 @@ The following is a list of P2Pool nodes that can be used by the public, all node
 |-
 | Skyrim-Online || 850 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France
 |-
-| Syari || 11,100 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
+| Syari || 22,700 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
 |}
 
 === Reward types ===
