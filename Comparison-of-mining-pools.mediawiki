@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| MiningPool.nl || 33,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
+|-
 | Litepool.in || 3,000 || PPLNS || 1.5% || - || 2013-05-04 || - || [http://litepool.in/ Link] || SE, DE, EU || Adaptive
 |-
 | Coinat.com || 30,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup>
@@ -29,8 +31,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | LitecoinRain.org || 50,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup>
 |-
 | Litepool.eu || 13,400 || PPS || - || 2% || 2013-04-04 || [http://forum.litecoin.net/index.php/topic,1768.0 Link] || [http://litepool.eu/ Link] || UK ||  Adaptive
-|-
-| MiningPool.nl || 25,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
 | Coinotron || 2,700,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
 |-
