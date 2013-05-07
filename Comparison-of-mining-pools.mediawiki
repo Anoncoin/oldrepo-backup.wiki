@@ -4,6 +4,8 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
+| Hypernova || 25,000 || Proportional || 1% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Adaptive
+|-
 | MiningPool.nl || 15,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
 | Coinat.com || 20,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup>
@@ -21,8 +23,6 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 | NetcodePool.org || 200,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
 | MyLTCPool.com || 800 || PPLNS || 2% || - || 2013-05-01 || N/A || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup>
-|-
-| Hypernova || 10,000 || Proportional || 1% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Adaptive
 |-
 | LitecoinRain.org || 50,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup>
 |-
