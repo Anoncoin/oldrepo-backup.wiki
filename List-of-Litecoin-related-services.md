@@ -54,6 +54,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://allthingsluxury.biz/ All Things Luxury]
 
 = Gambling =
+* [http://coinbomb.com Coin Bomb - High return investment game with low risk ]
 * [http://livebitcoinpoker.com Live Bitcoin Poker - Bitcoin & Litecoin Poker Room ]
 * [http://bitpotato.com Bit Potato - Low Risk High Reward ]
 * [http://litecoinhilo.com Litecoin Hi-Lo Card Game ]
@@ -87,7 +88,6 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 = Exchanges =
 * [http://www.btc-e.com/ BTC-E]
 * [http://www.vircurex.com/ Vircurex]
-* [https://ltcexchange.bitparking.com/main/ Bitparking]
 * [https://www.omnicoins.com/ Omnicoins]
 
 = Mining Calculators =
