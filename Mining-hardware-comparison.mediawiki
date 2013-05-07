@@ -422,6 +422,8 @@ threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu core
 |-
 | 7750 || 98 || ? || 800 MHz || 800 MHz || cgminer || Intensity: 11
 |-
+| 7750 || 151 || ? || 880 MHz || 1125 MHz || cgminer 3.1.0 || DISPLAY=:0 GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 cgminer --scrypt --url *** --user *** --pass *** --intensity 15 --auto-fan --worksize 64; Gentoo amd64, driver 13.1, Gigabyte GV-R775OC-1GI, factory overclocked, no hardware errors 
+|-
 | 7750 || 175.5 || ? || 1020 MHz || 1250 MHz || Guiminer --scrypt alpha:cgminer || --thread-concurrency 7168 --Shaders 512 -I 15 -g 1 -w 64-128 -v 1(lower worksize is more efficient on stales, i only get 10% or less stales.)(super unstable, if not mining. otherwise can use firefox without issue while mining)(weird?)
 (1055 mV)(runs at 61 degrees with +/- 1 degree at times. fan at 80%)
 |-
