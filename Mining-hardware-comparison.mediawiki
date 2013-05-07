@@ -372,7 +372,7 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | 6850 x2 || 275 || 400W (Both cards) || 1050 MHz || 1050 MHz || cgminer 2.11.4 || --scrypt -I 17 --worksize 256 --shaders 960  --thread-concurrency 3840 --Vectors 2 --lookup-gap 2 -g 2 ; Windows 7 x64, Catalyst 13.1, SDK 2.7, HIS Radeon 6850, Air Cooled, Stable, Temperature 66-73°C Both cards, Proof http://imgur.com/dIsYQDN
 |-
-| 6870 || 292 || ? || 900 MHz || 1050 MHz || cgminer 3.1.0 || DISPLAY=:0 GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 ./cgminer --scrypt --url *** --user *** --pass *** --intensity 17 --auto-fan --thread-concurrency 4032 --temp-target 72; Ubuntu Server 12.04 LTS amd64, driver 12.6, SDK 2.6, Sapphire Radeon HD 6870, stock speeds
+| 6870 || 293 || ? || 900 MHz || 1050 MHz || cgminer 3.1.0 || DISPLAY=:0 GPU_MAX_ALLOC_PERCENT=100 GPU_USE_SYNC_OBJECTS=1 ./cgminer --scrypt --url *** --user *** --pass *** --intensity 15 --auto-fan --thread-concurrency 6720 --worksize 64; Ubuntu Server 12.04 LTS amd64, driver 12.6, SDK 2.6, Sapphire Radeon HD 6870, stock speeds, no hardware errors
 |-
 | 6870 || 320 || ? || 900 MHz || 800 MHz || cgminer || export GPU_USE_SYNC_OBJECTS=1 ; export GPU_MAX_ALLOC_PERCENT=100 ; --scrypt --worksize 256 --lookup-gap 2 --thread-concurrency 8192 -g 1 --intensity 19 ; Gentoo x64, driver 12.6, SDK 2.7
 |-
