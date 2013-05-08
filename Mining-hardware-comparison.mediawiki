@@ -581,6 +581,7 @@ Why you'd want to run this on a laptop is beyond me...
 | Qualcomm Krait || 4.03 || ? || 1500 || 2 || pooler's cpuminer 2.2.3 || -- || Android 4.0.3 || HTC One X - CFLAGS="-O3 -mfpu=neon"
 |-
 | Qualcomm Krait || 3.98 || 6 || 1500 || 2 || pooler's cpuminer 2.2.3 || -- || QNX BB10 10.0.9 || Verizon Z10 - CFLAGS="-O3 -mfpu=neon"
+|-
 | Qualcomm Krait APQ8064 || 7.2 || ? || 1500 || 4 || pooler's cpuminer 2.2.3 || -- || Android 4.1.2 || Xiaomi Mi2, Neon, proof : http://i.imgur.com/GGFqCI0.png
 |-
 | Sun UltraSPARC-II || 0.17 || ? || 450 || 1 || pooler's cpuminer 2.2.2 || -- || Solaris 10 || CFLAGS="-m64 -mcpu=v9 -xO5"
