@@ -33,7 +33,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Litepool.eu || 13,400 || PPS || - || 2% || 2013-04-04 || [http://forum.litecoin.net/index.php/topic,1768.0 Link] || [http://litepool.eu/ Link] || UK ||  Adaptive
 |-
-| Coinotron || 2,700,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 2<sup>-14</sup>
+| Coinotron || 2,700,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 192
 |-
 | give-me-ltc.com || 3,500,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup>
 |-
