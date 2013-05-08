@@ -492,6 +492,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7950 || 662 || ? || 1100 MHz || 1600 MHz || cgminer 3.1.0 || --thread-concurrency 21712 -w 256 -I 20 --lookup-gap 2 -g 1 --gpu-powertune 20 Catalyst 13.3 beta drivers, default openCL, win7 x64, Cards are Sapphire Dual-X 7950s.
 |-
+| 7950 || 684 || ? || 1138 MHz || 1500 MHz || cgminer 3.1.0 || --thread-concurrency 22400 -w 256 -I 20 --lookup-gap 2 -g 1 --gpu-powertune 20 Catalyst 13.4, default openCL, win8 x64, stock cooler with a modification ((( (92C), MSI 7950 reference with BOOST, only benchmark http://uploads.ru/lHfQ0.jpg
+|-
 | 7950x2 || 1354 || ? || 1150 MHz || 1500 MHz || cgminer 3.1.0 ||  --gpu-powertune 20 --gpu-engine 1150 --gpu-memclock 1500 --temp-target 78 -I 20 -w 256 --lookup-gap 2  -g 1 Catalyst 13.4 drivers, xbuntu13.4, Cards are Sapphire Dual-X 7950s.
 |-
 | 7970 || 631 || 290W || 925 MHz || 1375 MHz || cgminer 3.1.0 || --worksize 256 -v 1 -I 13 -g 2 --thread-concurrency 8192 --lookup-gap 2 --shaders 2048 --temp-target 75 --temp-overheat 80 --temp-cutoff 85 --auto-fan --gpu-fan 0-80. 13.5beta2 catalyst drivers, SAPPHIRE HD 7970 3GB GDDR5 (11197-11) not overclocked. Running at 75° - 80° dependant on weather. Wattage measured at power plug with an istrument. Proof: http://i42.tinypic.com/34exdsh.jpg
