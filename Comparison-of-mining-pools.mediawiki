@@ -9,7 +9,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | MiningPool.nl || 33,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
-| Coinat.com || 50,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup>
+| Coinat.com || 50,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup> (63)
 |-
 | NetcodePool.org || 200,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
