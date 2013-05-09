@@ -5,9 +5,9 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
-| MiningPool.nl - NEW SERVER || 50,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
-|-
 | Litepool.in || 4,000 || PPLNS || 1.5% || - || 2013-05-04 || - || [http://litepool.in/ Link] || SE, DE, EU || Adaptive
+|-
+| MiningPool.nl - NEW SERVER || 50,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
 | LaTinCoin.org || 3,000 || PPLNS || 0% || - || 2013-05-08 || - || [http://www.latincoin.org/ Link] || AR || Adaptive
 |-
