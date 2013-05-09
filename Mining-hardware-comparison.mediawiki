@@ -406,6 +406,8 @@ threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu core
 |-
 | 6950 || 522 || ? || 955 MHz || 1270 MHz || Reaper v13 Beta 4 || Shaders Unlocked (not 6970 bios) @ 256 Worksize, Aggression 19, gpu_thread_concurrency 8192
 |-
+| 6950x2 || 450 || 466 || 900 MHz || 1375 MHz || cgminer 2.11.4 win7 || --worksize 256 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --thread-concurrency 7040 -g 1 --intensity 19
+|-
 | 6970 || 427 || ? || 900 MHz || 1375 MHz ||  cgminer v 2.11.4 ||  --scrypt --worksize 256 -g 2 -I 15 --lookup-gap 2 --gpu-engine 900 --gpu-memclock 1375 --shaders 1564 -- Card is a Gigabyte GV-R697OC-2GD, Temp: 67.0°C, Catalyst 13.1 Proof: http://img402.imageshack.us/img402/6034/13914411.jpg
 |-
 | 6970 || 480.3 ||? || 880MHz || 1450 MHz || Reaper v13 Beta 4 || worksize: 256, vectors: 1, aggression: 20, threads per gpu: 1, sharethreads: 32, lookup gap: 2, gpu thread concurrency: 16256, Win 7 x64, 13.1 drivers, Fan set at 90%, week average- steady around 478-482 throughout, temperature 70 degrees C, room ambient is 18 degrees C, 
