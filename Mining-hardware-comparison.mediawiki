@@ -600,4 +600,6 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | IBM Power 7 || 2.05 || ? || 3100 || 8 || pooler's cpuminer 2.2.0 || -- || AIX 6.1 || CFLAGS="-maix64 -O3"; 2.05 kHash/s measured with 1 CPU core
 |-
+| Amazon High-CPU Extra Large Instance || 38 || ? || ? || 8 || pooler's cpuminer 2.2.3 || -- || Ubuntu 12.04.1 || CFLAGS="-O3"
+|-
 |}
