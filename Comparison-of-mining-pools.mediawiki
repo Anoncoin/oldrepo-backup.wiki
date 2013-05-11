@@ -7,11 +7,11 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | MiningPool.nl || 50,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive
 |-
+| Coinat.com || 50,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup> (63)
+|-
 | WeMineLTC.com || 3,000,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive
 |-
 | PooledBits.com || 75,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive
-|-
-| Coinat.com || 50,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup> (63)
 |-
 | LaTinCoin.org || 3,000 || PPLNS || 0% || - || 2013-05-08 || - || [http://www.latincoin.org/ Link] || AR || Adaptive
 |-
