@@ -64,6 +64,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Xeon E5-1650 || 64.61 || 130 (TDP) || 3.20 || 6 (12 HT) || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
 |-
+| Intel Xeon E5-2630L || 41 || 60 (TDP) || 2.0 || 6 (12 HT) || pooler's cpuminer 2.2.3 || -t 6 || Debian x64 || Tested at a dualprocessor machine for 82 kh/s with -t 12  
+|-
 | Intel Xeon L3426 || 19.36 || 45 (TDP) || 1.87 || 4 (8 HT) || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
 |-
 | Intel Xeon E31220 || 40.50 || 80 (TDP) || 3.1 || 4 (1 HT) || pooler's cpuminer 2.2.3 || -- || Ubuntu x64 || &nbsp; 
