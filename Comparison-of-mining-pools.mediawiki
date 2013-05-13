@@ -25,7 +25,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Hypernova || 25,000 || Proportional || 1% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Adaptive
 |-
-| Multipool || 35,000 || PPLNS || 0% || - || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,3190.0.html Link] || [http://multipool.in Link] || North America || 16
+| Multipool || 45,000 || PPLNS || 0% || - || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,3190.0.html Link] || [http://multipool.in Link] || North America || 16
 |-
 | vvpool.com || 100,000 || PPLNS || 0% || - || 2013-05-5 || [http://vvpool.com/ Link] || [http://vvpool.com Link] || EU || 2<sup>-12</sup>
 |-
