@@ -68,6 +68,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 * [http://www.winvery.com Winvery] - High Stakes flash Casino & Poker accepting Litecoins
 * [http://litecointreasure.com Litecoin Treasure]
 * [http://litecoingem.org Litecoin Gem]
+* [https://mine-a-coin.com Guess The Number] - Guess The Number Game Accepting Litecoins Low Risk
 
 = Merchant tools =
 * [https://litepay-app.com/ Litepay]
