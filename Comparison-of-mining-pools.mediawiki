@@ -25,7 +25,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | yet another litecoinpool.de || 15,000  || PPLNS || 1% || - || 2013-04-16 || [http://litecoinpool.de/forum Link] || [http://litecoinpool.de/ Link] || DE || 2<sup>-14</sup>
 |-
-| Multipool || 45,000 || PPLNS || 0% || - || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,3190.0.html Link] || [http://multipool.in Link] || North America || 16
+| Multipool || 50,000 || PPLNS || 0% || - || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,3190.0.html Link] || [http://multipool.in Link] || North America || 16
 |-
 | vvpool.com || 100,000 || PPLNS || 0% || - || 2013-05-5 || [http://vvpool.com/ Link] || [http://vvpool.com Link] || EU || 2<sup>-12</sup>
 |-
