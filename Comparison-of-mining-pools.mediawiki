@@ -1,4 +1,27 @@
+=== Reward types ===
+* '''Proportional''' - When a block is found, the reward is distributed among all workers proportionally to how many shares each of them has found.
+* '''PPLNS''' - Pay Per Last N Shares. Similar to proportional, but instead of looking at the number of shares in the round, instead looks at the last N shares, regardless of round boundaries.
+* '''PPS''' - Pay Per Share. Each submitted share is worth a certain amount of litecoins. It is risky for pool operators, hence the fee is highest.
+* '''RBPPS''' - Round-Based Pay Per Share. Like PPS, but payouts are delayed till a block is found and confirmed by the network. If a found block gets orphaned, earnings relative to it are not paid.
+* '''SMPPS''' - Shared Maximum Pay Per Share. Like PPS, but never pays more than the pool earns.
+* '''RSMPPS''' - Recent Shared Maximum Pay Per Share. Like SMPPS, but aims to prioritize the most recent miners.
+
+=== Difficulty ===
+
+There is no "normal" or "standard" or "base" difficulty for Litecoin pools. Difficulty is measured in the same way as Bitcoin difficulty, but since the hashing algorithm used by Litecoin is much more complex (and therefore slower), pools need to use a share difficulty lower than 1.
+
+In the first months after the launch of Litecoin, most pools used a share difficulty of 2<sup>-16</sup> or 2<sup>-15</sup>. They could have used even lower values, but there was no point in doing that.
+After GPU mining became widespread, most pools moved to higher difficulties, such as 2<sup>-12</sup>. The reason behind this was to decrease bandwidth usage, as a higher share difficulty results in fewer shares being submitted. While this change doesn't affect mining rewards, there is a minor downside, and that's that the precision of speed estimates gets drastically reduced.
+
+For this reason, slower miners may prefer pools with a lower share difficulty, so that they can get more precise statistics on their workers. To overcome this problem, some pools implement adaptive solutions that serve work units with variable difficulty depending on the speed of each miner.
+
 Pools are sorted by reward system, then by launch date (for Litecoin).
+
+=== P2Pool Public Nodes ===
+
+The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password. The nodes are also interchangeable due to the nature of P2Pool and as such it is recommended to setup a more than one in your miner config as a fallback.
+
+All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar to proportional, but instead of looking at the number of shares in the round, instead looks at the last N shares, regardless of round boundaries.
 
 {| class="wikitable sortable"
 |-
@@ -18,6 +41,9 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | Syari || 19,000 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
 |}
+
+=== Public Pull Pools ===
+The following is a list of pull/push pools. You are required to register an account on the pools and configure your miners on portal account pages before mining. Each pool may have different payment methods so select which ever is best for you. See above for payment methods.
 
 {| class="wikitable sortable"
 |-
@@ -89,26 +115,3 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 |-
 | coinpool.in || 25,000 || PPLNS || - || 0.7% || 2013-05-01 || N/A || [https://coinpool.in/ Link] || NO || Dynamic
 |}
-
-=== P2Pool Public Nodes ===
-
-The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password. The nodes are also interchangeable due to the nature of P2Pool and as such it is recommended to setup a more than one in your miner config as a fallback.
-
-
-
-=== Reward types ===
-* '''Proportional''' - When a block is found, the reward is distributed among all workers proportionally to how many shares each of them has found.
-* '''PPLNS''' - Pay Per Last N Shares. Similar to proportional, but instead of looking at the number of shares in the round, instead looks at the last N shares, regardless of round boundaries.
-* '''PPS''' - Pay Per Share. Each submitted share is worth a certain amount of litecoins. It is risky for pool operators, hence the fee is highest.
-* '''RBPPS''' - Round-Based Pay Per Share. Like PPS, but payouts are delayed till a block is found and confirmed by the network. If a found block gets orphaned, earnings relative to it are not paid.
-* '''SMPPS''' - Shared Maximum Pay Per Share. Like PPS, but never pays more than the pool earns.
-* '''RSMPPS''' - Recent Shared Maximum Pay Per Share. Like SMPPS, but aims to prioritize the most recent miners.
-
-=== Difficulty ===
-
-There is no "normal" or "standard" or "base" difficulty for Litecoin pools. Difficulty is measured in the same way as Bitcoin difficulty, but since the hashing algorithm used by Litecoin is much more complex (and therefore slower), pools need to use a share difficulty lower than 1.
-
-In the first months after the launch of Litecoin, most pools used a share difficulty of 2<sup>-16</sup> or 2<sup>-15</sup>. They could have used even lower values, but there was no point in doing that.
-After GPU mining became widespread, most pools moved to higher difficulties, such as 2<sup>-12</sup>. The reason behind this was to decrease bandwidth usage, as a higher share difficulty results in fewer shares being submitted. While this change doesn't affect mining rewards, there is a minor downside, and that's that the precision of speed estimates gets drastically reduced.
-
-For this reason, slower miners may prefer pools with a lower share difficulty, so that they can get more precise statistics on their workers. To overcome this problem, some pools implement adaptive solutions that serve work units with variable difficulty depending on the speed of each miner.
