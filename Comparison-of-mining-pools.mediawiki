@@ -25,7 +25,7 @@ All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar
 
 {| class="wikitable sortable"
 |-
-! Name !! kHash/s !! Node Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
+! Name !! kHash/s !! Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
 | Cryptopool || 8,850 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands || Adaptive || Paid to miners || Yes
 |-
