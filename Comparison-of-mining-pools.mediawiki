@@ -1,7 +1,25 @@
 Pools are sorted by reward system, then by launch date (for Litecoin).
 
 {| class="wikitable sortable"
+|-
+! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
+|-
+| Cryptopool || 8,850 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands
+|-
+| Mine-Litecoin || 14,400 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America
+|-
+| Carnth's || 21,100 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
+|-
+| Wincoin || 20,000 || 2% || 2013-04-12 || [http://forum.litecoin.net/index.php/topic,2232.0.html Link] || ||[http://ltc.wincoin.com/ Link] || France
+|-
+| Dlunch|| 3,130 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
+|-
+| Skyrim-Online || 354 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France
+|-
+| Syari || 19,000 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
+|}
 
+{| class="wikitable sortable"
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
 |-
@@ -76,27 +94,7 @@ Pools are sorted by reward system, then by launch date (for Litecoin).
 
 The following is a list of P2Pool nodes that can be used by the public, all nodes require no registration and can be connected to by simply passing your LTC address as the username and anything as the password. The nodes are also interchangeable due to the nature of P2Pool and as such it is recommended to setup a more than one in your miner config as a fallback.
 
-{| class="wikitable sortable"
-|-
-! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
-|-
-| Cryptopool || 9,000 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands
-|-
-|-
-| Mine-Litecoin || 2,100 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America
-|-
-| Carnth's || 11,350 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
-|-
-| Wincoin || 30,000 || 2% || 2013-04-12 || [http://forum.litecoin.net/index.php/topic,2232.0.html Link] || ||[http://ltc.wincoin.com/ Link] || France
-|-
-| Dlunch|| 1,450 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
-|-
-| MNLan || 8,000 || 0% || 2013-03-20 || [http://forum.litecoin.net/index.php/topic,1535.0.html Link] || [http://mine.mnlan.net Link] || USA
-|-
-| Skyrim-Online || 850 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France
-|-
-| Syari || 22,700 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
-|}
+
 
 === Reward types ===
 * '''Proportional''' - When a block is found, the reward is distributed among all workers proportionally to how many shares each of them has found.
