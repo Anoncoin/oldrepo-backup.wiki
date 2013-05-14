@@ -25,21 +25,21 @@ All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar
 
 {| class="wikitable sortable"
 |-
-! Name !! Local KHash/s !! Node Fee !! Launched !! Forum !! Website !! Location 
+! Name !! kHash/s !! Node Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| Cryptopool || 8,850 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands
+| Cryptopool || 8,850 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands || Adaptive || Paid to miners || Yes
 |-
-| Mine-Litecoin || 14,400 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America
+| Mine-Litecoin || 14,400 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America || Adaptive || Paid to miners || Yes
 |-
-| Carnth's || 21,100 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA
+| Carnth's || 21,100 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA || Adaptive || Paid to miners || Yes
 |-
-| Wincoin || 20,000 || 2% || 2013-04-12 || [http://forum.litecoin.net/index.php/topic,2232.0.html Link] || ||[http://ltc.wincoin.com/ Link] || France
+| Wincoin || 20,000 || 2% || 2013-04-12 || [http://forum.litecoin.net/index.php/topic,2232.0.html Link] || ||[http://ltc.wincoin.com/ Link] || France || Lowered || Paid to miners || Yes
 |-
-| Dlunch|| 3,130 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea
+| Dlunch|| 3,130 || 0.5% || 2013-04-06 || [http://forum.litecoin.net/index.php/topic,1869.0.html Link] || [http://pool.dlunch.net:9327 Link] || South Korea || Adaptive || Paid to miners || Yes
 |-
-| Skyrim-Online || 354 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France
+| Skyrim-Online || 354 || 0.5% || 2013-03-15 || [http://forum.litecoin.net/index.php/topic,1455.0.html Link] || [http://ltc.skyrim-online.com:9327 Link] || France || Adaptive || Paid to miners || Yes
 |-
-| Syari || 19,000 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France
+| Syari || 19,000 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France || Lowered || Paid to miners || Yes
 |}
 
 === Public Pull Pools ===
@@ -47,7 +47,7 @@ The following is a list of pull/push pools. You are required to register an acco
 
 {| class="wikitable sortable"
 |-
-! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty
+! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
 | NetcodePool.org || 250,000 || PPLNS + Prizes for Block Finders || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || 2<sup>-12</sup>
 |-
