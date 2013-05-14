@@ -24,11 +24,11 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| Litepool.in || 4,000 || PPLNS || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Planned (Read our news)
+|-
 | MiningPool.nl || 50,500 || PPLNS || 0% || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive || ? || ?
 |-
 | LaTinCoin.org || 14,000 || PPLNS || 0% || - || 2013-05-08 || [https://bitcointalk.org/index.php?topic=202491.0 Link] || [http://www.latincoin.org/ Link] || AR || Adaptive || ? || ?
-|-
-| Litepool.in || 4,000 || PPLNS || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Planned (Read our news)
 |-
 | Coinat.com || 60,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup> (63) || 0%  || yes
 |-
