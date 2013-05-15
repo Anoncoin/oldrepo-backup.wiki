@@ -104,7 +104,7 @@ All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar
 |-
 | Cryptopool || 8,850 || 1% || 2013-05-10 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info:9960 Link] || Netherlands || Adaptive || Paid to miners || Yes
 |-
-| Mine-Litecoin || 14,400 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America || Adaptive || Paid to miners || Yes
+| Mine-Litecoin || 26,500 || 0% || 2013-04-26 || [https://forum.litecoin.net/index.php/topic,2634.0.html Link] || [http://p2pool.mine-litecoin.com Link] || North America || Adaptive || Paid to miners || Yes
 |-
 | Carnth's || 21,100 || 0.5% || 2013-04-03 || [http://forum.litecoin.net/index.php/topic,1713.0.html Link] || [http://vegas.snicter.com:9327 Link] || USA || Adaptive || Paid to miners || Yes
 |-
