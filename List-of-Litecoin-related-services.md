@@ -37,6 +37,8 @@ This page is intended for listing any Litecoin-related services, such as exchang
 * [http://btc.penek.org Penek.org CandleSticks/Volume Graphs] - for the BTC-e exchange
 * [http://www.litecoinpool.org/charts litecoinpool.org] - Network hashrate charts
 * [http://cryptochart.com Cryptochart] - LTC Realtime charts
+* [http://coinmarketcap.com CoinMarketCap] - Market Capitalization
+
 The #litecoin-market channel on freenode IRC chat provides real-time trade information.
 
 = Investment =
