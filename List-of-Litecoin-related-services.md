@@ -108,6 +108,7 @@ The #litecoin-market channel on freenode IRC chat provides real-time trade infor
 
 = Mining Pools =
 * [http://myltcpool.com/ New litecoin mining pool PPLNS]
+* [http://give-me-ltc.com/ 2% fee, great website PPLNS]
 * [http://litepool.in/ Litepool.in LowFee - New Pool - PPLNS]
 * [http://bigltc.cc/ Bigltc.cc NO FEE PPLNS Pool]
 * [http://litepool.in/ Litecoin mining pool, low fee]
