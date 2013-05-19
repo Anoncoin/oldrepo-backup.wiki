@@ -612,4 +612,6 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | Amazon High-CPU Extra Large Instance || 38 || ? || ? || 8 || pooler's cpuminer 2.2.3 || -- || Ubuntu 12.04.1 || CFLAGS="-O3"
 |-
+| Google Cloud Platform n1-highcpu-8 || 38 || ? || 2600 || 8 || pooler's cpuminer 2.2.3 || -- || Debian Linux 7.0 || CFLAGS="-O3"
+|-
 |}
