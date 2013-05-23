@@ -271,6 +271,8 @@ sharethreads 16, lookup_gap 2, gpu_thread_concurrency 10240
 |-
 | GTX680 (OC))|| 207 || ? || OC (1240) || OC (6400) || cudaminer-2013-04-14  || Stratum Proxy >99% valid; -l 233x2 -i 0
 |-
+| Quadro 600 || 24.5 || ? || 640 || 800 || cudaminer-2013-04-30  || Stratum Proxy >99% valid; -l 32x4
+|-
 |}
 
 ==ATI (AMD) GPUs==
