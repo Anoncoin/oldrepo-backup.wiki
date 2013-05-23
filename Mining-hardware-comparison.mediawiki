@@ -449,7 +449,7 @@ threads_per_gpu 2 (4 when cpu mining prevents loss of hashrate with all cpu core
 |-
 | 7770 || ~150 || ? || 1000 MHz || 1125 MHz || cgminer 2.11.4 || --intensity 12 --temp-target 69  --auto-fan --auto-gpu
 |-
-| 7770 || 157 || 78 || 1155 MHz || 1430 MHz || cgminer 3.1 || --intensity 12 --temp-target 62 --auto-fan
+| 7770 || 204 || ~80 || 940 MHz || 1525 MHz || cgminer 3.1 || --gpu-engine 940 --gpu-memclock 1525 --intensity 18 // Sapphire OC version, hashrate is mostly dependent of memory clock on this model - First increase memory clock then tune gpu clock (had to downclock gpu in my case) 
 |-
 | 7770 || 140 || ? || 1000 MHz || 1125 MHz || Reaper v13 Beta 4 || @ 256 Worksize @ Aggression 16 @ threads_per_gpu 1 @ sharethreads 2 @ lookup_gap 2  @ gpu_thread_concurrency 6144 // Default Clock
 |-
