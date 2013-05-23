@@ -132,6 +132,8 @@ The table shows (mostly) stock clock numbers. 10-20% performance improvement can
 |-
 | Intel Xeon E3-1230 || 44.4 || 80 (TDP) || 3.20 || 4 (8 HT) || pooler's cpuminer 2.2.2 || -- || Debian 6 || --
 |-
+| Intel Xeon E31245 || 35.8 || 95 (TDP) || 3.30 || 4 (8 HT) || pooler's cpuminer 2.2.2 || -- || Windows 7 x64 || --
+|-
 | Intel Core i7 3770 || ? || -- || 3.40 || 4 (8 HT) || bfgminer 3.0.0 || -t 16 || openSUSE 12.3 || --
 |}
 
