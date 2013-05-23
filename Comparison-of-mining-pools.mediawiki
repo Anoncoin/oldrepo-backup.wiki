@@ -26,7 +26,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Litepool.in || 6,000 || PPLNS + 0% fee for block finder || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Yes
 |-
-| Coinat.com || 90,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 2<sup>-12</sup> (63) || 0%  || Stratum Supported
+| Coinat.com || 90,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU || 63 || 0 || Stratum Supported
 |-
 | LitecoinRain.org || 50,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup> || ? || ?
 |-
