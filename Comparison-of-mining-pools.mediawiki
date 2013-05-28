@@ -24,6 +24,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| PooledBits.com || 105,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive || ? || ?
+|-
 | Coinat.com || 90,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU, DE || 63 || 0 || Stratum Supported
 |-
 | Litepool.in || 10,000 || PPLNS + 0% fee for block finder || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Stratum supported
@@ -41,8 +43,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | Hypernova || 80,000 || CPPSRB (PPS) || - || 1% || 2013-04-28 || [https://bitcointalk.org/index.php?topic=190005.0 Link] || [http://hypernova.pw/ Link] || EU, US || Choosable per worker || ? || Stratum supported
 |-
 | MiningPool.nl || 78,500 || PPLNS || 0%! || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive || ? || ?
-|-
-| PooledBits.com || 80,000 || PPLNS || 0% || - || 2013-04-12 || [http://pooledbits.com/ Link] || [http://pooledbits.com/ Link] || US || Adaptive || ? || ?
 |-
 | lite.coin-pool.com || 25,000 || PPLNS || 0% || - || 2013-05-08 || [https://bitcointalk.org/index.php?topic=207329 Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
 |-
