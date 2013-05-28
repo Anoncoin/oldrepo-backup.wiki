@@ -133,4 +133,6 @@ All P2Pool's payment methods are based on PPNLS - Pay Per Last N Shares. Similar
 | LitecoinP2Pool || 2100 || 0% || 2013-05-19 || [https://forum.litecoin.net/index.php/topic,3629.0.html Link] || [http://litecoinp2pool.com:9327 Link] || Netherlands || Adaptive || Paid to miners || Yes
 |-
 | Syari || 19,000 || 0% || 2013-04-05 || [http://forum.litecoin.net/index.php/topic,2231.0.html Link] || [http://syari.net Link] || France || Lowered || Paid to miners || Yes
+|-
+| Fabulous Panda Pool || 120 || 0.5% || 2013-05-27 || [http://pool.fabulouspanda.co.uk:9327 Link] || [http://fabulouspanda.co.uk Link] || France || Adaptive || Paid to miners || Yes
 |}
