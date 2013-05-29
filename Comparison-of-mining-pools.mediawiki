@@ -26,6 +26,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | WeMineLTC.com || 3,000,000 || PPLNS || 0% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=169249.0 Link] || [http://www.WeMineLTC.com/ Link] || EU, US || Adaptive || ? || ?
 |-
+| THeMiNDPooL.com || 5,500 || PPLNS + 1st block prize || 0% || - || 2013-05-23 || N/A || [http://themindpool.com/ Link] || US || Adaptive || 0 || ?
+|-
 | Litepool.in || 10,000 || PPLNS + 0% fee for block finder || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Stratum supported
 |-
 | LitecoinRain.org || 50,000 || PPLNS || 4% || - || 2013-05-01 || [http://litecoinrain.org/forum/ Link] || [http://litecoinrain.org/en/ Link] || UA || 2<sup>-12</sup> || ? || ?
@@ -39,8 +41,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | ltcmining.de || 5,000 || PPLNS + 11 LTC for the top 10 shares within first 4 weeks|| 0% || - || 2013-05-28 || [https://www.ltcmining.de Link] || [http://www.ltcmining.de/ Link] || DE || Adaptive || 0% || Stratum not yet supported
 |-
 | de.wurstpool.com || 3,000 || PPLNS || 0% || - || 2013-05-25 || [http://de.wurstpool.com/ Link] || [http://de.wurstpool.com/ Link] || DE || Adaptive || 0% || Yes
-|-
-| THeMiNDPooL.com || 5,500 || PPLNS + 1st block prize || 0% || - || 2013-05-23 || N/A || [http://themindpool.com/ Link] || US || Adaptive || 0 || ?
 |-
 | MiningPool.nl || 78,500 || PPLNS || 0%! || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive || ? || ?
 |-
