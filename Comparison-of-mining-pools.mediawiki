@@ -64,7 +64,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | MyLTCPool.com || 3000 || PPLNS + 20 LTC reward for first block || 1% || - || 2013-05-01 || [https://forum.litecoin.net/index.php/topic,3318.0.html Link] || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup> || ? || ?
 |-
-| Litepool.eu || 25,000 || PPS || - || 3% || 2013-04-04 || [http://forum.litecoin.net/index.php/topic,1768.0 Link] || [http://litepool.eu/ Link] || UK ||  Adaptive || ? || ?
+| Litepool.eu || 25,000 || PPS || - || 3% || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,4033.0.html Link] || [http://litepool.eu/ Link] || UK ||  Adaptive || ? || ?
 |-
 | Coinotron || 3,900,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 192 || ? || +
 |-
