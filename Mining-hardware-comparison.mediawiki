@@ -545,6 +545,8 @@ aggression 18 threads_per_gpu 1 sharethreads 24 lookup_gap 2 gpu_thread_concurre
 |-
 | 7970x2 || 1415 || ? || 1035 MHz || 1650 MHz || cgminer v 2.11.4 ||  --scrypt  --shaders 2048 --thread-concurrency 8192 -I 13 -g 2 -w 256 2 Gigabyte Windforce cards, air cooled. Top card 85C, bottom card 66C. Catalyst 13.1. Display Driver 9.12. Proof: http://i.imgur.com/lKHVJXN.png
 |-
+| 7970x3 || 2254 || 1050W || 1085 MHz || 1500 MHz || cgminer v 3.1.1 ||  --scrypt  --worksize 256 -g 2 -I 13 --lookup-gap 2  --thread-concurrency 8192 --shaders 2048 -d 0 -d 1 -d 2 --gpu-engine 1080,1080,1080  --gpu-memclock 1500,1500,1500 --gpu-map 1:0,0:1 --gpu-map 0:1,1:0 --temp-cutoff 90,90,90 --temp-target 79,79,79 --api-listen --api-allow W:127.0.0.1 --failover-only 3x  PowerColor(AX7970-3GBD5-2DHV3), air cooled. Top card 77C, middle 63 bottom card 78C. OS Win 8 x64 (Use Procexp Systerinals to set Realtime priority for cgminer.exe proces) CPU sempron 145, MTB Gigabyte 990FXA-UD3 Catalyst 13.1. Display Driver 9.12. Proof: http://imageshack.us/a/img839/9156/7970powercolorav.png
+|-
 | 7990x2 || 2252 || ? || 1075 MHz || 1700 MHz || cgminer v 2.11.4 ||  --scrypt --intensity 13 --gpu-engine 1075  --gpu-memclock 1700 --thread-concurrency 14336 -- Cards Club3D CGAX-7999 , Temp: 66.0-84°C, Catalyst 13.1 Proof: https://imageshack.us/scaled/large/607/proof7990.png
 |-
 | 7990x2 || 2305 || ? || 1090 MHz || 1725 MHz || cgminer v 3.1.0 ||  --scrypt -I 13 --thread-concurrency 8192 -W 256 -g 1 --gpu-engine 1090  --gpu-memclock 1725 -- Cards Club3D CGAX-7999 , Temp: 70-87C, Catalyst 13.1 Proof: http://img24.imageshack.us/img24/5343/imagetfc.jpg
