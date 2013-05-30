@@ -64,8 +64,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | MyLTCPool.com || 3000 || PPLNS + 20 LTC reward for first block || 1% || - || 2013-05-01 || [https://forum.litecoin.net/index.php/topic,3318.0.html Link] || [http://www.myltcpool.com/ Link] || EU || 2<sup>-12</sup> || ? || ?
 |-
-| Litepool.eu || 25,000 || PPS || - || 3% || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,4033.0.html Link] || [http://litepool.eu/ Link] || UK ||  Adaptive || ? || ?
-|-
 | Coinotron || 3,900,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 192 || ? || +
 |-
 |Mine-Litecoin Stratum || 2,000 || PPLNS || 0% || 0% || 2012-05-2013 ||[https://forum.litecoin.net/index.php/topic,3760.0.html Link] || [http://mine-litecoin.com/ Link] || US || 2<sup>-16</sup> || 0% || +
@@ -97,6 +95,8 @@ The following is a list of pull/push pools. You are required to register an acco
 | CoinPool || 22,000  || PPLNS || 2% || - || 2013-03-23 || [http://forum.litecoin.net/index.php/topic,1581.0.html Link] || [http://coinpool.net/ Link] || EE || Dynamic || ? || ?
 |-
 | Invasion Mining Network || 160,000 || PPLNS || 1.5% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=189804.0 Link] || [http://invasionnetwork.com/ Link] || US || 2<sup>-14</sup> || ? || ?
+|-
+| Litepool.eu || 25,000 || PPS || - || 3% || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,4033.0.html Link] || [http://litepool.eu/ Link] || UK ||  Adaptive || ? || ?
 |-
 | litecoinpool.org || 1,660,195 || PPS || - || 4% || 2011-11-05 || [https://bitcointalk.org/index.php?topic=50946.0 Link] || [http://www.litecoinpool.org/ Link] || UK || Adaptive || ? || +
 |-
