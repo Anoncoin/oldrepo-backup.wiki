@@ -24,6 +24,8 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
+| lite.coin-pool.com || 30,000 || PPLNS || 0% || - || 2013-05-08 |[https://forum.litecoin.net/index.php/topic,3674.0.html Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
+|-
 | Litepool.in || 12,000 || PPLNS + 0% fee for block finder || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Stratum supported
 |-
 | NetcodePool.org || 300,000 || PPLNS + Raffles/Prizes('''7870 Raffle Ongoing''') || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || Adaptive </sup> || ? || Stratum Supported
@@ -43,8 +45,6 @@ The following is a list of pull/push pools. You are required to register an acco
 | de.wurstpool.com || 3,000 || PPLNS || 0% || - || 2013-05-25 || [http://de.wurstpool.com/ Link] || [http://de.wurstpool.com/ Link] || DE || Adaptive || 0% || Yes
 |-
 | MiningPool.nl || 78,500 || PPLNS || 0%! || - || 2013-05-01 || [https://bitcointalk.org/index.php?topic=192112 Link] || [http://miningpool.nl/ Link] || NL, EU || Adaptive || ? || ?
-|-
-| lite.coin-pool.com || 25,000 || PPLNS || 0% || - || 2013-05-08 || [https://bitcointalk.org/index.php?topic=207329 Link] || [http://lite.coin-pool.com Link] || US || 63 || 0.1 || YES
 |-
 | Cryptopool.info || 12,000 || PPLNS || 0% || - || 2013-05-15 || [https://forum.litecoin.net/index.php/topic,3355.0.html Link] || [http://cryptopool.info Link] || EU - Netherlands || 16 || 0% || YES, stratum fully supported
 |-
