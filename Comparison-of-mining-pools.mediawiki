@@ -66,7 +66,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Coinotron || 3,900,000 || RBPPS || 2% || 5% || 2011-10-20 || [https://bitcointalk.org/index.php?topic=49182.0 Link] || [http://coinotron.com/ Link] || PL || 192 || ? || +
 |-
-|Mine-Litecoin Stratum || 2,000 || PPLNS || 0% || 0% || 2012-05-2013 ||[https://forum.litecoin.net/index.php/topic,3760.0.html Link] || [http://mine-litecoin.com/ Link] || US || 2<sup>-16</sup> || 0% || +
+|Mine-Litecoin Stratum || 31,000 || PPLNS || 0% || 0% || 2012-05-2013 ||[https://forum.litecoin.net/index.php/topic,3760.0.html Link] || [http://mine-litecoin.com/ Link] || US || 2<sup>-16</sup> || 0% || +
 |-
 | give-me-ltc.com || 3,050,000 || PPLNS || 2% || - || 2013-03-11 || [https://bitcointalk.org/index.php?topic=152836.0 Link] || [http://give-me-ltc.com/ Link] || US, EU || 2<sup>-14</sup> || ? || +
 |-
