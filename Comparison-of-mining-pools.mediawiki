@@ -94,7 +94,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | CoinPool || 22,000  || PPLNS || 2% || - || 2013-03-23 || [http://forum.litecoin.net/index.php/topic,1581.0.html Link] || [http://coinpool.net/ Link] || EE || Dynamic || ? || ?
 |-
-| Invasion Mining Network || 160,000 || PPLNS || 1.5% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=189804.0 Link] || [http://invasionnetwork.com/ Link] || US || 2<sup>-14</sup> || ? || ?
+| Invasion Mining Network || 280,000 || PPLNS || 1.5% || - || 2013-04-28 || [https://bitcointalk.org/index.php?topic=189804.0 Link] || [http://invasionnetwork.com/ Link] || US || 2<sup>-14</sup> || ? || ?
 |-
 | Litepool.eu || 25,000 || PPS || - || 3% || 2013-04-04 || [https://forum.litecoin.net/index.php/topic,4033.0.html Link] || [http://litepool.eu/ Link] || UK ||  Adaptive || ? || ?
 |-
