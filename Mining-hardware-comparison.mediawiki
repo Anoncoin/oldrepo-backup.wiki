@@ -577,7 +577,9 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | ATI 6990m (2 in M18X)  || ~360 || ? || ? || ? || cgminer --scrypt -o ? -u ? -p ? --thread-concurrency 5600,5600 -g 1 -w 128,128 -I 11,16 --no-submit-stale  || Windows 7 x64 || Temps: 80~82 / 76~78 -- +40~80 Khashes w/ better cooling & -I 17,17
 |-
-| ATI 7520G || ~29-30 || ? || Core: 686 / Memory: 800 || cgminer 2.11.3 || --shaders 192 --intensity 9 --worksize 64 -g 1 --gpu-memclock 800 || Windows 7 64-bit || Temps 65-75c / Samsung NP355V5C-A05UK 
+| 7400M (HP8560p) || 30-32 || ? || 750 MHz || 900 MHz || Reaper v13 Beta 4  || worksize 64 threads_per_gpu 2 aggression 9 sharethreads 1 lookup_gap 2 gpu_thread_concurrency 800
+|-
+| ATI 7520G || ~29-30 || ? || 686 || 800 || cgminer 2.11.3 || --shaders 192 --intensity 9 --worksize 64 -g 1 --gpu-memclock 800 || Windows 7 64-bit || Temps 65-75c / Samsung NP355V5C-A05UK 
 |-
 | ATI 7970m || 290-300 || ? || 850 || cgminer 2.11.4 || Intensity=18,shaders=1280,tc=8192,lookup-gap=2 || Windows 8 64-bit || Temps ~85-90c
 |-
