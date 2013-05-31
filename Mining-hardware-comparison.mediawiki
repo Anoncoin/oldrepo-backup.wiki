@@ -561,9 +561,9 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 ! Model !! kHash/s !! Watts !! Clock (MHz) !! Miner !! Command line arguments !! Operating system !! Notes
 |-
-| 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520 Windows Vista
+| ATI 8600M GT || 5 || ? || ? || ? || CudaMiner 4-22-13 || Dell 1520 Windows Vista
 |-
-| 9600M GT || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
+| ATI 9600M GT || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
 |-
 | GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
 |-
@@ -575,9 +575,9 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | Quadro K1000M || 16 || ? || 850 || Cudaminer 2013-04-30 || - || Windows 8 64-bit || Temp ~69c, ThinkPad W530
 |-
-| ATI 6990m (2 in M18X)  || ~360 || ? || ? || ? || cgminer --scrypt -o ? -u ? -p ? --thread-concurrency 5600,5600 -g 1 -w 128,128 -I 11,16 --no-submit-stale  || Windows 7 x64 || Temps: 80~82 / 76~78 -- +40~80 Khashes w/ better cooling & -I 17,17
+| ATI 6990M (2 in M18X)  || ~360 || ? || ? || ? || cgminer --scrypt -o ? -u ? -p ? --thread-concurrency 5600,5600 -g 1 -w 128,128 -I 11,16 --no-submit-stale  || Windows 7 x64 || Temps: 80~82 / 76~78 -- +40~80 Khashes w/ better cooling & -I 17,17
 |-
-| 7400M (HP8560p) || 30-32 || ? || 750 MHz || 900 MHz || Reaper v13 Beta 4  || worksize 64 threads_per_gpu 2 aggression 9 sharethreads 1 lookup_gap 2 gpu_thread_concurrency 800
+| ATI 7400M (HP8560p) || 30-32 || ? || 750 MHz || 900 MHz || Reaper v13 Beta 4  || worksize 64 threads_per_gpu 2 aggression 9 sharethreads 1 lookup_gap 2 gpu_thread_concurrency 800
 |-
 | ATI 7520G || ~29-30 || ? || 686 || 800 || cgminer 2.11.3 || --shaders 192 --intensity 9 --worksize 64 -g 1 --gpu-memclock 800 || Windows 7 64-bit || Temps 65-75c / Samsung NP355V5C-A05UK 
 |-
