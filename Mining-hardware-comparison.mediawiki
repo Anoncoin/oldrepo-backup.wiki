@@ -567,7 +567,7 @@ Why you'd want to run this on a laptop is beyond me...
 |-
 | ATI 9600M GT || 9.6 || ? || ? || ? || Cudaminer 2013-04-14 || on Ubuntu 12.4, 32 bit
 |-
-| GT555M || 34 || ? || ? || ? || Cudaminer 2013-04-30 || Default options || Windows 8 Pro 64-bit
+| GT555M || 34 || ? || ? || Cudaminer 2013-04-30 || Default options || Windows 8 Pro 64-bit ||
 |-
 | GT650M || 20 || ? || 735 - 850 || 900 || Reaper v13 Beta 4 ||  Stock hardware. Worksize 128, aggression 14, threads_per_gpu 1. Higher settings are unstable. 
 |-
