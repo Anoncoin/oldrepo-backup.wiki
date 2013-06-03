@@ -1,4 +1,4 @@
-## This page has moved to: http://litecoin.infoService_Directory 
+## This page has moved to: http://litecoin.info/Service_Directory 
 
 
 
