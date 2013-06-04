@@ -26,7 +26,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | Litepool.in || 18,000 || PPLNS + 0% fee for block finder + Prizes || 1% || - || 2013-05-04 || [https://forum.litecoin.net/index.php?topic=3419.0 Link] || [http://litepool.in/ Link] || SE, DE, EU || Adaptive || 0% || Stratum supported
 |-
-| THeMiNDPooL.com || 7,500 || PPLNS + 15LTC first block reward! || 0% || - || 2013-05-23 || N/A || [http://themindpool.com/ Link] || US || 63 || 0 || ?
+| THeMiNDPooL.com || 8,500 || PPLNS + 15LTC first block reward! || 0% || - || 2013-05-23 || N/A || [http://themindpool.com/ Link] || US || 63 || 0 || ?
 |-
 | Coinat.com || 100,000 || PPLNS || 0% || - || 2013-04-29 || [https://bitcointalk.org/index.php?topic=191169 Link] || [https://www.coinat.com/ Link] || EU, DE || 63 || 0 || Stratum Supported
 |-
