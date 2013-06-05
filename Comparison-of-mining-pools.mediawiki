@@ -30,7 +30,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | THeMiNDPooL.com || 10,500 || PPLNS + 15LTC first block reward! || 0% || - || 2013-05-23 || N/A || [http://themindpool.co/ Link] || US || 63 || 0 || ?
 |-
-| WeLoveLTC.com || 10,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 2<sup>-14</sup> || ? || Stratum Supported
+| WeLoveLTC.com || 20,000 || PPLNS || 0% || - || 2013-05-29 || None || [http://www.weloveltc.com/ Link] || US || 2<sup>-14</sup> || ? || Stratum Supported
 |-
 | NetcodePool.org || 300,000 || PPLNS + Raffles/Prizes('''7870 Raffle Ongoing''') || 2% || - || 2013-04-06 || [https://bitcointalk.org/index.php?topic=191267.0 Link] || [http://www.netcodepool.org/ Link] || US || Adaptive </sup> || ? || Stratum Supported
 |-
