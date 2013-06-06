@@ -1,5 +1,5 @@
-# Litecoin API Calls List
-Most of the API Calls in Litecoin are the same as they are in Bitcoin ([Seen here.](https://en.bitcoin.it/w/index.php?title=Original_Bitcoin_client/API_calls_list&action=view)), with the addition of the following:<br /><br />
+# Anoncoin API Calls List
+Most of the API Calls in Anoncoin are the same as they are in Bitcoin ([Seen here.](https://en.bitcoin.it/w/index.php?title=Original_Bitcoin_client/API_calls_list&action=view)), with the addition of the following:<br /><br />
 `getnetworkhashps [blocks]`<br />
 
 * Returns the estimated network hashes per second based on the last 120 blocks.
