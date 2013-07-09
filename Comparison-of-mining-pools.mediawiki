@@ -26,6 +26,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | althash.com P2Pool || Unknown || PPLNS || 0% || - || 2013-07-09 || [http://althash.com:11119/static/ Link] || [http://althash.com:11119/static/ Link] || ?? || Adaptive || 0% || Stratum supported
 |-
-| anc.usr.io || Unknown || PPLNS || 0% || - || 2013-07-09 || [http://anc.usr.io Link] || [http://anc.usr.io Link] || ?? || Adaptive || 0% || Stratum supported
+| anc.usr.io || Unknown || Proportional || 0% || - || 2013-07-09 || [http://anc.usr.io Link] || [http://anc.usr.io Link] || ?? || Adaptive || 0% || Stratum supported
 |-
 |}
