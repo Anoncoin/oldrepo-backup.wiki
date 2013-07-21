@@ -22,10 +22,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | anoncoin.coinpool.in || Unknown || PPLNS || 0% || - || 2013-06-05 || [http://forum.anoncoin.net/viewtopic.php?f=3&t=3 Link] || [http://anoncoin.coinpool.in/ Link] || NO, US || Adaptive || 0% || Stratum supported
 |-
-| crypto-expert.com/anoncoin || Unknown || PPLNS || ?% || - || 2013-07-09 || [http://crypto-expert.com/ Link] || [http://crypto-expert.com/anoncoin Link] || ?? || Adaptive || 0% || Stratum supported
-|-
-| althash.com P2Pool || Unknown || PPLNS || 0% || - || 2013-07-09 || [http://althash.com:11119/static/ Link] || [http://althash.com:11119/static/ Link] || ?? || Adaptive || 0% || Stratum supported
-|-
 | anc.usr.io || Unknown || PPLNS || 1% || - || 2013-07-09 || [http://anc.usr.io Link] || [http://anc.usr.io Link] || New York || Adaptive || 0% || Stratum supported
 |-
 | anon.cryptcoins.net || Unknown || Proportional || 2% || - || 2013-07-15 || [http://anon.cryptcoins.net Link] || [http://anon.cryptcoins.net Link] || East coast US || Adaptive || 0% || Stratum supported
