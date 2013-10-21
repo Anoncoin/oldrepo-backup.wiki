@@ -30,4 +30,6 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | anc.ltcoin.net || Unknown || Unknown || 2% || - || 2013-07-15 || [http://anc.ltcoin.net/ Link] || [http://anc.ltcoin.net/ Link] || EU, NL || Adaptive || 0% || Stratum supported
 |-
+| www.miningpool.co || Unknown || Unknown || 2% || - || 2013-07-15 || [https://www.miningpool.co/ Link] || [https://www.miningpool.co/ Link] || EU, DE || Adaptive || 0% || Stratum supported
+|-
 |}
