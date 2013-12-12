@@ -6,6 +6,8 @@ A Zerocoin spend transaction must not reference an accumulator that is less than
 
 Each node must keep a list of 256-bit (32 byte) serial numbers per modulus, and per denomination, both for Zerocoin spend transactions that have made it into blocks, and those that have not.  For the former set, the block hash (or just the block height?) in which it was spent should be stored alongside each serial number.
 
+Because it must be a fast operation to verify that an incoming spend transaction's serial number is not in the list of spent serial numbers, we need to store this in some sort of hash table or binary search tree.  However, potentially untrusted parties can choose their own serial numbers, which could cause an unbalanced tree in a naive implementation -- this is a DoS risk.  An HMAC could be used to eliminate this risk and ensure that the tree is balanced.
+
 Each node must keep track of the current balance of minted Zerocoins for each modulus and denomination. ###XXX TODO FINISH THIS
 
 When a node receives a Zerocoin spend transaction, it must check all of these things (the order of this checking will be determined by efficiency concerns):
