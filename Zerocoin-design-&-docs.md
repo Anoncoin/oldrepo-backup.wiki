@@ -10,13 +10,21 @@ Each node must keep track of the current balance of minted Zerocoins for each mo
 
 When a node receives a Zerocoin spend transaction, it must check all of these things (the order of this checking will be determined by efficiency concerns):
 
-* Is this modulus disabled?  If so, the transaction is dropped.
+* Is this modulus disabled?  If so, the transaction is dropped.  This is an anti-DoS measure that would become important if the modulus generator was untrustworthy and retained the modulus factorization, using it to generate a flood of Zerocoin spend transactions for this modulus (probably the highest-valued denominations first).
 
-* Is the signature of knowledge correct? If not, the transaction is dropped.  In the process, the serial number is extracted and used below.
+* Is the signature of knowledge correct? If not, the transaction is dropped. This step is very computationally expensive.
 
 * Is the Zerocoin denomination value greater than or equal to the value of the sum of all Anoncoin outputs? If not, the transaction is dropped.  Note, however, that we may need to drop transactions where the fee below a certain value, as an anti-DoS measure.
 
-* Compare the serial number against the list of all serial numbers for this modulus and denomination.  If this serial number is unique, the transaction is accepted.
+* Compare the serial number against the list of all serial numbers for this modulus and denomination.  If this serial number is unique, the transaction is accepted. If, however, the serial number is already in the list of spent serial numbers that made it into a block, the transaction is dropped; but if it's in the list of spent serial numbers for Zerocoin spend transactions that have NOT made it into a block, these transactions can exist alongside each other (only one can make it into a block; perhaps we should only use the one with the highest fee?).
+
+Verifying a block:
+
+* TODO
+
+Transaction types:
+
+* TODO 
 
 Interface considerations:
 
@@ -24,4 +32,4 @@ Interface considerations:
 
 * When the user attempts to mint Zerocoins, a popup should be displayed that explains how Zerocoins work, assuming the user understands how blockchain-based crypto-currencies (such as Anoncoin) work; the popup should explain how to stay anonymous and not leak information that could be used to link mints and spends; the popup should have a "do not show this message again" checkbox (should be possible to re-enable in Settings)
 
-* Two possible layouts: a 2D grid with each row representing a different denomination (10 ANC, 1 ANC, 0.1 ANC, etc.)
+* Possible layout: a 2D grid with each row representing a different denomination (10 ANC, 1 ANC, 0.1 ANC, etc.).  Each column represents a different modulus.  Each cell contains the number of Zerocoins that the user has minted but not spent for that modulus and denomination (Tool-tip: "Your %d Zerocoins are mixed with %d other Zerocoins").  The bottom row is a total in ANC for each modulus, and the bottom-right cell is the grand total in ANC across all moduli.
