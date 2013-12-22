@@ -20,7 +20,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| www.anoncoinpool.net || Unknown || Proportional  || 0% || - || 2013-12-17 || [http://anoncoinpool.net Link] || || [http://www.anoncoinpool.net Link] || EU || Adaptive || 0% || Stratum + VarDiff supported
+| www.anoncoinpool.net || 40 Mh/s || Proportional  || 0% || - || 2013-12-17 || [http://anoncoinpool.net Link] || || [http://www.anoncoinpool.net Link] || EU || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | anc.nut2pools.com || 15 Mh/s || Proportional  || 1% || - || 2013-12-11 || [https://anc.nut2pools.com Link] || || [https://anc.nut2pools.com/ Link] || US, JP, UK, EU || Adaptive || 0% || Stratum + VarDiff supported
 |-
