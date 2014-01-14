@@ -20,7 +20,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| www.hashme.net || 20 Mh/s || PPS  || 0% || - || 2014-01-11 || [https://hashme.net Link] || || [https://www.hash.net Link] || US || Adaptive || 0% || Stratum + VarDiff supported
+| www.hashme.net || 50 Mh/s || PPS  || 0% || - || 2014-01-11 || [https://hashme.net Link] || || [https://www.hash.net Link] || US || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | www.anoncoinpool.net || 160 Mh/s || Proportional  || 0% || - || 2013-12-17 || [https://anoncoinpool.net Link] || || [https://www.anoncoinpool.net Link] || EU, US, ASIA || Adaptive || 0% || Stratum + VarDiff supported
 |-
