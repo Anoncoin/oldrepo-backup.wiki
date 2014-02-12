@@ -28,7 +28,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | anc.nut2pools.com || 0.15 Mh/s || Proportional  || 1% || - || 2013-12-11 || [https://anc.nut2pools.com Link] || || [https://anc.nut2pools.com/ Link] || US, JP, UK, EU || Adaptive || 0% || Stratum + VarDiff supported
 |-
-| www.hashfaster.com || 20Mh/s|| PPLNS || 2% || - || 2013-12-08 || [http://anc.hashfaster.com Link] || || [http://anc.hashfaster.com/ Link] || US, NY, CA, Amsterdam || Adaptive || 0% || Stratum + VarDiff supported
+| www.hashfaster.com || 5 Mh/s|| PPLNS || 2% || - || 2013-12-08 || [http://anc.hashfaster.com Link] || || [http://anc.hashfaster.com/ Link] || US, NY, CA, Amsterdam || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | [http://anc.cryptotroll.com/ anc.cryptotroll.com] || 10Mh/s || Proportional [https://cryptocointalk.com/topic/4222-anccryptotrollcom-rewards/ +Rewards!] || 0% || - || 2014-01-23 || [https://forum.anoncoin.net//viewtopic.php?f=3&t=485 Link] || || [http://anc.cryptotroll.com/ Link] || US, NY || Adaptive || 0% || Stratum + VarDiff
 |-
