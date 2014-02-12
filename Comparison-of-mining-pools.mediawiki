@@ -20,13 +20,13 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| www.fusionhash.com || 35 Mh/s || PPLNS  || 0% || - || Jan, 2014 || [http://fusionhash.com Link] || || [http://www.fusionhash.com Link] || San Francisco, CA USA || Adaptive || 0% || Stratum + VarDiff supported
+| www.fusionhash.com || 50 Mh/s || PPLNS  || 0% || - || Jan, 2014 || [http://fusionhash.com Link] || || [http://www.fusionhash.com Link] || San Francisco, CA USA || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | www.hashme.net || 50 Mh/s || PPS  || 0% || - || 2014-01-11 || [https://hashme.net Link] || || [https://www.hashme.net Link] || US || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | www.anoncoinpool.net || Offline || Proportional  || 0% || - || 2013-12-17 || [https://anoncoinpool.net Link] || || [https://www.anoncoinpool.net Link] || EU, US, ASIA || Adaptive || 0% || Stratum + VarDiff supported
 |-
-| anc.nut2pools.com || 15 Mh/s || Proportional  || 1% || - || 2013-12-11 || [https://anc.nut2pools.com Link] || || [https://anc.nut2pools.com/ Link] || US, JP, UK, EU || Adaptive || 0% || Stratum + VarDiff supported
+| anc.nut2pools.com || 0.15 Mh/s || Proportional  || 1% || - || 2013-12-11 || [https://anc.nut2pools.com Link] || || [https://anc.nut2pools.com/ Link] || US, JP, UK, EU || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | www.hashfaster.com || 20Mh/s|| PPLNS || 2% || - || 2013-12-08 || [http://anc.hashfaster.com Link] || || [http://anc.hashfaster.com/ Link] || US, NY, CA, Amsterdam || Adaptive || 0% || Stratum + VarDiff supported
 |-
