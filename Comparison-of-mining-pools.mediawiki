@@ -20,7 +20,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 ! Name !! kHash/s !! Reward Type !! Fee !! PPS Fee !! Launched !! Forum !! Website !! Location !! Difficulty !! Transaction Fees !! Stratum Support
 |-
-| [http://fusionhash.com/ fusionhash.com] || 75 Mh/s || PPLNS  || 0% || - || Jan, 2014 || [https://fusionhash.com/anoncoin Link] || || [https://fusionhash.com Link] || San Francisco, CA USA || Adaptive || 0% || Stratum + VarDiff supported
+| [https://fusionhash.com/anoncoin/ fusionhash.com] || 75 Mh/s || PPLNS  || 0% || - || Jan, 2014 || ? || || [https://fusionhash.com Link] || San Francisco, CA USA || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | www.hashme.net || 20 Mh/s || PPS  || 0% || - || 2014-01-11 || [https://hashme.net Link] || || [https://www.hashme.net Link] || US || Adaptive || 0% || Stratum + VarDiff supported
 |-
