@@ -34,7 +34,7 @@ The following is a list of pull/push pools. You are required to register an acco
 |-
 | anc.hash-to-coins.com || Unknown || PPLNS || 1% || - || 2013-12-11 || [http://anc.hash-to-coins.com/ Link] || || [http://anc.hash-to-coins.com/ Link] || EU || Adaptive || 0% || Stratum + VarDiff supported
 |-
-| www.anoncoinfor.me || Unknown || PPLNS || 0% || - || 2013-11-19 || [http://www.anoncoinfor.me/index.php?page=about&action=chat Link] || || [https://www.anoncoinfor.me/ Link] || US, NY, FL || Adaptive || 0% || Stratum + VarDiff supported
+| www.anoncoinfor.me || Unknown || PPLNS || 0% || - || 2013-11-19 || [https://bitcointalk.org/index.php?topic=340196.msg3650439#msg3650439 Link] || || [https://www.anoncoinfor.me/ Link] || US, NY, FL || Adaptive || 0% || Stratum + VarDiff supported
 |-
 | coinpool.in || Unknown || PPLNS || 0.5% || - || 2013-06-05 || [http://forum.anoncoin.net/viewtopic.php?f=3&t=3 Link] || [https://coinpool.in/ Link] || NO, US || Adaptive || 0% || Stratum supported
 |-
