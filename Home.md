@@ -4,4 +4,5 @@ Anoncoin (ANC) is a peer-to-peer digital cryptocurrency that focuses on privacy 
 Anoncoin web site: [anoncoin.net](https://anoncoin.net)<br>
 Anoncoin wiki: [wiki.anoncoin.net](https://wiki.anoncoin.net)<br>
 email: contact@anoncoin.net<br>
-irc: #anoncoin (I2P localhost port 6668 / irc.freenode.net port 6667)
+irc: #anoncoin (I2P localhost port 6668 / irc.freenode.net port 6667)<br>
+Twitter: [AnoncoinProject](https://twitter.com/AnoncoinProject), [AnoncoinNews](https://twitter.com/AnoncoinNews)
